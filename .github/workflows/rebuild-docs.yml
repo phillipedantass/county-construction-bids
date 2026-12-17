@@ -2,9 +2,12 @@ name: Rebuild docs
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 12 * * 1'
   push:
     paths:
       - 'frontend/**'
+      - 'backend/indexer.py'
       - '.github/workflows/rebuild-docs.yml'
 
 permissions:
@@ -24,29 +27,34 @@ jobs:
           node-version: 20
           cache: npm
           cache-dependency-path: frontend/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Index public data (SAM/BidNet/permits/planning/NOAA/DLI) and audit bid links
+        run: python3 backend/indexer.py
       - name: Build frontend
         working-directory: frontend
         run: |
           npm ci
           npm run build
-      - name: Publish build to docs (GitHub Pages), preserving collected data
+      - name: Publish build to docs (GitHub Pages) with indexed data
         run: |
-          rm -rf /tmp/docs-data
-          if [ -d docs/data ]; then cp -r docs/data /tmp/docs-data; fi
           rm -rf docs
           mkdir docs
           cp -r frontend/dist/. docs/
           mkdir -p docs/data
-          if [ -f data/jobs.json ]; then cp data/jobs.json docs/data/jobs.json;
-          elif [ -f /tmp/docs-data/jobs.json ]; then cp /tmp/docs-data/jobs.json docs/data/jobs.json; fi
+          cp data/jobs.json data/projects.json data/records.json data/bid_link_audit.json docs/data/
           test -f docs/index.html
           test -f docs/data/jobs.json
+          test -f docs/data/projects.json
+          test -f docs/data/records.json
+          python3 -c "import json; p=json.load(open('data/projects.json')); r=json.load(open('data/records.json')); a=json.load(open('data/bid_link_audit.json')); print('projects',p['counts']); print('records',r['counts']); print('audit',a['counts']); assert p['counts']['total']>=217; assert r['counts']['total']>50"
           ls -R docs | head -50
-      - name: Commit rebuilt docs
+      - name: Commit rebuilt docs and indexed data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs
-          if git diff --cached --quiet; then echo 'docs already up to date'; exit 0; fi
-          git commit -m 'Rebuild docs (GitHub Pages) [skip ci]'
+          git add docs data
+          if git diff --cached --quiet; then echo 'already up to date'; exit 0; fi
+          git commit -m 'Index public data, audit bid links, rebuild docs [skip ci]'
           git push
