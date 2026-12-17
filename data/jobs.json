@@ -27,7 +27,13 @@
   "identity": "c028df3f0d072c20",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "68f47c07261a5c6dc224b0165f6a2cf149ec63e985112f651248e5f38d27d072"
+  "uid": "68f47c07261a5c6dc224b0165f6a2cf149ec63e985112f651248e5f38d27d072",
+  "bid_url": "https://publicbidsearch.com/bids/public-safety-roof-replacement-plymouth-minnesota-plymouth-mn-07d0ea",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 2,
@@ -61,7 +67,13 @@
   "collected_at": "2026-12-17T04:57:12.269285+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "8da27226a1f6dd6d591902a01385696f56bb68f12315ff741b7fce3bb56c6c05"
+  "uid": "8da27226a1f6dd6d591902a01385696f56bb68f12315ff741b7fce3bb56c6c05",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10442016/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 3,
@@ -92,7 +104,13 @@
   "identity": "416b4a16ad8613d4",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "5b642b555010458fdefc3557518a70f0906d4cd20e266e1820c3d76157399a60"
+  "uid": "5b642b555010458fdefc3557518a70f0906d4cd20e266e1820c3d76157399a60",
+  "bid_url": "https://publicbidsearch.com/bids/valley-crossing-elementary-hvac-and-general-renovations-woodbury-mn-db8f9a",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 4,
@@ -123,7 +141,13 @@
   "identity": "17d0553fce32da10",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "4d744d8431e12c251089f07eecaf7ea5c866960cb32bba67d9ce2a3c7b8b4586"
+  "uid": "4d744d8431e12c251089f07eecaf7ea5c866960cb32bba67d9ce2a3c7b8b4586",
+  "bid_url": "https://www.demandstar.com/app/limited/bids/557355/details",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "DemandStar",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 5,
@@ -151,7 +175,13 @@
   "identity": "63123d32172a85ed",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "5cd4c14355a6673444c4569d4193a60ef0f97c0b20aed8cae9824f8fdd9e6b3a"
+  "uid": "5cd4c14355a6673444c4569d4193a60ef0f97c0b20aed8cae9824f8fdd9e6b3a",
+  "bid_url": "https://instantmarkets.com/bid/mctc-subcontractor-request-for-qualifications-n4mnEerJ5ue29KKx0NbWQ0k",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "instantmarkets.com",
+  "search_term": "",
+  "stage": "design"
  },
  {
   "id": 6,
@@ -185,7 +215,13 @@
   "collected_at": "2026-12-17T04:57:14.911857+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "42058f1578f985d718891f1bf9f42841ded5ca98db0d10c9ec724f2565428446"
+  "uid": "42058f1578f985d718891f1bf9f42841ded5ca98db0d10c9ec724f2565428446",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10453274/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 7,
@@ -218,7 +254,13 @@
   "collected_at": "2026-12-17T04:57:15.620242+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "ec5fb8b8339ea25c7290a4b3e79df9101b8370749df9e221287b83be7bf52f90"
+  "uid": "ec5fb8b8339ea25c7290a4b3e79df9101b8370749df9e221287b83be7bf52f90",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10455324/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 8,
@@ -249,7 +291,13 @@
   "identity": "8ec9ecb8b832e43f",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "f748905628cd78b78b85f39992a64f15de50bce0193b7092a90507268be40f9a"
+  "uid": "f748905628cd78b78b85f39992a64f15de50bce0193b7092a90507268be40f9a",
+  "bid_url": "https://www.lightrfp.com/marketplace/bid/CIVICPLUS-washingtoncountymn.gov-838/rfp-for-csah-18-bailey-rd-turn-lanes-and-south-shop-access-road",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "lightrfp.com",
+  "search_term": "",
+  "stage": "design"
  },
  {
   "id": 9,
@@ -279,7 +327,13 @@
   "identity": "3118b6b6dcd5d18b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "5d67b0c4e1ebfc893e4d28848cdb236a0e99efb6ac6fc668f6ed12fd8c5a2077"
+  "uid": "5d67b0c4e1ebfc893e4d28848cdb236a0e99efb6ac6fc668f6ed12fd8c5a2077",
+  "bid_url": "https://www.shakopeemn.gov/business_development/rfps_bids.php",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "shakopeemn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 10,
@@ -308,7 +362,13 @@
   "identity": "c7d82c40b9843c06",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "5b0f2d518863d0904883c1bdc606fe787741fdd0d51f56a0c8c05e217c24529d"
+  "uid": "5b0f2d518863d0904883c1bdc606fe787741fdd0d51f56a0c8c05e217c24529d",
+  "bid_url": "https://www.stpaul.gov/sites/default/files/planning-economic-development/310-maria-avenue-3rd-street-east-rfp-remediated.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "stpaul.gov",
+  "search_term": "",
+  "stage": "planning"
  },
  {
   "id": 11,
@@ -339,7 +399,13 @@
   "identity": "0b7e5a9931e9d1b0",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "70a8d9b9194cc96e2e7f49014e7156cb95346b1594a2bf975fa85704cc226709"
+  "uid": "70a8d9b9194cc96e2e7f49014e7156cb95346b1594a2bf975fa85704cc226709",
+  "bid_url": "https://www.ahschools.us/services/purchasing/individual/~board/services-purchasing-request-for-bids/post/27027b-jackson-middle-school-2027-hvac-replacement",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "ahschools.us",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 12,
@@ -369,7 +435,13 @@
   "identity": "5564edf527df7f3b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "e4d6a5b238c5064e4623152a763d8584b5935dead551da5829417a94c33a7297"
+  "uid": "e4d6a5b238c5064e4623152a763d8584b5935dead551da5829417a94c33a7297",
+  "bid_url": "https://www.bloomingtonmn.gov/fin/bids/26-61-pool-drain-upgrades-best-value-request-proposal",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bloomingtonmn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 13,
@@ -403,7 +475,13 @@
   "collected_at": "2026-12-17T04:57:06.656811+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "aae1fea1b799d92256ceecc4ad86968d32167a95526947a7d256a1335e5e9b11"
+  "uid": "aae1fea1b799d92256ceecc4ad86968d32167a95526947a7d256a1335e5e9b11",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10423396/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 14,
@@ -433,7 +511,13 @@
   "identity": "7eac085abcdd267a",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "56696e6fbf3bf7ad379d501e0bf684006b1ee8071a7cf5297e1538b3505e2ced"
+  "uid": "56696e6fbf3bf7ad379d501e0bf684006b1ee8071a7cf5297e1538b3505e2ced",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-st-louis-park-1141923",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 15,
@@ -467,7 +551,13 @@
   "collected_at": "2026-12-17T04:57:14.350176+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "8feb39ee3f740a456706a26cce96a9b8f5a07e5cf6d56046058f33622f8f734f"
+  "uid": "8feb39ee3f740a456706a26cce96a9b8f5a07e5cf6d56046058f33622f8f734f",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10449104/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 16,
@@ -499,7 +589,13 @@
   "collected_at": "2026-12-17T04:57:16.567369+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "30b16e8a3b531b964721e838081acb6644a6910fd74a4c629e84e4d020c7ace9"
+  "uid": "30b16e8a3b531b964721e838081acb6644a6910fd74a4c629e84e4d020c7ace9",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10457442/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 17,
@@ -531,7 +627,13 @@
   "collected_at": "2026-12-17T04:57:13.243202+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "4df79e79253707796a9e3027fcd93b76e698b73df56f8bee740d7f038430abdc"
+  "uid": "4df79e79253707796a9e3027fcd93b76e698b73df56f8bee740d7f038430abdc",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10446243/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 18,
@@ -565,7 +667,13 @@
   "collected_at": "2026-12-17T04:57:03.760607+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "69cae8b53d5e9b87a014fc7ae27ab2d602b89babb1e0e5fc1736d86d3be76d57"
+  "uid": "69cae8b53d5e9b87a014fc7ae27ab2d602b89babb1e0e5fc1736d86d3be76d57",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10411121/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 19,
@@ -595,7 +703,13 @@
   "identity": "d4306de027a66f68",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "7cebe51126b55c77be609c6c02ab48451fa17cb4b42e1c34786ffccbdca8ee79"
+  "uid": "7cebe51126b55c77be609c6c02ab48451fa17cb4b42e1c34786ffccbdca8ee79",
+  "bid_url": "https://starbridge.ai/rfp/request-for-proposal-arbor-park-playground-replacement",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "starbridge.ai",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 20,
@@ -624,7 +738,13 @@
   "identity": "b13b68f0ad9a0011",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "b6a352c3d79dc91bfb5fd5afebfb163f39d9981b198667ae10b7b6b08e2eb73e"
+  "uid": "b6a352c3d79dc91bfb5fd5afebfb163f39d9981b198667ae10b7b6b08e2eb73e",
+  "bid_url": "https://civiciq.com/public-rfp/city-of-burnsville-day-park-playground-replacement-city-project-27-410-2026",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 21,
@@ -653,7 +773,13 @@
   "identity": "e77cee280c545162",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "0b309dc08628cfc31cbf8a0437f6c7f3e50e9b84cee65887b34b1d9f543eb0a2"
+  "uid": "0b309dc08628cfc31cbf8a0437f6c7f3e50e9b84cee65887b34b1d9f543eb0a2",
+  "bid_url": "https://civiciq.com/public-rfp/city-of-burnsville-vista-view-park-playground-replacement-rfp-city-project-27-411-2026",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 22,
@@ -682,7 +808,13 @@
   "identity": "8c6a316a07af77e5",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "b44109c6bd0659e0159c8ea9e449a88e0f1fbb8a6d340e58f55e820c46bef567"
+  "uid": "b44109c6bd0659e0159c8ea9e449a88e0f1fbb8a6d340e58f55e820c46bef567",
+  "bid_url": "https://starbridge.ai/rfp/request-for-proposal-krestwood-park-playground-replacement",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "starbridge.ai",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 23,
@@ -711,7 +843,13 @@
   "identity": "da770a821cf481d9",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "585b9c2c4f6dbafeba4d557763ecba8a26d6e616e9055dda562c592bf2650724"
+  "uid": "585b9c2c4f6dbafeba4d557763ecba8a26d6e616e9055dda562c592bf2650724",
+  "bid_url": "https://civiciq.com/public-rfp/city-of-burnsville-echo-park-playground-replacement-city-project-27-414-2026",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 24,
@@ -741,7 +879,13 @@
   "identity": "aa9f097b96dd7e21",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "c6a1ad886205690518b2ccaaac72f3a90de4e75a81049ed736837990986454b9"
+  "uid": "c6a1ad886205690518b2ccaaac72f3a90de4e75a81049ed736837990986454b9",
+  "bid_url": "https://publicbidsearch.com/bids/recs-rfp-deferred-maintenance-mdva-mlps-campus-mn-ef533c",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 25,
@@ -771,7 +915,13 @@
   "identity": "7a30c3465931d72b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "420c57ea97541e44b8dec46bf366ccd0ef3a93b4b23a46b1b3234770afde84bb"
+  "uid": "420c57ea97541e44b8dec46bf366ccd0ef3a93b4b23a46b1b3234770afde84bb",
+  "bid_url": "https://www.construction.com/projects/prior-lake-city-hall-reception-remodel-202600483690",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "construction.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 26,
@@ -802,7 +952,13 @@
   "identity": "ff16c4a4bcccc981",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "9b3fd68f8fbbb32bf3a4c4e3d6a4ec771facbaede565e2bc364a582bf69b4011"
+  "uid": "9b3fd68f8fbbb32bf3a4c4e3d6a4ec771facbaede565e2bc364a582bf69b4011",
+  "bid_url": "https://starbridge.ai/rfp/ferguson-hall-fire-protection-system-deficiency-corrections-0",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "starbridge.ai",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 27,
@@ -833,7 +989,13 @@
   "identity": "94afc5e843651f52",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "a4a592e685ecf56469f2f6a8a088d8e7749011608dfec0cbfb764c240a95f785"
+  "uid": "a4a592e685ecf56469f2f6a8a088d8e7749011608dfec0cbfb764c240a95f785",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-st-paul-1146283",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 28,
@@ -862,7 +1024,13 @@
   "identity": "402737cd0b645258",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "f247397682764dfd96a13132bdadb8f56a031211d551c127cd85199334a935e4"
+  "uid": "f247397682764dfd96a13132bdadb8f56a031211d551c127cd85199334a935e4",
+  "bid_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=bids&detail=4238425",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "finance-commerce.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 29,
@@ -893,7 +1061,13 @@
   "identity": "193927dde7d11b1e",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "4e883d75c3d56c739be069d6cd2df705c56f4401d6be9d7a79f653ce5384f61f"
+  "uid": "4e883d75c3d56c739be069d6cd2df705c56f4401d6be9d7a79f653ce5384f61f",
+  "bid_url": "https://publicbidsearch.com/bids/advertisement-for-bids-access-control-replacement-project-eagan-mn-ee2ef4",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 30,
@@ -927,7 +1101,13 @@
   "collected_at": "2026-12-17T04:57:11.263581+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "16e17389da017b7e456f074b8367f3d57da54aec408490b151371af1d5b0b512"
+  "uid": "16e17389da017b7e456f074b8367f3d57da54aec408490b151371af1d5b0b512",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10441983/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 31,
@@ -955,7 +1135,13 @@
   "identity": "9720aaebbbf88aac",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "858becca28a5184198ef525da00968379994b3965d20ad6b30a9c33e598b1e48"
+  "uid": "858becca28a5184198ef525da00968379994b3965d20ad6b30a9c33e598b1e48",
+  "bid_url": "https://www.lightrfp.com/marketplace/bid/HENNEPIN-NFB0000418/facility-granite-stone-and-tile-2026",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "lightrfp.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 32,
@@ -984,7 +1170,13 @@
   "identity": "35271aaa8f6bf999",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "032b7daf5d7d7d5e3e4156973f63ab2156d20b149b82d1e80a5d87f0134eee6e"
+  "uid": "032b7daf5d7d7d5e3e4156973f63ab2156d20b149b82d1e80a5d87f0134eee6e",
+  "bid_url": "https://proposalworkspace.com/state-opportunities/minnesota-parking-and-transportation-services-structural-repair-95690814-f956-4173-91a7-99c9235a7ace",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "proposalworkspace.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 33,
@@ -1013,7 +1205,13 @@
   "identity": "510f420aaab70664",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "cc013463a974d5a0d5cdba0032a97e7976c726ad1edc04e64012027ea496460c"
+  "uid": "cc013463a974d5a0d5cdba0032a97e7976c726ad1edc04e64012027ea496460c",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-minneapolis-1151454",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 34,
@@ -1044,7 +1242,13 @@
   "collected_at": "2026-12-17T04:57:21.115503+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "6e2261d507732c2b036e0e551174a5d3923ff53234fde7b82c1cd29a3014fa0f"
+  "uid": "6e2261d507732c2b036e0e551174a5d3923ff53234fde7b82c1cd29a3014fa0f",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10466374/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 35,
@@ -1074,7 +1278,13 @@
   "identity": "bd0aae53163d27cf",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "976cd241a942af25145bec0d3c6f2e1f41609e078849a209d6080deac6721921"
+  "uid": "976cd241a942af25145bec0d3c6f2e1f41609e078849a209d6080deac6721921",
+  "bid_url": "https://www.ahschools.us/services/purchasing/individual/~board/services-purchasing-request-for-bids/post/27029b-jackson-ms-skylight-replacement",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "ahschools.us",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 36,
@@ -1103,7 +1313,13 @@
   "collected_at": "2026-12-17T04:56:57.620729+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "523ba790c0d7658f65d8860ac622ed2a8a14b60cda9d5dde94143e29c2e13135"
+  "uid": "523ba790c0d7658f65d8860ac622ed2a8a14b60cda9d5dde94143e29c2e13135",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "Blue Lake WRRF Digester #4 - Met Council 26P049",
+  "stage": "bidding"
  },
  {
   "id": 37,
@@ -1132,7 +1348,13 @@
   "collected_at": "2026-12-17T04:56:57.620766+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "89900827416eaaa2bb230d6133ef3e64b4c499fec20af1062cc3d9b58bacd5f2"
+  "uid": "89900827416eaaa2bb230d6133ef3e64b4c499fec20af1062cc3d9b58bacd5f2",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "Green Line OMF Power Switch Upgrades - Met Council 26P209",
+  "stage": "bidding"
  },
  {
   "id": 38,
@@ -1162,7 +1384,13 @@
   "collected_at": "2026-12-17T04:56:57.621118+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "95874d783259b410cae55759bfeebdab309095657a2c49b0f72d563dbb0667b2"
+  "uid": "95874d783259b410cae55759bfeebdab309095657a2c49b0f72d563dbb0667b2",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "METRO Green Line Extension Excelsior Bridge 27C10 Drainage System - Met Council 26P331 RFQ",
+  "stage": "design"
  },
  {
   "id": 39,
@@ -1192,7 +1420,13 @@
   "identity": "fa6fea0d2c39ff82",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "c94c019e01afc376250f1d6759d36e7b0c9abd49be8c6f92f7e57aad4ba688b4"
+  "uid": "c94c019e01afc376250f1d6759d36e7b0c9abd49be8c6f92f7e57aad4ba688b4",
+  "bid_url": "https://www.anokacountymn.gov/4711/CSAH71SeelyeBrk",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "anokacountymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 40,
@@ -1221,7 +1455,13 @@
   "collected_at": "2026-12-17T04:57:25.423534+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "784ae4c278304b23c80cd238cfb136bb8796748c6e983dc426afc82bcc8f9d36"
+  "uid": "784ae4c278304b23c80cd238cfb136bb8796748c6e983dc426afc82bcc8f9d36",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10476735/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 41,
@@ -1253,7 +1493,13 @@
   "identity": "b99b3448729294f4",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "3bc78091844e533232cbbb68cf1d40ae63b596495ceed1cf878c2fdb3ef3ce95"
+  "uid": "3bc78091844e533232cbbb68cf1d40ae63b596495ceed1cf878c2fdb3ef3ce95",
+  "bid_url": "http://divradar.com/projects/northwood-road-area-street-utility-improvements-phase-2",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "divradar.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 42,
@@ -1287,7 +1533,13 @@
   "collected_at": "2026-12-17T04:57:07.635125+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "64a19bfc5c7fa0aebbc1c689e92e3345aa694eac16a4ca0251c44017da6505b0"
+  "uid": "64a19bfc5c7fa0aebbc1c689e92e3345aa694eac16a4ca0251c44017da6505b0",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10423397/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 43,
@@ -1317,7 +1569,13 @@
   "identity": "f1f3f80b510a8807",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "057834c9428312310aca7c98935ea7796d90a0abc93a7f7d29d15fb1c5775b14"
+  "uid": "057834c9428312310aca7c98935ea7796d90a0abc93a7f7d29d15fb1c5775b14",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-minneapolis-1151455",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 44,
@@ -1346,7 +1604,13 @@
   "identity": "4e43c0e8e0b7e44b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "e16c1e5b3e15af01b97e5e2876038636a839640c5a68ebd16274c6fd8c62a21b"
+  "uid": "e16c1e5b3e15af01b97e5e2876038636a839640c5a68ebd16274c6fd8c62a21b",
+  "bid_url": "https://www.bloomingtonmn.gov/pur/bids-and-requests-proposals-advertisement",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bloomingtonmn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 45,
@@ -1375,7 +1639,13 @@
   "identity": "44ed8e80c94e43c5",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "0c35295cb67292c276b7fd72a6934a0c67a81da17e6f25929eeff0bec4180044"
+  "uid": "0c35295cb67292c276b7fd72a6934a0c67a81da17e6f25929eeff0bec4180044",
+  "bid_url": "https://bidscopeai.com/opportunities/eff5ab14-8a9f-4b4a-848c-a9f94152f3c5",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bidscopeai.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 46,
@@ -1406,7 +1676,13 @@
   "identity": "a623bd1196dd7589",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "07c95b5460a4644c85c0e81740bdd0984f8ba222afb19102732fe1985a0c054c"
+  "uid": "07c95b5460a4644c85c0e81740bdd0984f8ba222afb19102732fe1985a0c054c",
+  "bid_url": "https://bidscopeai.com/opportunities/f3cdd800-3ffe-43bd-97b2-883302ffcd0d",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bidscopeai.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 47,
@@ -1438,7 +1714,13 @@
   "identity": "628eb9d4dd855556",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "373bffa314dcbef6ea236c035c0978676e64c1f9365fcd0b7b7bca48bd41f35a"
+  "uid": "373bffa314dcbef6ea236c035c0978676e64c1f9365fcd0b7b7bca48bd41f35a",
+  "bid_url": "https://bidscopeai.com/opportunities/a7f5daff-e0f0-44ed-95cc-a8f4861e37f6",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bidscopeai.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 48,
@@ -1468,7 +1750,13 @@
   "identity": "074aa8d640226927",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "6d289293e279fcf42b4b61fc5e6c3137c08cd7dd8784d957b4ce6b9b51b42872"
+  "uid": "6d289293e279fcf42b4b61fc5e6c3137c08cd7dd8784d957b4ce6b9b51b42872",
+  "bid_url": "https://bizmoon.ai/updates/406389-metropolitan-airports-commission-call-for-bids-for-2027-terminal-2-apron",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bizmoon.ai",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 49,
@@ -1500,7 +1788,13 @@
   "identity": "94031cc265de52b6",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "36c815f47c53de5bdbabe2ea0b0f893ffdc020185cffed06c057e4ed2024225c"
+  "uid": "36c815f47c53de5bdbabe2ea0b0f893ffdc020185cffed06c057e4ed2024225c",
+  "bid_url": "https://bidscopeai.com/opportunities/43f23637-b7f6-4a8d-81f5-c21211423af2",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bidscopeai.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 50,
@@ -1531,7 +1825,13 @@
   "identity": "21f9e4484332022a",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "8c3efe643edc60feaabb1a0386c2fa20a46f486f830125c4cfaf6799bc3a590a"
+  "uid": "8c3efe643edc60feaabb1a0386c2fa20a46f486f830125c4cfaf6799bc3a590a",
+  "bid_url": "https://www.bizmoon.ai/updates/406383-metropolitan-airports-commission-call-for-bids-for-2027-ado-office-expansion",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bizmoon.ai",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 51,
@@ -1562,7 +1862,13 @@
   "identity": "977346c20cdef585",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "e598698f040ae79f131147a5449ddbfaafaad4fee8ec76dda162fa1b3d4fc386"
+  "uid": "e598698f040ae79f131147a5449ddbfaafaad4fee8ec76dda162fa1b3d4fc386",
+  "bid_url": "https://govtribe.com/opportunity/state-local-contract-opportunity/recs-rfp-design-hvac-controls-vav-upgrade-2000018906",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "govtribe.com",
+  "search_term": "",
+  "stage": "post-bid"
  },
  {
   "id": 52,
@@ -1591,7 +1897,13 @@
   "collected_at": "2026-12-17T04:57:00.053178+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "85f9f1a16676392c02a109afd0b87314422473c72dda857e4c6addb8293f71a1"
+  "uid": "85f9f1a16676392c02a109afd0b87314422473c72dda857e4c6addb8293f71a1",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10228052/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 53,
@@ -1622,7 +1934,13 @@
   "identity": "905b9cdc1f97568d",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "a553f327be3162341574e4a975db4efb2cfcd2151943f0fe8bfb4b94dcddc042"
+  "uid": "a553f327be3162341574e4a975db4efb2cfcd2151943f0fe8bfb4b94dcddc042",
+  "bid_url": "https://publicbidsearch.com/bids/sap-002-617-034-lexington-avenue-broadway-ave-to-185th-ave-columbus-east-bethel-ham-lake-mn-399da1",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 54,
@@ -1652,7 +1970,13 @@
   "identity": "1ed8dfb629d02938",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "0027fd93aea5b26b1f18aed46633231e8b00a9aad73b2866181ec0f50290cee8"
+  "uid": "0027fd93aea5b26b1f18aed46633231e8b00a9aad73b2866181ec0f50290cee8",
+  "bid_url": "https://instantmarkets.com/us/minnesota/anoka/bids",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "instantmarkets.com",
+  "search_term": "CSAH 35 Old Central Ave Rice Creek Bridge Replacement SAP 002-635-015",
+  "stage": "bidding"
  },
  {
   "id": 55,
@@ -1681,7 +2005,13 @@
   "identity": "c541035cb64c14a0",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "78c850675e16b583138b32e26d389e428cd0e0674332f052b15f251c602ce9c3"
+  "uid": "78c850675e16b583138b32e26d389e428cd0e0674332f052b15f251c602ce9c3",
+  "bid_url": "https://www.bloomingtonmn.gov/pur/bids-and-requests-proposals-advertisement",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bloomingtonmn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 56,
@@ -1710,7 +2040,13 @@
   "identity": "986971b7cd457fdd",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "1274a9b6532c7195e9142ace3192e67d079bcd936528a2457f26b4e772262a02"
+  "uid": "1274a9b6532c7195e9142ace3192e67d079bcd936528a2457f26b4e772262a02",
+  "bid_url": "https://publicbidindex.com/bids/minnesota/agency/washington-county/",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "publicbidindex.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 57,
@@ -1738,7 +2074,13 @@
   "identity": "dd402cb4c379c2f1",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "27f3c2143c16bbdf4d4f8c9feef772b07bcf91eaf4ff0d9506bbf62808803b9c"
+  "uid": "27f3c2143c16bbdf4d4f8c9feef772b07bcf91eaf4ff0d9506bbf62808803b9c",
+  "bid_url": "https://www.dot.state.mn.us/materials/pvmtdesign/lccaprojects/lcca-metro-completed.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "dot.state.mn.us",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 58,
@@ -1769,7 +2111,13 @@
   "identity": "d13364210ab49d0b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "a91dc380b46d7ac382226f7f920bdb74cbac40f3b24357484ea5f54395185eb3"
+  "uid": "a91dc380b46d7ac382226f7f920bdb74cbac40f3b24357484ea5f54395185eb3",
+  "bid_url": "https://www.anokacountymn.gov/288/Current-Bids-and-Proposals",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "anokacountymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 59,
@@ -1798,7 +2146,13 @@
   "collected_at": "2026-12-17T04:56:57.620926+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "d66a575d5514b9e3894632012d77ef35ba2976a807e1d1408f96e463426efc34"
+  "uid": "d66a575d5514b9e3894632012d77ef35ba2976a807e1d1408f96e463426efc34",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "8151 and 7122 Siphon Improvements 26P016",
+  "stage": "bidding"
  },
  {
   "id": 60,
@@ -1832,7 +2186,13 @@
   "collected_at": "2026-12-17T04:57:21.717668+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "c8e20bb3f92e048345ec3953d2850205bd053025a973ecf06c80109ba9f041ca"
+  "uid": "c8e20bb3f92e048345ec3953d2850205bd053025a973ecf06c80109ba9f041ca",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10466386/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 61,
@@ -1866,7 +2226,13 @@
   "collected_at": "2026-12-17T04:57:00.638106+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "89260d58504e61f53007fcbb3b580d6d13cd46882dcbd47141183e36953d03dc"
+  "uid": "89260d58504e61f53007fcbb3b580d6d13cd46882dcbd47141183e36953d03dc",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10336561/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 62,
@@ -1900,7 +2266,13 @@
   "collected_at": "2026-12-17T04:57:24.719338+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "ca089e31da2df54dbd5bdd98823b20fa99dcc41f98931f311c2098216503d91b"
+  "uid": "ca089e31da2df54dbd5bdd98823b20fa99dcc41f98931f311c2098216503d91b",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10472593/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 63,
@@ -1932,7 +2304,13 @@
   "identity": "358ed8400bc14af1",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "1651816c805c042a592c6d3de01777d72bba0b4099f8a13d4b149e0bb3c32100"
+  "uid": "1651816c805c042a592c6d3de01777d72bba0b4099f8a13d4b149e0bb3c32100",
+  "bid_url": "https://www.mndot.net/metro/projects/hwy62minneapolis/index.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "mndot.net",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 64,
@@ -1960,7 +2338,13 @@
   "identity": "e0fe4ea6a70189cb",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "1db1f023b6fa6a41cca5ec1ca226a2c314719b02c37184349f38d7c29abf3bd3"
+  "uid": "1db1f023b6fa6a41cca5ec1ca226a2c314719b02c37184349f38d7c29abf3bd3",
+  "bid_url": "https://www.dot.state.mn.us/materials/pvmtdesign/lccaprojects/lcca-metro-completed.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "dot.state.mn.us",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 65,
@@ -1989,7 +2373,13 @@
   "identity": "e24302b9df680f39",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "7234b15f1921b391f8943b8f5ab1f99524712b4ca96ff907ef57591f6e95918c"
+  "uid": "7234b15f1921b391f8943b8f5ab1f99524712b4ca96ff907ef57591f6e95918c",
+  "bid_url": "https://publicbidsearch.com/bids/shady-oak-station-development-site-rfp-hopkins-mn-26a17c",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "planning"
  },
  {
   "id": 66,
@@ -2017,7 +2407,13 @@
   "identity": "07db3b8aadf35772",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "6f7bd48c4127cdc2e80463c15f75d39fbe42433c565ad9a995378370dcf0c75f"
+  "uid": "6f7bd48c4127cdc2e80463c15f75d39fbe42433c565ad9a995378370dcf0c75f",
+  "bid_url": "https://www.dot.state.mn.us/materials/pvmtdesign/lccaprojects/lcca-metro-completed.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "dot.state.mn.us",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 67,
@@ -2048,7 +2444,13 @@
   "identity": "635271333eb0c22c",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "bb837273d9300133d7eb09158a2354882d5c45b5a52476dc26ae02ab91b3608d"
+  "uid": "bb837273d9300133d7eb09158a2354882d5c45b5a52476dc26ae02ab91b3608d",
+  "bid_url": "https://www.mndot.net/metro/projects/robertstreet/index.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "mndot.net",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 68,
@@ -2078,7 +2480,13 @@
   "identity": "2b3fad27f7a1bd6d",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "6d798a937f4f92b2270dcac319fea9f7ed1a5b7456de70bf95bd4132824a7e28"
+  "uid": "6d798a937f4f92b2270dcac319fea9f7ed1a5b7456de70bf95bd4132824a7e28",
+  "bid_url": "https://www.mndot.net/metro/projects/universityavempls/index.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "mndot.net",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 69,
@@ -2108,7 +2516,13 @@
   "identity": "8890b97b41de85c0",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "6130e992376110848eea45ac603116d5782968706bce57869aeea84d5f9d76cb"
+  "uid": "6130e992376110848eea45ac603116d5782968706bce57869aeea84d5f9d76cb",
+  "bid_url": "https://stpaulfeed.com/ramsey-county-seeks-development-partner-for-riversedge-project/",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "stpaulfeed.com",
+  "search_term": "",
+  "stage": "planning"
  },
  {
   "id": 70,
@@ -2136,7 +2550,13 @@
   "identity": "1887394db34be5f7",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "7466a08cc601c93954e7fe285951d5edc53191ed6c918d1bf00376c1e7eb871f"
+  "uid": "7466a08cc601c93954e7fe285951d5edc53191ed6c918d1bf00376c1e7eb871f",
+  "bid_url": "https://www.dot.state.mn.us/materials/pvmtdesign/lccaprojects/lcca-metro-completed.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "dot.state.mn.us",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 71,
@@ -2165,7 +2585,13 @@
   "identity": "bace227a118c5b6e",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "d268ef6beaa8b7938cffcb3880a72fd3eaee19283e1c1a21cd3c9441f081af8b"
+  "uid": "d268ef6beaa8b7938cffcb3880a72fd3eaee19283e1c1a21cd3c9441f081af8b",
+  "bid_url": "https://www.governmentcontracts.us/government-contracts/opportunity-details/44856919702514658.htm",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "governmentcontracts.us",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 72,
@@ -2194,7 +2620,13 @@
   "identity": "77ecb59242f82bfb",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "65a5e8ee82f913687a5d8586fd7113434ef77cbb22c85193f7bea3b88f6968af"
+  "uid": "65a5e8ee82f913687a5d8586fd7113434ef77cbb22c85193f7bea3b88f6968af",
+  "bid_url": "https://www.governmentcontracts.us/government-contracts/opportunity-details/44856919702514658.htm",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "governmentcontracts.us",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 73,
@@ -2224,7 +2656,13 @@
   "identity": "c4fd8b347b2a1929",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "99c2af97e384c85b157af74eb4665a34c4b40bcfa7581e5786f17b8cad95d911"
+  "uid": "99c2af97e384c85b157af74eb4665a34c4b40bcfa7581e5786f17b8cad95d911",
+  "bid_url": "https://archive.org/details/openpublica-blaine-minnesota-civicclerk-blainemn-1352",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "archive.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 74,
@@ -2255,7 +2693,13 @@
   "identity": "becc2460a2dee750",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "0504ae22bd98d70b9e57a398e0346452c25fd85407215d29bc94ea57748100fe"
+  "uid": "0504ae22bd98d70b9e57a398e0346452c25fd85407215d29bc94ea57748100fe",
+  "bid_url": "https://www.stlouisparkmn.gov/Government/Departments-Divisions/Engineering/Construction-Projects/Pavement-Management-2027",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "stlouisparkmn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 75,
@@ -2285,7 +2729,13 @@
   "identity": "1c8846924893bcfc",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "259d85141035a3185551d4fae1b76d8786a648bcd43db1863aba49708511fd80"
+  "uid": "259d85141035a3185551d4fae1b76d8786a648bcd43db1863aba49708511fd80",
+  "bid_url": "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/8642?fileID=26878",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "maplegrovemn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 76,
@@ -2314,7 +2764,13 @@
   "identity": "536b56ca5839a22b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "928ceee5c670ce52ff570d9b2e8eb22a957acf94a3e0e0ee926e44864d4fd3c6"
+  "uid": "928ceee5c670ce52ff570d9b2e8eb22a957acf94a3e0e0ee926e44864d4fd3c6",
+  "bid_url": "https://civiciq.com/public-project/at-its-december-7-2026-meeting-the-council-approved-plans-ebf51370-f871-5839-aca4-5c201906e59d",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 77,
@@ -2344,7 +2800,13 @@
   "identity": "193788172ead0e35",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "18729e3be08bca058a49ed1695f7b0468a609cf3dfd922844f09492254897ee1"
+  "uid": "18729e3be08bca058a49ed1695f7b0468a609cf3dfd922844f09492254897ee1",
+  "bid_url": "https://www.woodburymn.gov/1345/2027-Roadway-Reconstruction-Project",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "woodburymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 78,
@@ -2375,7 +2837,13 @@
   "identity": "4111a025302a7232",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "f3a3ebac7a464914f472c44d73216132a22709b428003f0ff52cb1156f5b1032"
+  "uid": "f3a3ebac7a464914f472c44d73216132a22709b428003f0ff52cb1156f5b1032",
+  "bid_url": "https://www.southmetroscoop.com/blog/apple-valley-147th-street-glazier-roundabout-reconstruction-2027",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "southmetroscoop.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 79,
@@ -2405,7 +2873,13 @@
   "identity": "d7f3da7dbbaeaa1b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "b1fe46036ad778547bf9f35b53de54492f227dfacf4d5a4a776988b516753558"
+  "uid": "b1fe46036ad778547bf9f35b53de54492f227dfacf4d5a4a776988b516753558",
+  "bid_url": "https://app.govly.com/public/signals/264910",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "app.govly.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 80,
@@ -2434,7 +2908,13 @@
   "identity": "97df062e1e8d0e8b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "d271a389bc5e4be2ed54bddcedc2fed061f26f6b9afe17b0c63a5762823ef3e7"
+  "uid": "d271a389bc5e4be2ed54bddcedc2fed061f26f6b9afe17b0c63a5762823ef3e7",
+  "bid_url": "https://coonrapids.myopenminnesota.org/meetings/2026-12-15-city-council-regular-december-15-2026-b2dc029d-a612-4e40-be90-65d7f7c29df0",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "coonrapids.myopenminnesota.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 81,
@@ -2462,7 +2942,13 @@
   "identity": "8ca10dcb1a06bab6",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "912eb27f0d5cc08bb5f02b49c9165e37d40a8dc347963641ea6b4afd377ff4ea"
+  "uid": "912eb27f0d5cc08bb5f02b49c9165e37d40a8dc347963641ea6b4afd377ff4ea",
+  "bid_url": "https://www.brooklyncentermn.gov/government/departments/public-works/engineering/construction-projects/orchard-lane-north-area-improvements",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "brooklyncentermn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 82,
@@ -2491,7 +2977,13 @@
   "identity": "62674c83cd2e5abc",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "67ec548d07c0fe0a0d0e5590ab5e04f125bc8ccd33dd636593f80eace41245f8"
+  "uid": "67ec548d07c0fe0a0d0e5590ab5e04f125bc8ccd33dd636593f80eace41245f8",
+  "bid_url": "https://www.thelocalrecorder.com/api/document/a4ca799a-e269-4b3f-b03d-fed65642a214/content?format=txt",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "thelocalrecorder.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 83,
@@ -2521,7 +3013,13 @@
   "identity": "0385f681e8658713",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "050c58e46925d78980003b207af2f6f0b367b0a41398588bb186bdac65d6fda8"
+  "uid": "050c58e46925d78980003b207af2f6f0b367b0a41398588bb186bdac65d6fda8",
+  "bid_url": "https://civiciq.com/public-project/at-its-december-7-2026-meeting-the-city-council-held-a-f9ec95cb-6e69-50d6-b86c-32778ec74e38",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 84,
@@ -2550,7 +3048,13 @@
   "identity": "add559ee1641a069",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "1b9f49c7c76fa09c0b6b5f0ffd72bfe44b9ff8ed133e51eade3938d789b506e9"
+  "uid": "1b9f49c7c76fa09c0b6b5f0ffd72bfe44b9ff8ed133e51eade3938d789b506e9",
+  "bid_url": "https://www.bettertogetheredina.org/interlachen-blvd",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bettertogetheredina.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 85,
@@ -2583,7 +3087,13 @@
   "identity": "4ca5b879fe1ee667",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "18ca4825263f7810bbcf527ef5a3d01bcc50db256fd3ad8a0a894db0a6caa707"
+  "uid": "18ca4825263f7810bbcf527ef5a3d01bcc50db256fd3ad8a0a894db0a6caa707",
+  "bid_url": "https://coonrapidsmn.gov/1178/Trunk-Highway-610-Additional-Access",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "coonrapidsmn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 86,
@@ -2612,7 +3122,13 @@
   "identity": "b494c6529d15e7b0",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "8d8bc29e9b43807cdc577058be2c1e3662c13826366dfb8f014f478ef0311cbf"
+  "uid": "8d8bc29e9b43807cdc577058be2c1e3662c13826366dfb8f014f478ef0311cbf",
+  "bid_url": "https://minnesotarecord.org/brooklyncenter/meetings/2026-10-26-city-council-oct-26-2026-e07a5c04-d2b1-4af0-a3d2-685c508d0ae7?t=3277",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "minnesotarecord.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 87,
@@ -2642,7 +3158,13 @@
   "identity": "54b64dd0ec6e2add",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "e11290cb864c7e7ce50155b833153d335414c0dfdc7587ba7802250343f61ae5"
+  "uid": "e11290cb864c7e7ce50155b833153d335414c0dfdc7587ba7802250343f61ae5",
+  "bid_url": "https://civiciq.com/public-project/the-council-agenda-scheduled-a-cooperative-agreement-with-837f5a7b-d60a-5972-8e77-65dc7b01e92e",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 88,
@@ -2671,7 +3193,13 @@
   "identity": "18bf9cadb41d669e",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "afc442f533a2ac142ac8245642c9c672ccf57fb69f3a2ee26941167a8cc4ff1c"
+  "uid": "afc442f533a2ac142ac8245642c9c672ccf57fb69f3a2ee26941167a8cc4ff1c",
+  "bid_url": "https://applevalleymn.gov/1316/2027-Street-Improvements-2027-105",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "applevalleymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 89,
@@ -2701,7 +3229,13 @@
   "identity": "0b5d2a1dec99bdfc",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "b1456a785f57d47d57b9a08598457a44f16fcca0bb120beaf7a1bb2531d6ae24"
+  "uid": "b1456a785f57d47d57b9a08598457a44f16fcca0bb120beaf7a1bb2531d6ae24",
+  "bid_url": "https://mytownview.com/minnesota/washington/cottage-grove/meetings/8690-city-council-2026-12-02",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "mytownview.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 90,
@@ -2730,7 +3264,13 @@
   "identity": "cbfbd1f7916f86c3",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "e2df4b53591e875222cbaccc1abbf6e82865f5d11e671a81b688a0dfd769df59"
+  "uid": "e2df4b53591e875222cbaccc1abbf6e82865f5d11e671a81b688a0dfd769df59",
+  "bid_url": "https://minnesotarecord.org/oakdale/issues/2027-street-reconstruction-and-overlay-program",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "minnesotarecord.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 91,
@@ -2761,7 +3301,13 @@
   "identity": "0e641053cda27b68",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "2efcdec717eedae041e506f13ff4f6329c09fb2c706f90872dd863e18025c4a4"
+  "uid": "2efcdec717eedae041e506f13ff4f6329c09fb2c706f90872dd863e18025c4a4",
+  "bid_url": "https://www.richfieldmn.gov/984/Veterans-Park-Complex",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "richfieldmn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 92,
@@ -2790,7 +3336,13 @@
   "identity": "67a154b820f32000",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "de053c5d1358694e1605815eb217295413f70a56428c539f2fa99a74a6812cb9"
+  "uid": "de053c5d1358694e1605815eb217295413f70a56428c539f2fa99a74a6812cb9",
+  "bid_url": "https://www.thelocalrecorder.com/mn/anoka/fridley/analysis/6f6698b3-25b3-4167-ba0a-a1328d1794d9",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "thelocalrecorder.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 93,
@@ -2820,7 +3372,13 @@
   "identity": "c71c950bfd9c8ed9",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "7c32823ef0af236978b33980c243d70e02d638188fb717a60bb71d29f3c04b30"
+  "uid": "7c32823ef0af236978b33980c243d70e02d638188fb717a60bb71d29f3c04b30",
+  "bid_url": "http://minnesotarecord.org/savage/meetings/2026-12-07-savage-oks-5-7m-street-project-after-residents-push-back-on-sidewalk-assessment--0abbea67-e399-47d2-aa21-3173a2823db8",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "minnesotarecord.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 94,
@@ -2848,7 +3406,13 @@
   "identity": "836c025233c48bb5",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "aa8054a256fc8a5b394c7e29a4fbcc50f48729aeab9c385a5d341aadb22723da"
+  "uid": "aa8054a256fc8a5b394c7e29a4fbcc50f48729aeab9c385a5d341aadb22723da",
+  "bid_url": "https://www.plymouthmn.gov/departments/public-works/project-spotlight/street-projects/vinewood-lane-improvements-project",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "plymouthmn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 95,
@@ -2877,7 +3441,13 @@
   "identity": "9a881417247430d5",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "11922dd8a456de31b1f0824bc77cd1c513fbd15bf9e534fcb181de3eff4815dc"
+  "uid": "11922dd8a456de31b1f0824bc77cd1c513fbd15bf9e534fcb181de3eff4815dc",
+  "bid_url": "https://www.stlouisparkmn.gov/Government/Departments-Divisions/Engineering/Construction-Projects/Commercial-Street-Rehabilitation-2027",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "stlouisparkmn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 96,
@@ -2907,7 +3477,13 @@
   "identity": "f47daaf9cec01716",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "07401b450e682a574be10a2a5e390b1e74648145b274245f78d368f7c43f1df6"
+  "uid": "07401b450e682a574be10a2a5e390b1e74648145b274245f78d368f7c43f1df6",
+  "bid_url": "https://www.stpaul.gov/departments/parks-and-recreation/design-construction/current-projects/merriam-park-recreation",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "stpaul.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 97,
@@ -2937,7 +3513,13 @@
   "identity": "2cf8a0857f65a851",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "d0f0d3d0b15adf03628708722d81045fd4361469de7e57c9245971f4c26d36e6"
+  "uid": "d0f0d3d0b15adf03628708722d81045fd4361469de7e57c9245971f4c26d36e6",
+  "bid_url": "https://www.minnetonkamn.gov/Home/Components/News/News/1817/",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "minnetonkamn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 98,
@@ -2968,7 +3550,13 @@
   "identity": "baf9370c805da575",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "437e2dea8c36e89955cb01809e9626937d0d8bae4039940291c401d3c48cf63b"
+  "uid": "437e2dea8c36e89955cb01809e9626937d0d8bae4039940291c401d3c48cf63b",
+  "bid_url": "https://www.mndot.net/metro/projects/3rdaveminneapolis/index.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "mndot.net",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 99,
@@ -2996,7 +3584,13 @@
   "identity": "fe7b9b7645e8d058",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "aaf41aa8fab14e3c4e93ef4c1a8cdd68519f309225f434c5a0fa0bb593d110ca"
+  "uid": "aaf41aa8fab14e3c4e93ef4c1a8cdd68519f309225f434c5a0fa0bb593d110ca",
+  "bid_url": "https://www.carvercountymn.gov/departments/public-works/highway-and-improvement-projects",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "carvercountymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 100,
@@ -3026,7 +3620,13 @@
   "identity": "924447c8a8bd594b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "84101607960b9d3d8fcd58614605049f4a3002772abbdd19a6708fbeb715e993"
+  "uid": "84101607960b9d3d8fcd58614605049f4a3002772abbdd19a6708fbeb715e993",
+  "bid_url": "https://www.carvercountymn.gov/departments/public-works/highway-and-improvement-projects",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "carvercountymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 101,
@@ -3056,7 +3656,13 @@
   "identity": "0520e45da3a0513c",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "27a5cabf2f26b2a3070ca0b657f4d408c83618f2494385ee00079e50ccc7b96d"
+  "uid": "27a5cabf2f26b2a3070ca0b657f4d408c83618f2494385ee00079e50ccc7b96d",
+  "bid_url": "https://www.carvercountymn.gov/departments/public-works/highway-and-improvement-projects",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "carvercountymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 102,
@@ -3086,7 +3692,13 @@
   "identity": "0198ca1b80bee93d",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "5f07219e9abc417090af14e63b649af1b6721cae4ea6bbdc6680d4fcd2be3809"
+  "uid": "5f07219e9abc417090af14e63b649af1b6721cae4ea6bbdc6680d4fcd2be3809",
+  "bid_url": "https://priorlakeevents.com/?p=12300",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "priorlakeevents.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 103,
@@ -3117,7 +3729,13 @@
   "identity": "24d5b4b9bff0ab9a",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "004b17e1e4da7440b2549a500bf5f4a1babcc7187ec9a0a882c13c8e1725f1c4"
+  "uid": "004b17e1e4da7440b2549a500bf5f4a1babcc7187ec9a0a882c13c8e1725f1c4",
+  "bid_url": "https://17826-ixonia-ave-lakeville-mn.huzi.site/blog/lakeville-week-ahead-december-14-20-2026/",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "17826-ixonia-ave-lakeville-mn.huzi.site",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 104,
@@ -3147,7 +3765,13 @@
   "identity": "1ae77b3265eb0194",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "7853bf476f15f3fe25de91632595ebbdbf0e6091816ab3e552f147bec447118e"
+  "uid": "7853bf476f15f3fe25de91632595ebbdbf0e6091816ab3e552f147bec447118e",
+  "bid_url": "https://www.stpaul.gov/news/city-saint-paul-opens-applications-summit-avenue-community-advisory-committee",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "stpaul.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 105,
@@ -3179,7 +3803,13 @@
   "identity": "f4b8964c5f77e95d",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "7f8f1618c2743c82562b4bcb35e4362e90e82a433093e43a87a9edff3842fba2"
+  "uid": "7f8f1618c2743c82562b4bcb35e4362e90e82a433093e43a87a9edff3842fba2",
+  "bid_url": "https://www.dot.state.mn.us/designbuild/i494-airport/index.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "dot.state.mn.us",
+  "search_term": "",
+  "stage": "post-bid"
  },
  {
   "id": 106,
@@ -3210,7 +3840,13 @@
   "identity": "2650462077459e17",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "bf2554b3c2809fdb6c26fd045c7227d1638739777c908eee2bcd4d281f08fac7"
+  "uid": "bf2554b3c2809fdb6c26fd045c7227d1638739777c908eee2bcd4d281f08fac7",
+  "bid_url": "https://www.dot.state.mn.us/designbuild/hwy13-nicollet/index.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "dot.state.mn.us",
+  "search_term": "",
+  "stage": "post-bid"
  },
  {
   "id": 107,
@@ -3241,7 +3877,13 @@
   "identity": "c91745135033fa9e",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "49fb221e0d265107f9608ee88df27b5599315913b04b4d1a1279b36838051f43"
+  "uid": "49fb221e0d265107f9608ee88df27b5599315913b04b4d1a1279b36838051f43",
+  "bid_url": "https://www.brooklynpark.org/wp-content/uploads/2026/08/ccep082426rm.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "brooklynpark.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 108,
@@ -3271,7 +3913,13 @@
   "identity": "047c764c5a1b7eab",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "ea173d930ab633f336fb093d2ced3d8f362de9626c4c46cc9b1c28487c77383a"
+  "uid": "ea173d930ab633f336fb093d2ced3d8f362de9626c4c46cc9b1c28487c77383a",
+  "bid_url": "https://stories.opengov.com/cityofoakdalemn/published/FUiV895YUam",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "stories.opengov.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 109,
@@ -3301,7 +3949,13 @@
   "identity": "021e23c74e05585b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "88df3bc28f8210efe4b9bd02dfbd1fc2854a04bb249510f73800e9fb91ef1da7"
+  "uid": "88df3bc28f8210efe4b9bd02dfbd1fc2854a04bb249510f73800e9fb91ef1da7",
+  "bid_url": "https://minnesotarecord.org/roseville/issues?time=30d",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "minnesotarecord.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 110,
@@ -3332,7 +3986,13 @@
   "identity": "0da14a8360732133",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "10c7d73c8c452c07edd783f03000855e1b4b317d4ce575452a0c8b8294be975f"
+  "uid": "10c7d73c8c452c07edd783f03000855e1b4b317d4ce575452a0c8b8294be975f",
+  "bid_url": "https://govtribe.com/opportunity/state-local-contract-opportunity/construction-manager-for-coffman-memorial-union-renovations-01064253530a",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "govtribe.com",
+  "search_term": "",
+  "stage": "post-bid"
  },
  {
   "id": 111,
@@ -3363,7 +4023,13 @@
   "identity": "31939ae3c2aad01b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "d6c94423611724dece5853b30f1e0117cce284e6dc792dd2cedb16b511797357"
+  "uid": "d6c94423611724dece5853b30f1e0117cce284e6dc792dd2cedb16b511797357",
+  "bid_url": "https://finance-commerce.com/2026/01/u-of-m-st-paul-campus-center-library-design/",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "finance-commerce.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 112,
@@ -3393,7 +4059,13 @@
   "identity": "aa26b2918e85f9ae",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "e92a90ac190093e3280ee7af7e4ba08c5e4b216d1f22775382db9f02b4549668"
+  "uid": "e92a90ac190093e3280ee7af7e4ba08c5e4b216d1f22775382db9f02b4549668",
+  "bid_url": "https://www.lrl.mn.gov/docs/2026/mandated/260227/minnesota-state.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "lrl.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 113,
@@ -3423,7 +4095,13 @@
   "identity": "5a33dea244a5608c",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "dd24fb58ef637fe9906afc2ea0f7a09a4749507569126916fabf366eeae49405"
+  "uid": "dd24fb58ef637fe9906afc2ea0f7a09a4749507569126916fabf366eeae49405",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 114,
@@ -3453,7 +4131,13 @@
   "identity": "44450d2ba4d183e3",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "8291b2b886581d0d0a4b249effb7ac9651217223720a25066dee266ec6b5ecaf"
+  "uid": "8291b2b886581d0d0a4b249effb7ac9651217223720a25066dee266ec6b5ecaf",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 115,
@@ -3481,7 +4165,13 @@
   "identity": "9c659a4da2d02b97",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "a1f14e090b11859df798f492e786fb25c4f8cc17f526096010ed6b47bc4df70a"
+  "uid": "a1f14e090b11859df798f492e786fb25c4f8cc17f526096010ed6b47bc4df70a",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 116,
@@ -3509,7 +4199,13 @@
   "identity": "a8a5814a60bcdf16",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "ea45037ff0e5117495b7a518fa6aa56a417c31d33f9a5d0f4d82b4e931e0813d"
+  "uid": "ea45037ff0e5117495b7a518fa6aa56a417c31d33f9a5d0f4d82b4e931e0813d",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 117,
@@ -3539,7 +4235,13 @@
   "identity": "d2d6bee12439ace1",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "c9309851aa819a8e0b54b03ff074742d3b6f58d7249bc8e64d660856bf1ea1d8"
+  "uid": "c9309851aa819a8e0b54b03ff074742d3b6f58d7249bc8e64d660856bf1ea1d8",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 118,
@@ -3568,7 +4270,13 @@
   "identity": "7423b4bbb60396b8",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "adbe191a2e742b90d24301702cd61dee2fbb31734e0c2374a6db493cf2b00128"
+  "uid": "adbe191a2e742b90d24301702cd61dee2fbb31734e0c2374a6db493cf2b00128",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 119,
@@ -3596,7 +4304,13 @@
   "identity": "15c1c9487860fc27",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "e415d3d4b198a7f140eaf9849ed89081eaebf136e2b7bfabcbb53a5f1e57c088"
+  "uid": "e415d3d4b198a7f140eaf9849ed89081eaebf136e2b7bfabcbb53a5f1e57c088",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 120,
@@ -3624,7 +4338,13 @@
   "identity": "701529c7df3c2cfb",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "0daa28bd38d148e3335c8734ae3ba301b29102a80d6f7d0c16ca2d1e9c777f8f"
+  "uid": "0daa28bd38d148e3335c8734ae3ba301b29102a80d6f7d0c16ca2d1e9c777f8f",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 121,
@@ -3655,7 +4375,13 @@
   "identity": "4eb9a73aec9aed62",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "ab1e4d3bdeeff2d99f11cfd2b08b7de4a321b9175227210af989fab5916bbc94"
+  "uid": "ab1e4d3bdeeff2d99f11cfd2b08b7de4a321b9175227210af989fab5916bbc94",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 122,
@@ -3686,7 +4412,13 @@
   "identity": "03542fc2ccb65769",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "6d0045b3ab7ceef4b0552ceb56de1434328a797d6e19032235be28e9d236303b"
+  "uid": "6d0045b3ab7ceef4b0552ceb56de1434328a797d6e19032235be28e9d236303b",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 123,
@@ -3716,7 +4448,13 @@
   "identity": "f67cf25952c5a7b4",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "c84ed2a6907220480d64353c61e8a6e50eba87f020dd00edb371aa01b4fbadac"
+  "uid": "c84ed2a6907220480d64353c61e8a6e50eba87f020dd00edb371aa01b4fbadac",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 124,
@@ -3747,7 +4485,13 @@
   "identity": "cd8fabdcd2c01c3e",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "170e05b4d313d5d3fd5b3fb89a0f68bc7c7e57d530b53f08790b2891fbb8c45b"
+  "uid": "170e05b4d313d5d3fd5b3fb89a0f68bc7c7e57d530b53f08790b2891fbb8c45b",
+  "bid_url": "https://www.house.mn.gov/comm/docs/ItBprgWLuEKXG6ibWOr4wQ.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "house.mn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 125,
@@ -3777,7 +4521,13 @@
   "identity": "ba62e61f669f9466",
   "walkthrough_iso": "2026-12-10",
   "award_iso": null,
-  "uid": "13db09b365ab5b9de4b863c4c8c266b49814d9ff8f32c50d6cbd8394d5bfa4c1"
+  "uid": "13db09b365ab5b9de4b863c4c8c266b49814d9ff8f32c50d6cbd8394d5bfa4c1",
+  "bid_url": "https://www.minnesotabids.com/government-agencies/hennepin/minneapolis-city-of---procurement-office-1800/15167178-minneapolis-restack-renovations.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "minnesotabids.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 126,
@@ -3807,7 +4557,13 @@
   "identity": "f0e5c2f2727e0a6f",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "7cb0fa1e6b55718fe8fc677a01572d6c8b6ffc5ddba41267e9bd9f5d0ec79447"
+  "uid": "7cb0fa1e6b55718fe8fc677a01572d6c8b6ffc5ddba41267e9bd9f5d0ec79447",
+  "bid_url": "https://publicbidsearch.com/bids/red-oak-roof-replacement-mn-e351b0",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 127,
@@ -3838,7 +4594,13 @@
   "identity": "c64d43334be9eb6a",
   "walkthrough_iso": "2026-11-30",
   "award_iso": null,
-  "uid": "cae95881bb83037bef7e7cea12c4d4f3398d94cde5a6a2de0d58ade8a652626a"
+  "uid": "cae95881bb83037bef7e7cea12c4d4f3398d94cde5a6a2de0d58ade8a652626a",
+  "bid_url": "https://publicbidsearch.com/bids/advertisement-to-bid-gatewood-elementary-school-2027-hopkins-mn-629310",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 128,
@@ -3868,7 +4630,13 @@
   "identity": "quest:10434909",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "c284d1b79f11e9e1ff05a954c9234af5371fb476b82ead3687ad3bbb5c555ae9"
+  "uid": "c284d1b79f11e9e1ff05a954c9234af5371fb476b82ead3687ad3bbb5c555ae9",
+  "bid_url": "https://publicbidsearch.com/bids/minneapolis-schools-fy27-bethune-arts-elementary-roofing-minneapolis-mn-03f101",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 129,
@@ -3897,7 +4665,13 @@
   "collected_at": "2026-12-17T04:57:10.666709+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "2598333e69e7ec376f042b3273db94a26379474bb8e56a96fd2449fa52ef5b20"
+  "uid": "2598333e69e7ec376f042b3273db94a26379474bb8e56a96fd2449fa52ef5b20",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10434910/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 130,
@@ -3926,7 +4700,13 @@
   "identity": "75f883f7e2daeebc",
   "walkthrough_iso": "2026-12-28",
   "award_iso": null,
-  "uid": "36d2f40df1a720b8c11a57a7681b0e09b4e0fab503dab942234da3e1086391b6"
+  "uid": "36d2f40df1a720b8c11a57a7681b0e09b4e0fab503dab942234da3e1086391b6",
+  "bid_url": "https://publicbidsearch.com/bids/remodel-of-a-vacant-home-st-paul-mn-add425",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 131,
@@ -3957,7 +4737,13 @@
   "identity": "quest:10410063",
   "walkthrough_iso": null,
   "award_iso": "2027-01-26",
-  "uid": "394875a732ab3653d4462aa39599ce1630189e2a52fa94af3283db8ca5200366"
+  "uid": "394875a732ab3653d4462aa39599ce1630189e2a52fa94af3283db8ca5200366",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-ramsey-1152502",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 132,
@@ -3987,7 +4773,13 @@
   "collected_at": "2026-12-17T04:57:05.704958+00:00",
   "walkthrough_iso": null,
   "award_iso": "2027-01-26",
-  "uid": "d423307a43a44ead71482d14c525828aca6a481e18ea0b2f40ab77dbf8b602b9"
+  "uid": "d423307a43a44ead71482d14c525828aca6a481e18ea0b2f40ab77dbf8b602b9",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10421296/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 133,
@@ -4018,7 +4810,13 @@
   "collected_at": "2026-12-17T04:57:02.815408+00:00",
   "walkthrough_iso": null,
   "award_iso": "2027-01-26",
-  "uid": "5a4298503af627eaa304a4ed7015d4c4c9858099368d9bc70036bb46891d7c44"
+  "uid": "5a4298503af627eaa304a4ed7015d4c4c9858099368d9bc70036bb46891d7c44",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10410067/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 134,
@@ -4049,7 +4847,13 @@
   "identity": "e6cb3255b0889ae9",
   "walkthrough_iso": null,
   "award_iso": "2027-01-26",
-  "uid": "30179274da4474eb9cd6fe43487a5dc4fad32c381bcb367a7c4e750f6969d93d"
+  "uid": "30179274da4474eb9cd6fe43487a5dc4fad32c381bcb367a7c4e750f6969d93d",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-ramsey-1152505",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 135,
@@ -4077,7 +4881,13 @@
   "identity": "107ceb24b25d9b6d",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "22c20cdcf148da5031720277c8205462fc3a0294a842e8d7ee4007641ad8a796"
+  "uid": "22c20cdcf148da5031720277c8205462fc3a0294a842e8d7ee4007641ad8a796",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-ramsey-1152500",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 136,
@@ -4106,7 +4916,13 @@
   "collected_at": "2026-12-17T04:57:04.783014+00:00",
   "walkthrough_iso": null,
   "award_iso": "2027-01-26",
-  "uid": "c1806b72949ec711b8c63b3a3da6979a71e3aa01c73f0918c3afafe4fdfee7dd"
+  "uid": "c1806b72949ec711b8c63b3a3da6979a71e3aa01c73f0918c3afafe4fdfee7dd",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10421291/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 137,
@@ -4140,7 +4956,13 @@
   "collected_at": "2026-12-17T04:57:20.520539+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "1add78005def88fefc72890fd5f8a083bb7eb815e550a046426cb8a009167bb5"
+  "uid": "1add78005def88fefc72890fd5f8a083bb7eb815e550a046426cb8a009167bb5",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10466373/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 138,
@@ -4169,7 +4991,13 @@
   "collected_at": "2026-12-17T04:57:08.331945+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "4e843140e13617b93da739a9865f9bc36a1bb159c0d456a0b3a57e2ada8491e9"
+  "uid": "4e843140e13617b93da739a9865f9bc36a1bb159c0d456a0b3a57e2ada8491e9",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10434908/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 139,
@@ -4197,7 +5025,13 @@
   "identity": "1fbf9461cd6488d1",
   "walkthrough_iso": "2027-01-19",
   "award_iso": null,
-  "uid": "8f50aa85d29e66ed5d368dc6eabe2b78f130d9c48533f480d221376004ae4b66"
+  "uid": "8f50aa85d29e66ed5d368dc6eabe2b78f130d9c48533f480d221376004ae4b66",
+  "bid_url": "https://civiciq.com/public-rfp/special-school-district-no-1-fy27-webster-school-roofing-replacement-27-2707-2027",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 140,
@@ -4227,7 +5061,13 @@
   "identity": "3335bf8b735d9513",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "c830cae058d18dad491f2f07c5728b471917101cbb17bd269d61c9a6c694c92c"
+  "uid": "c830cae058d18dad491f2f07c5728b471917101cbb17bd269d61c9a6c694c92c",
+  "bid_url": "https://publicbidsearch.com/agencies/minnesota-dot",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 141,
@@ -4259,7 +5099,13 @@
   "collected_at": "2026-12-17T04:57:24.121955+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "a6acde1cf5a83aea165a145c92f634c88e674678881b2857f6f76c12d7ed2021"
+  "uid": "a6acde1cf5a83aea165a145c92f634c88e674678881b2857f6f76c12d7ed2021",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10467444/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 142,
@@ -4291,7 +5137,13 @@
   "identity": "a1c83fce5ba4d8e0",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "beff9da87e2987d9f976ee6ed35f4626d197a5f79d15c16482686c538a1e420f"
+  "uid": "beff9da87e2987d9f976ee6ed35f4626d197a5f79d15c16482686c538a1e420f",
+  "bid_url": "https://dailyrochesternews.com/news/2026-12-11/dmc-funding",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "dailyrochesternews.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 143,
@@ -4323,7 +5175,13 @@
   "identity": "8427bdcb3f4aa441",
   "walkthrough_iso": "2026-12-16",
   "award_iso": null,
-  "uid": "8a08f5ff47b9a46dd33d5eebca73ba4bf39cf98958ab6bcf520dbee81bf06b20"
+  "uid": "8a08f5ff47b9a46dd33d5eebca73ba4bf39cf98958ab6bcf520dbee81bf06b20",
+  "bid_url": "https://publicbidsearch.com/bids/mndot-pt-st-cloud-hq-mechanics-shop-addition-project-26-07-mn-5c7a92",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 144,
@@ -4351,7 +5209,13 @@
   "identity": "c2ea413350adf9a1",
   "walkthrough_iso": null,
   "award_iso": "2027-01-25",
-  "uid": "39076e842c30d80f11973c3af722ce7549ea8672225d444f8a9fc81afd625631"
+  "uid": "39076e842c30d80f11973c3af722ce7549ea8672225d444f8a9fc81afd625631",
+  "bid_url": "https://civiciq.com/public-rfp/city-of-st-cloud-rfq-for-water-main-materials-procurement-pan-park-neighborhood-improvements-phase-6-2027",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "design"
  },
  {
   "id": 145,
@@ -4380,7 +5244,13 @@
   "collected_at": "2026-12-17T04:57:17.630914+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "22032769a2867840e3d828d9af4b18d91a89b684935110282655a06deaf10d4d"
+  "uid": "22032769a2867840e3d828d9af4b18d91a89b684935110282655a06deaf10d4d",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10460513/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 146,
@@ -4409,7 +5279,13 @@
   "collected_at": "2026-12-17T04:57:22.522182+00:00",
   "walkthrough_iso": "2026-12-10",
   "award_iso": null,
-  "uid": "817fb4d1b749be2cf67d6353f72e806d02010d3530dea96e5b7c77e42ca2fe80"
+  "uid": "817fb4d1b749be2cf67d6353f72e806d02010d3530dea96e5b7c77e42ca2fe80",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10466407/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 147,
@@ -4438,7 +5314,13 @@
   "collected_at": "2026-12-17T04:57:23.400838+00:00",
   "walkthrough_iso": "2026-12-10",
   "award_iso": null,
-  "uid": "24fa9fc7fa2808619e5e448df706fd071b3df257d2c46328ff87f462a3aff1db"
+  "uid": "24fa9fc7fa2808619e5e448df706fd071b3df257d2c46328ff87f462a3aff1db",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10466412/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 148,
@@ -4467,7 +5349,13 @@
   "collected_at": "2026-12-17T04:57:26.147175+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "e05d3abf83cbc089aa249b193b9f48f6e330f3a0082ea8a8200bb7064fc237cb"
+  "uid": "e05d3abf83cbc089aa249b193b9f48f6e330f3a0082ea8a8200bb7064fc237cb",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10478325/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 149,
@@ -4496,7 +5384,13 @@
   "collected_at": "2026-12-17T04:57:18.635281+00:00",
   "walkthrough_iso": "2026-12-16",
   "award_iso": null,
-  "uid": "3e075a618804833a34cbb6c791ab310130c1c4c0071e0c57b617fa00bba655e8"
+  "uid": "3e075a618804833a34cbb6c791ab310130c1c4c0071e0c57b617fa00bba655e8",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10466317/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 150,
@@ -4525,7 +5419,13 @@
   "collected_at": "2026-12-17T04:57:19.574247+00:00",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "15204822aa72d4bda8de96e8d338d199106829d9d2bdbee9878a49f8ea6fabe1"
+  "uid": "15204822aa72d4bda8de96e8d338d199106829d9d2bdbee9878a49f8ea6fabe1",
+  "bid_url": "https://qcpi.questcdn.com/cdn/posting/10466360/?group=6506969&provider=6506969",
+  "link_kind": "specific",
+  "login_required": true,
+  "portal": "QuestCDN",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 151,
@@ -4555,7 +5455,13 @@
   "identity": "6fc4d5aeffcba203",
   "walkthrough_iso": "2026-12-14",
   "award_iso": null,
-  "uid": "7bf1a9369e036600d63cc6846f115de5e23e531eb44ca33732186984791e7d91"
+  "uid": "7bf1a9369e036600d63cc6846f115de5e23e531eb44ca33732186984791e7d91",
+  "bid_url": "https://starbridge.ai/rfp/eau-claire-prairie-ridge-early-learning-school-mechanical",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "starbridge.ai",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 152,
@@ -4586,7 +5492,13 @@
   "identity": "ba803374bb03e5cd",
   "walkthrough_iso": "2026-12-29",
   "award_iso": null,
-  "uid": "d51e76f8a81753bde5b773e3a715896114ab1426250d50719b2570aa9caafdf6"
+  "uid": "d51e76f8a81753bde5b773e3a715896114ab1426250d50719b2570aa9caafdf6",
+  "bid_url": "https://www.wisconsinbids.com/government-agencies/eau-claire/eau-claire-area-school-district-160474/15156298-eau-claire-flynn-elementary-school-chiller-replacement-project.html",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "wisconsinbids.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 153,
@@ -4616,7 +5528,13 @@
   "identity": "2bf0760a1e82071c",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "01ace67dac11d8953247ec12760f221a4e13df1235d03b78f144252aea7cb0da"
+  "uid": "01ace67dac11d8953247ec12760f221a4e13df1235d03b78f144252aea7cb0da",
+  "bid_url": "https://projects.constructconnect.com/details/6727616-c-eau-claire-dewey-st&find_loc=wisconsin-54701",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "projects.constructconnect.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 154,
@@ -4649,7 +5567,13 @@
   "identity": "35d238a1d9c1ce16",
   "walkthrough_iso": "2026-12-03",
   "award_iso": null,
-  "uid": "5efe526e65ab9df3314622dcd89d5e917dbfed18495c140a6e60d5dd00ec93f6"
+  "uid": "5efe526e65ab9df3314622dcd89d5e917dbfed18495c140a6e60d5dd00ec93f6",
+  "bid_url": "https://app.buildingconnected.com/public/5757529c4425ca0a0029307b/projects/6b04409ec727096661191f2a",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "app.buildingconnected.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 155,
@@ -4680,7 +5604,13 @@
   "identity": "7d015d1c1bde7e04",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "3b6ebd904c878a8965b72197bb6f85cbdd6fb0d2339755d03208be502d0e1112"
+  "uid": "3b6ebd904c878a8965b72197bb6f85cbdd6fb0d2339755d03208be502d0e1112",
+  "bid_url": "https://www.construction.com/projects/2027-elk-river-high-school-renovations-202600479797",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "construction.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 156,
@@ -4712,7 +5642,13 @@
   "identity": "6fb08ccd34261b38",
   "walkthrough_iso": "2026-12-08",
   "award_iso": null,
-  "uid": "156c6b72b3eae77ec691535468863be97a6525107f962ef21c42f74223d5c8d7"
+  "uid": "156c6b72b3eae77ec691535468863be97a6525107f962ef21c42f74223d5c8d7",
+  "bid_url": "https://www.dasselcokato.com/articles/dc-school-pn/dassel-cokato-schools-independent-school-district-466-4852-reardon-ave-sw-cokato-minnesota-55321-call-for-bids/",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "dasselcokato.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 157,
@@ -4746,7 +5682,13 @@
   "identity": "b8dcb06ec5066890",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "b005bfa83db7f8ac72e11bb0366baf7b65f224f9bb74be455f1be09b128fcffe"
+  "uid": "b005bfa83db7f8ac72e11bb0366baf7b65f224f9bb74be455f1be09b128fcffe",
+  "bid_url": "https://bidscopeai.com/opportunities/733728ef-8222-4e09-9e42-2767daca9fe1",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bidscopeai.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 158,
@@ -4778,7 +5720,13 @@
   "identity": "eb22e3c42d0f7c62",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "b10e02a685b0d72acd7402522902e2efc0fa51d1d42b834d51cf2e53bf75d02b"
+  "uid": "b10e02a685b0d72acd7402522902e2efc0fa51d1d42b834d51cf2e53bf75d02b",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-austin-1146453",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 159,
@@ -4809,7 +5757,13 @@
   "identity": "46e6bc4398387f3c",
   "walkthrough_iso": "2026-11-30",
   "award_iso": null,
-  "uid": "4357dd955bfc3ff3a5e5f079145f4e3b9bbda48b8d1990481289c2d9aa811381"
+  "uid": "4357dd955bfc3ff3a5e5f079145f4e3b9bbda48b8d1990481289c2d9aa811381",
+  "bid_url": "https://bidscopeai.com/opportunities/47d84192-2f18-41f4-9442-4d2b8ca3948b",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bidscopeai.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 160,
@@ -4839,7 +5793,13 @@
   "identity": "56755906bd148c5f",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "e2fe69f1e7a90299f638293f0f6dc0c8a25842672a691169ac1da085526d7dc2"
+  "uid": "e2fe69f1e7a90299f638293f0f6dc0c8a25842672a691169ac1da085526d7dc2",
+  "bid_url": "https://bidbanana.com/minnesota-construction-bids-rfp",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bidbanana.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 161,
@@ -4871,7 +5831,13 @@
   "identity": "b8956fb1e6d2049f",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "78a4afff021ae54c23a922e19744bd9e555f7b6c99fcd2674b8bfcc43d1e0e46"
+  "uid": "78a4afff021ae54c23a922e19744bd9e555f7b6c99fcd2674b8bfcc43d1e0e46",
+  "bid_url": "https://visualping.io/pages/minnetonka-public-schools-minnesota-rfps-alerts-4924910",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "visualping.io",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 162,
@@ -4903,7 +5869,13 @@
   "identity": "6056f86f32a08570",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "c30e045a22671a5cf1692e5bd58210043531757477d73a9d31131bc005432555"
+  "uid": "c30e045a22671a5cf1692e5bd58210043531757477d73a9d31131bc005432555",
+  "bid_url": "https://visualping.io/pages/minnetonka-public-schools-minnesota-rfps-alerts-4924910",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "visualping.io",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 163,
@@ -4933,7 +5905,13 @@
   "identity": "71a02c97ef800927",
   "walkthrough_iso": "2026-12-09",
   "award_iso": null,
-  "uid": "ba7d24a6ce793bd692dd55f137585e679409a070367a04c6fd4c4e43882bfb64"
+  "uid": "ba7d24a6ce793bd692dd55f137585e679409a070367a04c6fd4c4e43882bfb64",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-saint-paul-1145175",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 164,
@@ -4963,7 +5941,13 @@
   "identity": "084881cef74e379e",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "013bd60edf533209372bd1f5b26ca3ed43790cd9c07ac7aed41669e17cbee481"
+  "uid": "013bd60edf533209372bd1f5b26ca3ed43790cd9c07ac7aed41669e17cbee481",
+  "bid_url": "https://www.construction.com/projects/east-middle-school-carpet-replacement-202600475142",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "construction.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 165,
@@ -4993,7 +5977,13 @@
   "identity": "71d3b6618ca93935",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "3bf1834e99cd42a65e8c00c887b51dcdadc7d4c5a264ba9a6ab42caf7d2beda9"
+  "uid": "3bf1834e99cd42a65e8c00c887b51dcdadc7d4c5a264ba9a6ab42caf7d2beda9",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-chisago-city-1142944",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 166,
@@ -5026,7 +6016,13 @@
   "identity": "6224b427192a22d2",
   "walkthrough_iso": "2026-12-22",
   "award_iso": null,
-  "uid": "fd9d04fbdb37669fe93ea7f86aa339ce2d25f56c72626521aa8a74ac56108e72"
+  "uid": "fd9d04fbdb37669fe93ea7f86aa339ce2d25f56c72626521aa8a74ac56108e72",
+  "bid_url": "https://civiciq.com/public-rfp/mounds-view-public-schools-enterprise-pa-bell-system-solution-rfp-2026-chippewa-middle-school",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 167,
@@ -5056,7 +6052,13 @@
   "identity": "669017c5108a995e",
   "walkthrough_iso": "2027-01-06",
   "award_iso": null,
-  "uid": "f9430630347c58abae3278beeddf832365a8c6efaafca58dfe59afdb952f40ab"
+  "uid": "f9430630347c58abae3278beeddf832365a8c6efaafca58dfe59afdb952f40ab",
+  "bid_url": "https://bidscopeai.com/opportunities/c8a81b8d-512b-4e6d-aa16-3a27a4749e2e",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bidscopeai.com",
+  "search_term": "",
+  "stage": "design"
  },
  {
   "id": 168,
@@ -5088,7 +6090,13 @@
   "identity": "0ff1388702c29152",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "ee5b0bd6c1cca3b723855e539afe31efe4ac01a3c8ef0de6626996e05ac4c69f"
+  "uid": "ee5b0bd6c1cca3b723855e539afe31efe4ac01a3c8ef0de6626996e05ac4c69f",
+  "bid_url": "https://bidscopeai.com/lists/anoka-county-minnesota",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bidscopeai.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 169,
@@ -5120,7 +6128,13 @@
   "identity": "bcb967f4732a4ad7",
   "walkthrough_iso": null,
   "award_iso": "2027-03-01",
-  "uid": "be8e9a898f802b0daa59a02ce5e3c2e8830bddddcf7edb81741e4ed97c7d1f1f"
+  "uid": "be8e9a898f802b0daa59a02ce5e3c2e8830bddddcf7edb81741e4ed97c7d1f1f",
+  "bid_url": "https://connex.rtvision.com/contract/out-for-bid/59303",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "connex.rtvision.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 170,
@@ -5150,7 +6164,13 @@
   "identity": "2534cd6f24c33fe4",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "a75f65cfb04b1ee00560082c4051cd684455a0bf8ebe4f9854559b2d6c76a9f5"
+  "uid": "a75f65cfb04b1ee00560082c4051cd684455a0bf8ebe4f9854559b2d6c76a9f5",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-wayzata-1150231",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 171,
@@ -5178,7 +6198,13 @@
   "identity": "83a22fbde9f21aea",
   "walkthrough_iso": null,
   "award_iso": "2027-01-31",
-  "uid": "82f60e76617484abde4249f6be24cccb372a39af70ee61ec1a4822130f3a3bad"
+  "uid": "82f60e76617484abde4249f6be24cccb372a39af70ee61ec1a4822130f3a3bad",
+  "bid_url": "https://mphaonline.org/wp-content/uploads/2026/10/MPHA_BIH-PBV-RFP-2026.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "mphaonline.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 172,
@@ -5210,7 +6236,13 @@
   "identity": "af094dbfc93161c5",
   "walkthrough_iso": "2026-12-02",
   "award_iso": null,
-  "uid": "441f13fcb83b7e3e56db2f9a1562e930ab5f98f11ae2e60bf1e2ac4f42fd81e0"
+  "uid": "441f13fcb83b7e3e56db2f9a1562e930ab5f98f11ae2e60bf1e2ac4f42fd81e0",
+  "bid_url": "https://publicbidsearch.com/bids/exterior-envelope-repairs-final-phase-at-dunedin-hi-rise-st-paul-mn-d1fc96",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 173,
@@ -5239,7 +6271,13 @@
   "identity": "0c0672944ad4215c",
   "walkthrough_iso": "2026-12-10",
   "award_iso": null,
-  "uid": "9e2ae01cfbd966cdf80dc8aded52aca8cc278867cd297aa1cc108307dce08414"
+  "uid": "9e2ae01cfbd966cdf80dc8aded52aca8cc278867cd297aa1cc108307dce08414",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-eagan-1143004",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 174,
@@ -5269,7 +6307,13 @@
   "identity": "e73eb32fbc329edc",
   "walkthrough_iso": null,
   "award_iso": "2027-01-15",
-  "uid": "0f0052c1e541ef565b007eeccf5e5434774d6e53e56b928ef0c365df2eded031"
+  "uid": "0f0052c1e541ef565b007eeccf5e5434774d6e53e56b928ef0c365df2eded031",
+  "bid_url": "https://bidscopeai.com/opportunities/7f947631-2d36-48fb-b033-c1ef55f1dd19",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "bidscopeai.com",
+  "search_term": "",
+  "stage": "design"
  },
  {
   "id": 175,
@@ -5300,7 +6344,13 @@
   "identity": "16d31bb2f70ecf62",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "ae9301d39a0ae14e228b5a58e11b4b4d38fe9c5faa4f07c9d048454885f92bf1"
+  "uid": "ae9301d39a0ae14e228b5a58e11b4b4d38fe9c5faa4f07c9d048454885f92bf1",
+  "bid_url": "https://civiciq.com/public-project/at-its-december-1-2026-meeting-the-council-was-asked-to-ed1d99f6-9b96-525a-8d8f-caa983421a91",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 176,
@@ -5330,7 +6380,13 @@
   "identity": "d757b2745a02b07c",
   "walkthrough_iso": null,
   "award_iso": "2026-12-07",
-  "uid": "1340594ed2c3f16761f7cb8913de1e41e4bbc28252e2487623b94c38046d2c36"
+  "uid": "1340594ed2c3f16761f7cb8913de1e41e4bbc28252e2487623b94c38046d2c36",
+  "bid_url": "https://www.southstpaulmn.gov/1061/Public-Works-Central-Maintenance-Facilit",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "southstpaulmn.gov",
+  "search_term": "",
+  "stage": "post-bid"
  },
  {
   "id": 177,
@@ -5359,7 +6415,13 @@
   "identity": "57ecd26fbf2c97bc",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "58f86aa04f60d3b15eb6d7673b03484e7ff5b0176a40d68bae011894f1d4a9c8"
+  "uid": "58f86aa04f60d3b15eb6d7673b03484e7ff5b0176a40d68bae011894f1d4a9c8",
+  "bid_url": "http://livedemocracy.us/matter/rochester/rc-e1116-4509e443",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "livedemocracy.us",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 178,
@@ -5390,7 +6452,13 @@
   "identity": "78e8a360632c1cbf",
   "walkthrough_iso": "2026-12-03",
   "award_iso": null,
-  "uid": "67e9a26f4d43406582939792fa62bbdcd0b7c193466f9bdec96ea88e5cad21eb"
+  "uid": "67e9a26f4d43406582939792fa62bbdcd0b7c193466f9bdec96ea88e5cad21eb",
+  "bid_url": "https://publicbidsearch.com/bids/04-gpc-steam-and-chilled-water-utility-relocation-eau-claire-wi-13f4f8",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "Public Bid Search",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 179,
@@ -5421,7 +6489,13 @@
   "identity": "eb20c8dbe705eef2",
   "walkthrough_iso": "2026-12-17",
   "award_iso": "2027-01-26",
-  "uid": "2061827057282eecbfab2bd41f4da74350e06375d626c0118cdaaa444caf73d4"
+  "uid": "2061827057282eecbfab2bd41f4da74350e06375d626c0118cdaaa444caf73d4",
+  "bid_url": "https://publicnotices.fnc.asentechllc.net/search/detail.aspx?detail=4238972",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "publicnotices.fnc.asentechllc.net",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 180,
@@ -5451,7 +6525,13 @@
   "identity": "039626ed0a95f229",
   "walkthrough_iso": null,
   "award_iso": "2027-04-20",
-  "uid": "efc4080df7c0e85dc7fdfda2ae953d960797c73017a3ff06991ffc57bd265489"
+  "uid": "efc4080df7c0e85dc7fdfda2ae953d960797c73017a3ff06991ffc57bd265489",
+  "bid_url": "https://northfieldmn.gov/1672/2027-Reclamation-Project",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "northfieldmn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 181,
@@ -5481,7 +6561,13 @@
   "identity": "b1ea7d5587ebd281",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "5addab955a489afdb21db8a704fd89d69ae2d1a69be3b9df6f988967a162e120"
+  "uid": "5addab955a489afdb21db8a704fd89d69ae2d1a69be3b9df6f988967a162e120",
+  "bid_url": "https://civiciq.com/public-rfp/dunn-county-architectural-engineering-services-highway-facility-rfp-2026-11",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "civiciq.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 182,
@@ -5511,7 +6597,13 @@
   "identity": "a9715611d1019cf4",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "f87387c67dae39e79680a8bfd924c4d31b6378f713f18f6c7eb47ab97a88cc7c"
+  "uid": "f87387c67dae39e79680a8bfd924c4d31b6378f713f18f6c7eb47ab97a88cc7c",
+  "bid_url": "https://procuretap.com/bid/409252",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "procuretap.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 183,
@@ -5541,7 +6633,13 @@
   "identity": "ea32f0b7115cc361",
   "walkthrough_iso": null,
   "award_iso": "2027-01-19",
-  "uid": "8bd32ce8d712fed8e19029c7543aabe0d3c1c141984c5c9d99694ef1191f6511"
+  "uid": "8bd32ce8d712fed8e19029c7543aabe0d3c1c141984c5c9d99694ef1191f6511",
+  "bid_url": "https://www.noticeregistry.com/minnesota/notice/bid-notice-elk-river-1148993",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "noticeregistry.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 184,
@@ -5572,7 +6670,13 @@
   "identity": "53fd5c7e4f49f0a2",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "05ede3224f7d5b4be3ac9955f6ee9e257199fddfdf3abee8cdb0f9ded408bb9f"
+  "uid": "05ede3224f7d5b4be3ac9955f6ee9e257199fddfdf3abee8cdb0f9ded408bb9f",
+  "bid_url": "https://content.govdelivery.com/accounts/MNHENNE/bulletins/43324ad",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "content.govdelivery.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 185,
@@ -5602,7 +6706,13 @@
   "identity": "482b453f3173d764",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "06453da168790e406dbfd2bf40b3afa21099caf10d3926d99c3dc8bc0091e3df"
+  "uid": "06453da168790e406dbfd2bf40b3afa21099caf10d3926d99c3dc8bc0091e3df",
+  "bid_url": "https://hennepinherald.org/p/fewer-budget-dollars-puts-the-focus-on-critical-county-needs",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "hennepinherald.org",
+  "search_term": "",
+  "stage": "planning"
  },
  {
   "id": 186,
@@ -5632,7 +6742,13 @@
   "identity": "ebf35ef1c485c974",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "aaf0e3bbda20588eb4dfa682a43b931c1e7e9fdfc09cba6fd3b1caeda2520ffc"
+  "uid": "aaf0e3bbda20588eb4dfa682a43b931c1e7e9fdfc09cba6fd3b1caeda2520ffc",
+  "bid_url": "https://hennepinherald.org/p/fewer-budget-dollars-puts-the-focus-on-critical-county-needs",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "hennepinherald.org",
+  "search_term": "",
+  "stage": "planning"
  },
  {
   "id": 187,
@@ -5663,7 +6779,13 @@
   "identity": "6c4f36ece9eadabf",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "d11dc830764f6ada56bc0854978e6ad6c26edfe21f4b864c4aac990a439734b4"
+  "uid": "d11dc830764f6ada56bc0854978e6ad6c26edfe21f4b864c4aac990a439734b4",
+  "bid_url": "https://ramseycounty.myopenminnesota.org/meetings/2026-11-17-legislative-committee-of-the-whole-november-17-2026-f5533a8d-cd00-4b05-9a25-6d5892e87d4d?t=3350",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "ramseycounty.myopenminnesota.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 188,
@@ -5695,7 +6817,13 @@
   "identity": "a7941e8e93fdcd72",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "b3d3595026ca87f88b8031fc838c17d0ea87b8d72cb547f02815f391448b6e0f"
+  "uid": "b3d3595026ca87f88b8031fc838c17d0ea87b8d72cb547f02815f391448b6e0f",
+  "bid_url": "https://www.washingtoncountymn.gov/DocumentCenter/View/78421/2027-Budget---PWD-RRA-and-GLD-PDF",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "washingtoncountymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 189,
@@ -5726,7 +6854,13 @@
   "identity": "95062cc4dcaf13a5",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "c34335783172e5eebd1135f2e2fc4bda066f828b1ce9deb9877f8c138df2f5f8"
+  "uid": "c34335783172e5eebd1135f2e2fc4bda066f828b1ce9deb9877f8c138df2f5f8",
+  "bid_url": "https://www.washingtoncountymn.gov/DocumentCenter/View/78421/2027-Budget---PWD-RRA-and-GLD-PDF",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "washingtoncountymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 190,
@@ -5758,7 +6892,13 @@
   "identity": "a6bb3d24d26a555d",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "3f3c074ac55c3a948f765f9e1684b5ecf7f98ba5e2e94f12c10407e4e0788f5e"
+  "uid": "3f3c074ac55c3a948f765f9e1684b5ecf7f98ba5e2e94f12c10407e4e0788f5e",
+  "bid_url": "https://anokacountymn.gov/DocumentCenter/View/34359/Final-Budget-Book---Adopted-12123--Flat",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "anokacountymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 191,
@@ -5790,7 +6930,13 @@
   "identity": "a6abd408dda135a4",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "a4b1ccdf53620a382f684c918812b9e192f74630c0ac5234aec796c4695a3319"
+  "uid": "a4b1ccdf53620a382f684c918812b9e192f74630c0ac5234aec796c4695a3319",
+  "bid_url": "https://www.nationwideusa.news/mn/carver/2026/11/carver-county-2027-levy-hearing-8-5-percent-increase/",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "nationwideusa.news",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 192,
@@ -5821,7 +6967,13 @@
   "identity": "abccd058c7f6012b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "2a8cd4f088cbec69aea0898f459e19238f3e44e14e7eedc8ae637fa9813e4baf"
+  "uid": "2a8cd4f088cbec69aea0898f459e19238f3e44e14e7eedc8ae637fa9813e4baf",
+  "bid_url": "https://starbridge.ai/rfp/rfp-it-fire-station-alerting-system",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "starbridge.ai",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 193,
@@ -5851,7 +7003,13 @@
   "identity": "94b6126b74195a87",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "532fd621af9d5867b2733197d6d3436b47acc9834967f96a536de9d8226b6c32"
+  "uid": "532fd621af9d5867b2733197d6d3436b47acc9834967f96a536de9d8226b6c32",
+  "bid_url": "https://www.stpaul.gov/sites/default/files/financial-services/2026-public-hearing-notice-recommentations.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "stpaul.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 194,
@@ -5882,7 +7040,13 @@
   "identity": "499b02e94f12be61",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "076047914862c7d57fc9ef7e26d8107a25190578c26a8e8f61470bbd1f5c08b9"
+  "uid": "076047914862c7d57fc9ef7e26d8107a25190578c26a8e8f61470bbd1f5c08b9",
+  "bid_url": "https://www.stpaul.gov/sites/default/files/financial-services/2026-public-hearing-notice-recommentations.pdf",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "stpaul.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 195,
@@ -5913,7 +7077,13 @@
   "identity": "672f5df120f04e38",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "8144353889a529be3a70dfbeca3068c61f0de9799d2348328989c04d2577a12e"
+  "uid": "8144353889a529be3a70dfbeca3068c61f0de9799d2348328989c04d2577a12e",
+  "bid_url": "https://app.govly.com/public/signals/271367",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "app.govly.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 196,
@@ -5944,7 +7114,13 @@
   "identity": "11555e60e12aaaf2",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "94ceb16303b3f57417a312e2429eb7ca83b4824fe76361aca96ceb8f09c2ed1c"
+  "uid": "94ceb16303b3f57417a312e2429eb7ca83b4824fe76361aca96ceb8f09c2ed1c",
+  "bid_url": "https://www.southmetroscoop.com/blog/lakeville-2027-2031-capital-improvement-plan",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "southmetroscoop.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 197,
@@ -5976,7 +7152,13 @@
   "identity": "80b1f22867079bd1",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "392a59d407bd045330b093dd721a80a44d2e7d7edb7b6a5d5c62a26e0892c4a9"
+  "uid": "392a59d407bd045330b093dd721a80a44d2e7d7edb7b6a5d5c62a26e0892c4a9",
+  "bid_url": "https://www.southmetroscoop.com/blog/lakeville-2027-2031-capital-improvement-plan",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "southmetroscoop.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 198,
@@ -6007,7 +7189,13 @@
   "identity": "c661121736c37875",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "a8a6519c34f44944f3532cffd762a0099b3c217e0e0002bd4de792b171ef2b2d"
+  "uid": "a8a6519c34f44944f3532cffd762a0099b3c217e0e0002bd4de792b171ef2b2d",
+  "bid_url": "https://www.southmetroscoop.com/blog/lakeville-2027-2031-capital-improvement-plan",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "southmetroscoop.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 199,
@@ -6038,7 +7226,13 @@
   "identity": "60399a7a35168c08",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "f8409b9875e1aade600d46c58d11fe74844fcf14431abb0a66deb6b6bf8fb352"
+  "uid": "f8409b9875e1aade600d46c58d11fe74844fcf14431abb0a66deb6b6bf8fb352",
+  "bid_url": "https://www.rochestermn.gov/council-administration/who-we-are/our-priorities/",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "rochestermn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 200,
@@ -6070,7 +7264,13 @@
   "identity": "5b810ce72e10b976",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "2814b7551685af4725eef2a7060a8a93b5f59a28f1d725bc59db17e3e6f9341b"
+  "uid": "2814b7551685af4725eef2a7060a8a93b5f59a28f1d725bc59db17e3e6f9341b",
+  "bid_url": "https://sws.stcloudcity.com/agenda/viewpdfattach.aspx?from=view&agtype=CityC&mtgid=2132&agid=23685&atid=37751&dates=&action=",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "sws.stcloudcity.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 201,
@@ -6103,7 +7303,13 @@
   "identity": "d09d3370e6fde941",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "52daf5529a19ef1b75127bfbfa3705a73ed642137e4b85102c954b361c81d208"
+  "uid": "52daf5529a19ef1b75127bfbfa3705a73ed642137e4b85102c954b361c81d208",
+  "bid_url": "https://www.stearnscountymn.gov/justice-center-project",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "stearnscountymn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 202,
@@ -6134,7 +7340,13 @@
   "identity": "88c62f81f55ac35f",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "47083d897d06eb3b9fcc692c08f37b5806c1b313e7acdfa6d73448a63ae0446a"
+  "uid": "47083d897d06eb3b9fcc692c08f37b5806c1b313e7acdfa6d73448a63ae0446a",
+  "bid_url": "https://govdirections.com/rfp/stearns-county-minnesota-justice-center-distributed-antenna-system-bi-directional-amplifier-1067911737",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "govdirections.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 203,
@@ -6165,7 +7377,13 @@
   "identity": "3babfafdc3196978",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "02b91198d5f00c612860a5d6a52fc4e3907f2f4f27bd4672ffa5aaae3142ac73"
+  "uid": "02b91198d5f00c612860a5d6a52fc4e3907f2f4f27bd4672ffa5aaae3142ac73",
+  "bid_url": "https://everyvoice.mankatomn.gov/proposed-2027-community-investment-plan",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "everyvoice.mankatomn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 204,
@@ -6196,7 +7414,13 @@
   "identity": "785991a91d2309c3",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "8be325638652dccc3b758843c4f467ae4ad00c94c7821985f655939f8623e5ee"
+  "uid": "8be325638652dccc3b758843c4f467ae4ad00c94c7821985f655939f8623e5ee",
+  "bid_url": "https://everyvoice.mankatomn.gov/proposed-2027-community-investment-plan",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "everyvoice.mankatomn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 205,
@@ -6226,7 +7450,13 @@
   "identity": "1c2ce0fd7fe9c4c2",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "730a8a203fe31c6799a80feca8acf79282e3777cb729b45168d84e21d9f56638"
+  "uid": "730a8a203fe31c6799a80feca8acf79282e3777cb729b45168d84e21d9f56638",
+  "bid_url": "https://everyvoice.mankatomn.gov/proposed-2027-community-investment-plan",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "everyvoice.mankatomn.gov",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 206,
@@ -6258,7 +7488,13 @@
   "identity": "aff4afe66ee413d5",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "720d12053a4eb9247445a695bd2ead4f40a08ec78ee28d21141707bbb6b0df29"
+  "uid": "720d12053a4eb9247445a695bd2ead4f40a08ec78ee28d21141707bbb6b0df29",
+  "bid_url": "https://wisconsinrecord.org/eauclaire/meetings/2026-06-01-plan-commission-regular-jun-1-2026-aaeb3bcf-7356-464e-87e2-4ab6ccd0a697?t=758",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "wisconsinrecord.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 207,
@@ -6290,7 +7526,13 @@
   "identity": "61ad246e3e781dd3",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "3709e0d8df2dfe2d9f1245f3cd18c7488d73ba8b21a80bf401b4df584d53dc64"
+  "uid": "3709e0d8df2dfe2d9f1245f3cd18c7488d73ba8b21a80bf401b4df584d53dc64",
+  "bid_url": "https://www.rdale.org/building-better-together",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "rdale.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 208,
@@ -6320,7 +7562,13 @@
   "identity": "aff93b3af0071557",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "c28245c37ac5a275a1399ea0ee7053170ef9e499d850c1330ad03baa28afa2cf"
+  "uid": "c28245c37ac5a275a1399ea0ee7053170ef9e499d850c1330ad03baa28afa2cf",
+  "bid_url": "https://www.rdale.org/building-better-together",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "rdale.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 209,
@@ -6353,7 +7601,13 @@
   "identity": "39b6d7e5871edff3",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "7fe304c291a32c5c3581f5d47c93201e16a3ffbafc70cee235816af2cac9793d"
+  "uid": "7fe304c291a32c5c3581f5d47c93201e16a3ffbafc70cee235816af2cac9793d",
+  "bid_url": "https://eplocalnews.org/2026/12/15/eden-prairie-school-board-approves-198-million-bond-referendum/",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "eplocalnews.org",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 210,
@@ -6385,7 +7639,13 @@
   "identity": "103b740d2b3d0213",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "0e3b53df821331d1dc295610c0b70fcc10c801e3e6ea410c724e2dc9d3f12774"
+  "uid": "0e3b53df821331d1dc295610c0b70fcc10c801e3e6ea410c724e2dc9d3f12774",
+  "bid_url": "https://quorum.sparqdata.com/Documents/DownloadPDF/10331702?org=1810",
+  "link_kind": "specific",
+  "login_required": false,
+  "portal": "quorum.sparqdata.com",
+  "search_term": "",
+  "stage": "bidding"
  },
  {
   "id": 211,
@@ -6414,7 +7674,13 @@
   "walkthrough_iso": null,
   "award_iso": null,
   "uid": "9d210a8aac1789974f4c24574f27050f7c6dccbcf5b7f85fa1405ac4dd893079",
-  "hash": "bafa7c2ea8ab"
+  "hash": "bafa7c2ea8ab",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "Electric Motor Repair & Testing (Rebid) (26P114R, Met Council ES IFB)",
+  "stage": "bidding"
  },
  {
   "id": 212,
@@ -6443,7 +7709,13 @@
   "walkthrough_iso": null,
   "award_iso": null,
   "uid": "f547ebaded6c396ba76f236a88e12741fc3c4a4f8252a132bb194f7dde49cb75",
-  "hash": "81305c927fcd"
+  "hash": "81305c927fcd",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "BEaR Fixed Route Transit Services (26P278, Met Council MTS RFP)",
+  "stage": "bidding"
  },
  {
   "id": 213,
@@ -6472,7 +7744,13 @@
   "walkthrough_iso": null,
   "award_iso": null,
   "uid": "8194db90b777e4ed7a17e651b005333e299d75bd2bcb8db51d36ca4b98697231",
-  "hash": "71bfd971c8b2"
+  "hash": "71bfd971c8b2",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "Rail System Maintenance Engineering Services (26P251, Met Council Transit RFP)",
+  "stage": "design"
  },
  {
   "id": 214,
@@ -6501,7 +7779,13 @@
   "walkthrough_iso": null,
   "award_iso": null,
   "uid": "0ba4446e8be39303c3e5a0135790143aa6a24ffbed2be7ef799e97077a683773",
-  "hash": "8667834faed6"
+  "hash": "8667834faed6",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "Metro Mobility West Zone (Contracting - with Small Business Goal) (26P257, Met Council MTS RFP)",
+  "stage": "bidding"
  },
  {
   "id": 215,
@@ -6530,7 +7814,13 @@
   "walkthrough_iso": null,
   "award_iso": null,
   "uid": "57c0614cd1ff65b34c3e2a5b89ed6111714c8e2e42f3dfa1c20de4c1b8722d8a",
-  "hash": "004258260775"
+  "hash": "004258260775",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "Electro-Hydraulic Unit (EHU) Overhaul Kits (26P239, Met Council Transit IFB)",
+  "stage": "bidding"
  },
  {
   "id": 216,
@@ -6559,7 +7849,13 @@
   "walkthrough_iso": null,
   "award_iso": null,
   "uid": "ff559295411c62ce6d3d0b27a33b1f3f5e0249af9b382049d8af42a47baafb0c",
-  "hash": "a8019fde0624"
+  "hash": "a8019fde0624",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "Customer Experience Action Plan (Contracting - with Small Business Goal) (26P250, Met Council Transit RFP)",
+  "stage": "bidding"
  },
  {
   "id": 217,
@@ -6588,6 +7884,12 @@
   "walkthrough_iso": null,
   "award_iso": null,
   "uid": "713925ad524c74ceb584aa99f87c621ea3fa7166d57c1ae0707a092bb557016a",
-  "hash": "f4e8821c7874"
+  "hash": "f4e8821c7874",
+  "bid_url": "https://metrocouncil.org/About-Us/What-We-Do/DoingBusiness/Contracting-Opportunities.aspx",
+  "link_kind": "portal-search",
+  "login_required": false,
+  "portal": "metrocouncil.org",
+  "search_term": "CD200E-IQ Clip Machine (614807A, Met Council Transit RFQ)",
+  "stage": "design"
  }
 ]
