@@ -56,3 +56,37 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,.c
 @media(max-width:1100px){.filters{grid-template-columns:1fr 1fr 1fr}.field.search{grid-column:span 2}}
 @media(max-width:900px){.shell{padding:14px}.top h1{font-size:26px}.filters{grid-template-columns:1fr 1fr}.field.search{grid-column:span 2}.grid{grid-template-columns:1fr}.mapwrap{position:relative;top:auto}.mapbox{height:46vh;min-height:320px}.list{max-height:none;overflow:visible;padding-right:0}.btn,.field input,.field select{min-height:44px}.detail{right:12px;top:12px}.actions .btn{flex:1}.updated{width:100%}}
 @media(max-width:480px){.filters{grid-template-columns:1fr 1fr;gap:8px;padding:11px}.toolbar{align-items:flex-start;flex-direction:column}.toolbar-btns{width:100%}.toolbar-btns .btn{flex:1}.detail .row{grid-template-columns:112px 1fr}}
+
+/* Premium visual layer — Loyalty Remodeling */
+body{background:radial-gradient(1100px 520px at 12% -10%,#274b8f66,transparent 60%),radial-gradient(900px 480px at 96% -6%,#b453092e,transparent 55%),linear-gradient(180deg,#0a1120,#0b1220 320px,#0a0f1c)}
+.shell{padding-top:26px}
+.top{background:linear-gradient(135deg,#16264acc,#101b33e6 55%,#1d2c4dcc);border:1px solid #2c4470;border-radius:22px;padding:22px 24px;box-shadow:0 24px 60px #0008,inset 0 1px 0 #ffffff1f;backdrop-filter:blur(8px)}
+.brand{display:flex;gap:16px;align-items:flex-start;min-width:min(680px,100%)}
+.logo{flex:0 0 auto;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-size:30px;font-weight:900;color:#1c1206;background:linear-gradient(145deg,#fde68a,#f59e0b 55%,#b45309);box-shadow:0 12px 28px #f59e0b44,inset 0 1px 0 #fff9;font-family:Georgia,serif}
+.eyebrow{margin:2px 0 4px;color:#fbbf24;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.top h1{font-size:36px;letter-spacing:-.02em;line-height:1.05;background:linear-gradient(90deg,#fff,#dbeafe 60%,#fde68a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#aebfe2;font-size:13.5px}
+.actions{align-self:center}.updated{background:#0b122099;border:1px solid #2a3a5f;border-radius:999px;padding:8px 12px}
+.btn{border-radius:12px;box-shadow:0 8px 20px #0005,inset 0 1px 0 #ffffff14}
+.btn.primary{background:linear-gradient(135deg,#fbbf24,#d97706);border-color:#f59e0b;color:#1c1206}.btn.primary:hover{background:linear-gradient(135deg,#fcd34d,#f59e0b)}
+.filters{background:linear-gradient(180deg,#141f38f2,#101a30f2);border-color:#2a4068;border-radius:20px;box-shadow:0 18px 44px #0007,inset 0 1px 0 #ffffff12;padding:16px}
+.field{font-weight:700;letter-spacing:.02em}.field input,.field select{border-radius:12px;background:#0a1120;border-color:#2c4470;box-shadow:inset 0 2px 6px #0007}
+.field input:focus,.field select:focus{border-color:#f59e0b}
+.toolbar{background:#101a30b8;border:1px solid #22345c;border-radius:14px;padding:10px 14px;margin-bottom:14px}
+.mapbox{border-radius:22px;box-shadow:0 24px 60px #0009;outline:1px solid #2c4470}
+.card{background:linear-gradient(180deg,#16233f,#111c33);border-color:#263c66;border-radius:16px;padding:16px;box-shadow:0 10px 26px #0006,inset 0 1px 0 #ffffff0d;position:relative}
+.card:hover{border-color:#f59e0b99;box-shadow:0 16px 36px #0008,0 0 0 1px #f59e0b33;transform:translateY(-1px)}
+.card h3{font-size:16.5px;letter-spacing:-.01em}
+.city{color:#93c5fd;text-transform:uppercase;letter-spacing:.05em;font-size:11.5px}
+.value{background:#f59e0b1f;border:1px solid #f59e0b55;color:#fcd34d;border-radius:999px;padding:5px 10px;font-size:13px}
+.badge{display:inline-block;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:800;letter-spacing:.03em;margin:2px 0 4px}
+.badge.urgent{background:#dc2626;color:#fff;box-shadow:0 6px 16px #dc262655}
+.badge.soon{background:#f59e0b;color:#1c1206}
+.badge.closed{background:#334155;color:#cbd5e1}
+.tag{background:#1d2c4d;color:#c7d6f5;border-color:#2c4470;padding:6px 11px;font-size:11.5px}
+.tag:hover{background:#f59e0b;color:#1c1206;border-color:#f59e0b}
+.detail{border-radius:22px;box-shadow:0 32px 90px #000c}
+.detail-backdrop{background:#020617b3;backdrop-filter:blur(3px)}
+.toast{background:linear-gradient(135deg,#fff,#fef3c7);border:1px solid #f59e0b}
+.list{scrollbar-width:thin;scrollbar-color:#2c4470 transparent}
+@media(max-width:900px){.top{padding:18px;border-radius:18px}.top h1{font-size:28px}.logo{width:48px;height:48px;font-size:24px;border-radius:13px}.brand{gap:12px}.mapbox{border-radius:18px}}
