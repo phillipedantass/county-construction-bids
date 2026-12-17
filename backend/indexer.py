@@ -85,14 +85,14 @@ def existing_jobs():
     jobs = raw if isinstance(raw, list) else raw.get('jobs', [])
     projects, audit = [], []
     for j in jobs:
-        url = j.get('source') or j.get('source_url') or j.get('bid_url') or ''
+        url = j.get('source_url') or j.get('url') or j.get('bid_url') or ''
         meta = bid_meta(url, j.get('title',''))
         closing = iso_date(j.get('closing_date') or j.get('due_date'))
         stage = stage_from_text(j.get('title',''))
         if closing and closing < TODAY.isoformat() and stage == 'bidding': stage = 'post-bid'
         j.update({'bid_url': meta['bid_url'], 'link_kind': meta['link_kind'], 'login_required': meta['login_required'], 'portal': meta['portal'], 'search_term': meta['search_term'], 'stage': stage})
         audit.append({'id': j.get('id'), 'title': j.get('title'), 'county': j.get('county'), 'bid_url': meta['bid_url'], 'link_kind': meta['link_kind'], 'login_required': meta['login_required'], 'portal': meta['portal'], 'search_term': meta['search_term']})
-        projects.append(project(j.get('title'), j.get('source_name') or 'County / agency bids', url, stage=stage, city=j.get('county') or j.get('city') or '', closing=closing, date_=j.get('posted_date'), detail=j.get('description') or j.get('scope') or '', lat=j.get('lat'), lng=j.get('lng'), sector='public'))
+        projects.append(project(j.get('title'), j.get('source_name') or j.get('source') or 'County / agency bids', url, stage=stage, city=j.get('county') or j.get('city') or '', closing=closing, date_=j.get('posted_date'), detail=j.get('description') or j.get('scope') or '', lat=j.get('lat'), lng=j.get('lng'), sector='public'))
     (DATA/'jobs.json').write_text(json.dumps(raw, indent=1))
     return [p for p in projects if p], audit, len(jobs)
 def sam():
