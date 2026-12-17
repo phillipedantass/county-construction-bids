@@ -90,3 +90,6 @@ body{background:radial-gradient(1100px 520px at 12% -10%,#274b8f66,transparent 6
 .toast{background:linear-gradient(135deg,#fff,#fef3c7);border:1px solid #f59e0b}
 .list{scrollbar-width:thin;scrollbar-color:#2c4470 transparent}
 @media(max-width:900px){.top{padding:18px;border-radius:18px}.top h1{font-size:28px}.logo{width:48px;height:48px;font-size:24px;border-radius:13px}.brand{gap:12px}.mapbox{border-radius:18px}}
+
+.brand{min-width:0;flex:1 1 560px}.top{flex-wrap:wrap}.filters{align-items:start}.watch-toggle{margin-top:19px}.map-fallback{border-radius:22px}
+@media(max-width:900px){.watch-toggle{margin-top:0}}
