@@ -99,3 +99,14 @@ body{background:radial-gradient(1100px 520px at 12% -10%,#274b8f66,transparent 6
 .value-chips .chip:hover{border-color:#f59e0b;color:#fde68a}.value-chips .chip.active{background:linear-gradient(135deg,#fbbf24,#d97706);color:#1c1206;border-color:#f59e0b;box-shadow:0 8px 18px #f59e0b33}
 @media(max-width:1100px){.filters{grid-template-columns:1fr 1fr 1fr}.value-field{grid-column:span 2}}
 @media(max-width:900px){.filters{grid-template-columns:1fr 1fr}.value-field{grid-column:span 2}.value-chips .chip{min-height:42px}}
+
+/* Explicit Apply filters — mobile-first */
+body{padding-bottom:104px}
+.apply-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:10px;background:#0f1b33f2;border:1px solid #f59e0b88;border-radius:999px;padding:9px 10px 9px 18px;box-shadow:0 22px 54px #000c,0 0 0 4px #f59e0b22;backdrop-filter:blur(10px);max-width:calc(100vw - 20px)}
+.apply-status{color:#fde68a;font-weight:800;font-size:13px;white-space:nowrap}
+.apply-btn{background:linear-gradient(135deg,#fcd34d,#f59e0b 55%,#d97706);color:#1c1206;border:2px solid #fde68a;border-radius:999px;min-height:54px;padding:12px 30px;font-size:17px;font-weight:900;letter-spacing:.01em;box-shadow:0 12px 28px #f59e0b55;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none}
+.apply-btn:hover{filter:brightness(1.06)}.apply-btn:active{transform:scale(.96)}
+.apply-clear{min-height:54px;border-radius:999px;padding:12px 18px;font-size:15px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.chip,.btn,.tag{touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none}
+.toast{bottom:calc(96px + env(safe-area-inset-bottom))}
+@media(max-width:900px){.apply-bar{left:10px;right:10px;transform:none;justify-content:space-between;padding:8px}.apply-status{display:none}.apply-btn{flex:1;min-height:58px;font-size:18px}.apply-clear{min-height:58px}.value-chips .chip{min-height:48px;padding:11px 14px;font-size:14px}.chip{min-height:44px}}
