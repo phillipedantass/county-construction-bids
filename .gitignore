@@ -1,0 +1,7 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+data/jobs.db
+data/coords-cache.json
+.env
