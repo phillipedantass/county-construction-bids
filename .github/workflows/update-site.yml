@@ -1,0 +1,47 @@
+name: Update site
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Patch static UI and rebuild docs
+        run: |
+          set -e
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('frontend/src/main.jsx')
+          s=p.read_text()
+          def rep(old,new):
+              global s
+              assert s.count(old)==1, old
+              s=s.replace(old,new)
+          rep("let STATIC=null;", "let STATIC=null;\nconst IS_STATIC_HOST=typeof location!=='undefined'&&location.hostname.endsWith('.github.io');")
+          rep("const[starredOnly,setStarredOnly]=useState(false);", "const[starredOnly,setStarredOnly]=useState(false);const[updatedAt,setUpdatedAt]=useState('');")
+          rep("useEffect(()=>{fetchFacets().then(setFacets)},[]);", "useEffect(()=>{fetchFacets().then(setFacets)},[]);\n useEffect(()=>{if(IS_STATIC_HOST)staticData().then(all=>{const d=all.map(j=>j.collected_at).filter(Boolean).sort().pop();if(d)setUpdatedAt(new Date(d).toLocaleDateString('pt-BR'))}).catch(()=>{})},[]);")
+          rep("<button onClick={async e=>{const b=e.currentTarget;", "{IS_STATIC_HOST?<div className=\"updated-note\">{updatedAt?'Atualizado em '+updatedAt:'Atualizado'}</div>:<button onClick={async e=>{const b=e.currentTarget;")
+          rep("↻ Atualizar coleta (portais oficiais)</button></header>", "↻ Atualizar coleta (portais oficiais)</button>}</header>")
+          p.write_text(s)
+          css=Path('frontend/src/styles.css')
+          css.write_text(css.read_text()+"\n.updated-note{background:#121c31;border:1px solid #2a3a5f;color:#9fb0d0;border-radius:10px;padding:11px 16px;font-weight:700;white-space:nowrap;align-self:flex-start}\n")
+          PY
+          npm ci --prefix frontend
+          npm run build --prefix frontend
+          rm -rf docs
+          cp -r frontend/dist docs
+          mkdir -p docs/data
+          cp data/jobs.json docs/data/
+          touch docs/.nojekyll
+          rm -f .github/workflows/update-site.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          git config user.name "phillipedantass"
+          git config user.email "phillipedantass@users.noreply.github.com"
+          git add frontend/src/main.jsx frontend/src/styles.css docs .github/workflows/update-site.yml
+          git commit -m "Update static site UI"
+          git push
