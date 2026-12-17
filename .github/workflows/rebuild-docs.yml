@@ -1,0 +1,90 @@
+name: Rebuild docs
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Polish English text and restore lockfile
+        run: |
+          git show 4e87921^:frontend/package-lock.json > frontend/package-lock.json
+          python3 - <<'PY'
+          import pathlib, re
+          p = pathlib.Path("frontend/src/main.jsx")
+          t = p.read_text(encoding="utf-8")
+          t = t.replace("{total} projects", "{total} {total===1?'project':'projects'}")
+          p.write_text(t, encoding="utf-8")
+          reps = [
+            (r"SECAO 2 - OBRAS JA LICITADAS COM START FUTURO", "SECTION 2 - PROJECTS ALREADY BID WITH A FUTURE START"),
+            (r"\bnao publicado\b", "not published"),
+            (r"\bnão publicado\b", "not published"),
+            (r"\bpre-construcao\b", "preconstruction"),
+            (r"\bpré-construção\b", "preconstruction"),
+            (r"\bobrigatorio\b", "required"),
+            (r"\bobrigatório\b", "required"),
+            (r"\bobrigatoria\b", "required"),
+            (r"\bopcional\b", "optional"),
+            (r"\bengenharia\b", "engineering"),
+            (r"\bprevista\b", "planned"),
+            (r"\bprevisto\b", "planned"),
+            (r"\bestacoes\b", "stations"),
+            (r"\bestações\b", "stations"),
+            (r"\bpropostas\b", "proposals"),
+            (r"\bproposta\b", "proposal"),
+            (r"\bfechou\b", "closed"),
+            (r"\bobras\b", "construction projects"),
+            (r"\bobra\b", "construction"),
+            (r"\bjaneiro\b", "January"), (r"\bfevereiro\b", "February"),
+            (r"\bmarco\b", "March"), (r"\bmarço\b", "March"),
+            (r"\babril\b", "April"), (r"\bmaio\b", "May"),
+            (r"\bjunho\b", "June"), (r"\bjulho\b", "July"),
+            (r"\bagosto\b", "August"), (r"\bsetembro\b", "September"),
+            (r"\boutubro\b", "October"), (r"\bnovembro\b", "November"),
+            (r"\bdezembro\b", "December"),
+            (r"\bjul-ago\b", "Jul-Aug"),
+            (r"\bSECAO\b", "SECTION"),
+          ]
+          for name in ["data/jobs.json", "docs/data/jobs.json"]:
+              p = pathlib.Path(name)
+              if not p.exists(): continue
+              t = p.read_text(encoding="utf-8")
+              for old, new in reps:
+                  t = re.sub(old, new, t)
+              p.write_text(t, encoding="utf-8")
+              print("updated", name)
+          for p in pathlib.Path("docs").rglob("map_helpers.js"):
+              t = p.read_text(encoding="utf-8")
+              t = t.replace("CountyConstructionBids", "LoyaltyRemodeling").replace("(cidades MN)", "(MN cities)")
+              p.write_text(t, encoding="utf-8")
+              print("updated", p)
+          PY
+      - name: Run tests
+        run: python3 -m unittest discover tests -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build frontend and rebuild docs
+        run: |
+          cp docs/data/jobs.json /tmp/jobs.json
+          if [ -d docs/assets/maps ]; then cp -r docs/assets/maps /tmp/maps; fi
+          cd frontend && npm ci && npm run build && cd ..
+          rm -rf docs && cp -r frontend/dist docs
+          mkdir -p docs/data && cp /tmp/jobs.json docs/data/jobs.json
+          if [ -d /tmp/maps ]; then mkdir -p docs/assets && cp -r /tmp/maps docs/assets/maps; fi
+          touch docs/.nojekyll
+          grep -R "Loyalty Remodeling" docs/index.html docs/assets/*.js
+          rm -rf frontend/node_modules frontend/dist
+      - name: Commit rebuilt site
+        run: |
+          rm .github/workflows/rebuild-docs.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Restore package lockfile and polish English UI text"
+          git push
