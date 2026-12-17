@@ -72,7 +72,7 @@ def dedupe(items):
         if not it: continue
         k1 = norm(it.get('bid_url')) if it.get('link_kind') == 'specific' else ''
         k2 = norm(it.get('title')) + norm(it.get('address') or it.get('city'))
-        if k1 in seen or (k2 in seen and it.get('stage') != 'permit'): continue
+        if (k1 and k1 in seen) or (k2 in seen and it.get('stage') != 'permit'): continue
         seen.add(k1); seen.add(k2); out.append(it)
     return out
 def guard(name, fn):
@@ -215,10 +215,10 @@ def noaa():
     for year in (TODAY.year, TODAY.year-1):
         base = 'https://www.ncei.noaa.gov/data/storm-events/access/original/' + str(year) + '/'
         listing = fetch_text(base)
-        m = re.search('href="(StormEvents_details[^"]+[.]csv[.]gz)"', listing)
-        if not m: continue
-        raw = fetch(urljoin(base, m.group(1)), 120)
-        text = gzip.decompress(raw).decode('utf-8','replace')
+        fns = sorted(re.findall('href="(StormEvents_details[^"]+[.]csv)"', listing), reverse=True)[:8]
+        if not fns: continue
+        text = chr(10).join(fetch_text(urljoin(base, fn), 120) for fn in fns)
+        pass  # monthly NOAA csv files concatenated; repeated headers filtered by STATE check
         for r in csv.DictReader(io.StringIO(text)):
             if r.get('STATE') != 'MINNESOTA' or r.get('EVENT_TYPE') not in ('Hail','Thunderstorm Wind'): continue
             ym, day = r.get('BEGIN_YEARMONTH',''), r.get('BEGIN_DAY','1')
