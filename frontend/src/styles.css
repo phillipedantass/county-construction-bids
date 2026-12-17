@@ -93,3 +93,9 @@ body{background:radial-gradient(1100px 520px at 12% -10%,#274b8f66,transparent 6
 
 .brand{min-width:0;flex:1 1 560px}.top{flex-wrap:wrap}.filters{align-items:start}.watch-toggle{margin-top:19px}.map-fallback{border-radius:22px}
 @media(max-width:900px){.watch-toggle{margin-top:0}}
+
+.filters{grid-template-columns:1.7fr .95fr .95fr 1.55fr auto 1.05fr 1.05fr 1.05fr}
+.value-chips{gap:6px}.value-chips .chip{min-height:38px;padding:8px 11px;font-size:12.5px;background:#0a1120;border-color:#2c4470}
+.value-chips .chip:hover{border-color:#f59e0b;color:#fde68a}.value-chips .chip.active{background:linear-gradient(135deg,#fbbf24,#d97706);color:#1c1206;border-color:#f59e0b;box-shadow:0 8px 18px #f59e0b33}
+@media(max-width:1100px){.filters{grid-template-columns:1fr 1fr 1fr}.value-field{grid-column:span 2}}
+@media(max-width:900px){.filters{grid-template-columns:1fr 1fr}.value-field{grid-column:span 2}.value-chips .chip{min-height:42px}}
