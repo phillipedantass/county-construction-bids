@@ -1,10 +1,10 @@
-# County Construction MN — Public Works Bid Board
+# Loyalty Remodeling — Public Works Bid Board
 
 Public bid opportunities within 100 miles of Minneapolis, with map, search,
 filters by city/trade/value/distance/closing date, and full detail for each
 project (bid date, walkthrough, closing, award, value, trades, official source).
 
-Prepared for Loyalty Remodeling.
+
 
 ## Live site
 GitHub Pages serves the static build in `docs/` (data in `docs/data/jobs.json`).

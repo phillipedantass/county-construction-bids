@@ -1,7 +1,7 @@
 import React,{memo,useCallback,useDeferredValue,useEffect,useMemo,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import './styles.css';
-const money=v=>v?new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(v):'Não publicado';
+const money=v=>v?new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(v):'Not published';
 const PAGE=40, cache=new Map(), detailCache=new Map();
 const CACHE_MAX=60;
 function cacheSet(map,key,value){map.set(key,value);if(map.size>CACHE_MAX)map.delete(map.keys().next().value)}
@@ -25,7 +25,7 @@ async function staticData(){
  if(STATIC)return STATIC;
  const paths=['data/jobs.json','./data/jobs.json','../data/jobs.json'];
  for(const p of paths){try{const r=await fetch(p);if(r.ok){STATIC=await r.json();try{const m=JSON.parse(localStorage.getItem('ccm-marks')||'{}');STATIC.forEach(j=>{if(m[j.id]){j.star=m[j.id].star;j.note=m[j.id].note}})}catch(e){}return STATIC}}catch{}}
- throw new Error('dados indisponiveis');
+ throw new Error('data unavailable');
 }
 function applyFilters(all,f){
  let jobs=all.filter(j=>{
@@ -71,9 +71,9 @@ function App(){
   try{const d=await fetchJobs(p,filters);
    if(my!==seq.current)return;cacheSet(cache,key,d);setError('');
    setJobs(d.jobs);setTotal(d.total);setCities(d.cities||[]);setVisible(PAGE);
-  }catch(e){if(my===seq.current)setError('Falha ao carregar: '+e.message)}finally{if(my===seq.current)setLoading(false)}},[]);
+  }catch(e){if(my===seq.current)setError('Failed to load: '+e.message)}finally{if(my===seq.current)setLoading(false)}},[]);
  useEffect(()=>{fetchFacets().then(setFacets).catch(()=>{})},[]);
- useEffect(()=>{if(IS_STATIC_HOST)staticData().then(all=>{const d=all.map(j=>j.collected_at).filter(Boolean).sort().pop();if(d)setUpdatedAt(new Date(d).toLocaleDateString('pt-BR'))}).catch(()=>{})},[]);
+ useEffect(()=>{if(IS_STATIC_HOST)staticData().then(all=>{const d=all.map(j=>j.collected_at).filter(Boolean).sort().pop();if(d)setUpdatedAt(new Date(d).toLocaleDateString('en-US'))}).catch(()=>{})},[]);
  useEffect(()=>{const t=setTimeout(()=>load(deferredF),deferredF.q?250:60);return()=>clearTimeout(t)},[deferredF,load]);
  useEffect(()=>{ // incremental rendering (virtualization-lite): 40 cards, more on scroll
   const el=sentinel.current;if(!el)return;
@@ -101,65 +101,65 @@ function App(){
  openJobRef.current=openJob;
  const set=useCallback((k,v)=>setF(s=>s[k]===v?s:{...s,[k]:v}),[]);
  const mark=async patch=>{ // optimistic UI with rollback
-  const prev=sel,next={...sel,...patch};setSel(next);setSaved('Salvando…');
+  const prev=sel,next={...sel,...patch};setSel(next);setSaved('Saving…');
   setJobs(js=>js.map(j=>j.id===next.id?{...j,star:next.star,note:next.note}:j));
   cacheSet(detailCache,next.id,next);
-  if(IS_STATIC_HOST){try{const k='ccm-marks';const all=JSON.parse(localStorage.getItem(k)||'{}');all[next.id]={star:next.star,note:next.note};localStorage.setItem(k,JSON.stringify(all))}catch(e){}if(STATIC){const sj=STATIC.find(j=>j.id===next.id);if(sj){sj.star=next.star;sj.note=next.note}}setSaved('Salvo neste navegador ✓');fetchFacets().then(setFacets).catch(()=>{});return}try{const r=await fetch(`/api/jobs/${next.id}/mark`,{method:'POST',headers:{'Content-Type':'application/json'},
+  if(IS_STATIC_HOST){try{const k='ccm-marks';const all=JSON.parse(localStorage.getItem(k)||'{}');all[next.id]={star:next.star,note:next.note};localStorage.setItem(k,JSON.stringify(all))}catch(e){}if(STATIC){const sj=STATIC.find(j=>j.id===next.id);if(sj){sj.star=next.star;sj.note=next.note}}setSaved('Saved in this browser ✓');fetchFacets().then(setFacets).catch(()=>{});return}try{const r=await fetch(`/api/jobs/${next.id}/mark`,{method:'POST',headers:{'Content-Type':'application/json'},
     body:JSON.stringify({star:!!next.star,note:next.note||''})});
-   if(!r.ok)throw 0;cache.clear();setSaved('Salvo ✓');
-  }catch{setSel(prev);setSaved('Falhou — tente de novo')}};
- return <div className="app"><header><div><h1>County Construction MN</h1>
-  <p>Public Works Bid Board · Raio de 100 milhas de Minneapolis · {total} projetos{loading?' · atualizando…':''}
-  {facets.audit?` · valor publicado em ${facets.audit.fields.value_max}/${facets.audit.total} · walkthrough em ${facets.audit.fields.walkthrough} · award em ${facets.audit.fields.award} (resto = não publicado na fonte)`:''}</p></div>
-  {IS_STATIC_HOST?<div className="updated-note">{updatedAt?'Atualizado em '+updatedAt:'Atualizado'}</div>:<button onClick={async e=>{const b=e.target;b.disabled=true;b.textContent='Coletando nos portais…';
+   if(!r.ok)throw 0;cache.clear();setSaved('Saved ✓');
+  }catch{setSel(prev);setSaved('Failed — try again')}};
+ return <div className="app"><header><div><h1>Loyalty Remodeling</h1>
+  <p>Public Works Bid Board · Within 100 miles of Minneapolis · {total} projects{loading?' · updating…':''}
+  {facets.audit?` · value published for ${facets.audit.fields.value_max}/${facets.audit.total} · walkthrough for ${facets.audit.fields.walkthrough} · award for ${facets.audit.fields.award} (the rest = not published by the source)`:''}</p></div>
+  {IS_STATIC_HOST?<div className="updated-note">{updatedAt?'Updated on '+updatedAt:'Atualizado'}</div>:<button onClick={async e=>{const b=e.target;b.disabled=true;b.textContent='Collecting from portals…';
    const r=await fetch('/api/collect',{method:'POST'}).then(x=>x.json()).catch(()=>null);
-   alert(r&&r.ok?`Coleta real: ${r.new} novos, ${r.updated} atualizados, total ${r.total}.\n`+r.sources.map(x=>`${x.source}: ${x.kept} coletados${x.errors.length?' — '+x.errors[0]:''}`).join('\n'):'Coleta falhou: '+(r?.mensagem||'rede'));
-   cache.clear();detailCache.clear();b.disabled=false;b.textContent='↻ Atualizar coleta (portais oficiais)';
-   load(f,true);fetchFacets().then(setFacets)}}>↻ Atualizar coleta (portais oficiais)</button>}</header>
+   alert(r&&r.ok?`Collection complete: ${r.new} new, ${r.updated} updated, total ${r.total}.\n`+r.sources.map(x=>`${x.source}: ${x.kept} collected${x.errors.length?' — '+x.errors[0]:''}`).join('\n'):'Collection failed: '+(r?.mensagem||'network'));
+   cache.clear();detailCache.clear();b.disabled=false;b.textContent='↻ Refresh collection (official portals)';
+   load(f,true);fetchFacets().then(setFacets)}}>↻ Refresh collection (official portals)</button>}</header>
  <section className="filters">
-  <input placeholder="Buscar projeto, cidade, trade…" value={f.q} onChange={e=>set('q',e.target.value)}/>
-  <select value={f.city} onChange={e=>set('city',e.target.value)}><option value="">Todas as cidades</option>
+  <input placeholder="Search project, city, trade…" value={f.q} onChange={e=>set('q',e.target.value)}/>
+  <select value={f.city} onChange={e=>set('city',e.target.value)}><option value="">All cities</option>
    {facets.cities.map(([c,n])=><option key={c} value={c}>{c} ({n})</option>)}</select>
-  <select value={f.trade} onChange={e=>set('trade',e.target.value)}><option value="">Todos os trades</option>
+  <select value={f.trade} onChange={e=>set('trade',e.target.value)}><option value="">All trades</option>
    {facets.trades.map(([t,n])=><option key={t} value={t}>{t} ({n})</option>)}</select>
-  <select value={f.min_value} onChange={e=>set('min_value',e.target.value)}><option value="">Qualquer valor</option>
-   <option value="100000">≥ US$ 100k</option><option value="1000000">≥ US$ 1M</option><option value="10000000">≥ US$ 10M</option></select>
-  <label><input type="checkbox" checked={!!f.starred} onChange={e=>set('starred',e.target.checked?'1':'')}/> ★ Acompanhando ({facets.audit?.filters?.starred??0})</label>
-  <label>Distância ≤ <b>{f.max_distance} mi</b><input type="range" min="10" max="100" step="5" value={f.max_distance} onChange={e=>set('max_distance',e.target.value)}/></label>
-  <label>Fecha até<input type="date" value={f.closing_before} onChange={e=>set('closing_before',e.target.value)}/></label>
+  <select value={f.min_value} onChange={e=>set('min_value',e.target.value)}><option value="">Any value</option>
+   <option value="100000">≥ $100k</option><option value="1000000">≥ $1M</option><option value="10000000">≥ $10M</option></select>
+  <label><input type="checkbox" checked={!!f.starred} onChange={e=>set('starred',e.target.checked?'1':'')}/> ★ Watching ({facets.audit?.filters?.starred??0})</label>
+  <label>Distance ≤ <b>{f.max_distance} mi</b><input type="range" min="10" max="100" step="5" value={f.max_distance} onChange={e=>set('max_distance',e.target.value)}/></label>
+  <label>Closes by<input type="date" value={f.closing_before} onChange={e=>set('closing_before',e.target.value)}/></label>
   <select value={f.sort} onChange={e=>set('sort',e.target.value)}>
-   <option value="closing">Fechamento ↑</option><option value="value_desc">Maior valor</option>
-   <option value="distance">Mais perto</option><option value="city">Cidade A–Z</option></select>
+   <option value="closing">Closing date ↑</option><option value="value_desc">Highest value</option>
+   <option value="distance">Nearest</option><option value="city">City A–Z</option></select>
  </section>
  <main>
   <section className="mapwrap">{mapOk===false
-   ?<div className="map fallback">Mapa indisponível neste navegador — lista ao lado segue completa.</div>
-   :<div ref={mapRef} className="map">{mapOk===null&&<div className="fallback">Carregando mapa…</div>}</div>}
-   <div className="legend">● pin = cidade agrupada (clique abre projeto) · círculo tracejado = 100 mi · pins refletem os filtros</div></section>
+   ?<div className="map fallback">Map unavailable in this browser — the list beside it is still complete.</div>
+   :<div ref={mapRef} className="map">{mapOk===null&&<div className="fallback">Loading map…</div>}</div>}
+   <div className="legend">● pin = grouped city (click to open a project) · dashed circle = 100 mi · pins reflect the filters</div></section>
   <section className="list" style={{opacity:loading&&jobs.length?0.65:1}}>
    {loading&&!jobs.length?<Skeleton/>:visibleJobs.map(j=>
     <article key={j.id} onClick={()=>openJob(j.id)} onMouseEnter={()=>prefetch(j.id)} className={sel?.id===j.id?'on':''}>
     <div className="top"><span className="city">{j.star?'★ ':''}{j.city}{j.distance_mi!=null?` · ~${j.distance_mi} mi`:''}</span><b>{money(j.value_max)}</b></div>
-    <h3>{j.title}</h3><p>Fecha: <b>{j.closing||'Não publicado'}</b> · Walkthrough: {j.walkthrough||'—'}</p>
+    <h3>{j.title}</h3><p>Closes: <b>{j.closing||'Not published'}</b> · Walkthrough: {j.walkthrough||'—'}</p>
     <div>{(j.trades||[]).slice(0,4).map(t=><span className="tag" key={t}>{t}</span>)}</div></article>)}
-   {visible<jobs.length&&<div ref={sentinel} className="empty">Mostrando {visible} de {jobs.length} — role para mais…</div>}
+   {visible<jobs.length&&<div ref={sentinel} className="empty">Showing {visible} of {jobs.length} — scroll for more…</div>}
    {error&&<p className="empty" role="alert">{error}</p>}
-   {!loading&&!jobs.length&&!error&&<p className="empty">Nenhum projeto com esses filtros.</p>}</section>
+   {!loading&&!jobs.length&&!error&&<p className="empty">No projects match these filters.</p>}</section>
  </main>
  {sel&&<aside className="drawer"><button className="x" onClick={()=>setSel(null)}>×</button>
   <span className="city">{sel.location||sel.city}</span><h2>{sel.title}</h2>
-  <dl><dt>Data do bid</dt><dd>{sel.bid_date||'Não publicado'}</dd>
-  <dt>Walkthrough</dt><dd>{sel.walkthrough||'Não publicado'}</dd>
-  <dt>Fechamento do bid</dt><dd>{sel.closing||'Não publicado'}</dd>
-  <dt>Award</dt><dd>{sel.award||'Não publicado'}</dd>
-  <dt>Valor do projeto</dt><dd>{sel.value_text||money(sel.value_max)}</dd>
+  <dl><dt>Bid date</dt><dd>{sel.bid_date||'Not published'}</dd>
+  <dt>Walkthrough</dt><dd>{sel.walkthrough||'Not published'}</dd>
+  <dt>Bid closing</dt><dd>{sel.closing||'Not published'}</dd>
+  <dt>Award</dt><dd>{sel.award||'Not published'}</dd>
+  <dt>Project value</dt><dd>{sel.value_text||money(sel.value_max)}</dd>
   <dt>Trades</dt><dd>{(sel.trades||[]).join(', ')}</dd></dl>
-  {safeSource(sel.source)&&<a href={safeSource(sel.source)} target="_blank" rel="noopener noreferrer">Abrir fonte oficial ↗</a>}
-  <div><button onClick={()=>mark({star:!sel.star})}>{sel.star?'★ Acompanhando':'☆ Acompanhar'}</button>
-  <textarea placeholder="Nota (preservada na coleta)" defaultValue={sel.note||''} key={sel.id}
+  {safeSource(sel.source)&&<a href={safeSource(sel.source)} target="_blank" rel="noopener noreferrer">Open official source ↗</a>}
+  <div><button onClick={()=>mark({star:!sel.star})}>{sel.star?'★ Watching':'☆ Watch'}</button>
+  <textarea placeholder="Note (kept across collections)" defaultValue={sel.note||''} key={sel.id}
    onBlur={e=>{if(e.target.value!==(sel.note||''))mark({note:e.target.value})}}/>
   {saved&&<span className="note"> {saved}</span>}</div>
-  <p className="note">Pin no centro da cidade. Confirmar prazo/addenda no portal do dono antes de propor.</p></aside>}
+  <p className="note">Pin is at the city center. Confirm the deadline and addenda on the owner's portal before bidding.</p></aside>}
  </div>;
 }
 createRoot(document.getElementById('root')).render(<App/>);
