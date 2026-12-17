@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T15:20:29.934982+00:00",
+ "generated_at": "2026-12-17T15:26:03.609517+00:00",
  "errors": [
-  "saint_paul_permits: RuntimeError: {'code': 400, 'message': 'Cannot perform query. Invalid query parameters.', 'details': [\"'outFields' parameter is invalid\"]}",
   "page Minneapolis Planning Commission: HTTP Error 404: Not Found",
   "page Minneapolis Public Schools Procurement: HTTP Error 403: Forbidden",
   "page Saint Paul Public Schools Procurement: HTTP Error 403: Forbidden",
   "page Hennepin Healthcare Suppliers: HTTP Error 403: Forbidden",
+  "union MN DLI Prevailing Wage - Residential Rates: HTTP Error 404: Not Found",
   "union MN DLI Prevailing Wage - Highway-Heavy Rates: HTTP Error 404: Not Found",
   "union MN DLI Prevailing Wage: HTTP Error 404: Not Found"
  ],
