@@ -32,7 +32,7 @@ jobs:
           rep("const d=await fetch('/api/jobs/'+id).then(r=>r.ok?r.json():null).catch(()=>null);", "const d=IS_STATIC_HOST?null:await fetch('/api/jobs/'+id).then(r=>r.ok?r.json():null).catch(()=>null);")
           rep("if(!detailCache.has(id))fetch('/api/jobs/'+id)", "if(!IS_STATIC_HOST&&!detailCache.has(id))fetch('/api/jobs/'+id)")
           rep("try{const r=await fetch(`/api/jobs/${next.id}/mark`", "if(IS_STATIC_HOST){try{const k='ccm-marks';const all=JSON.parse(localStorage.getItem(k)||'{}');all[next.id]={star:next.star,note:next.note};localStorage.setItem(k,JSON.stringify(all))}catch(e){}setSaved('Salvo neste navegador \u2713');return}try{const r=await fetch(`/api/jobs/${next.id}/mark`")
-          rep("<button onClick={async e=>{const b=e.currentTarget;", "{IS_STATIC_HOST?<div className=\"updated-note\">{updatedAt?'Atualizado em '+updatedAt:'Atualizado'}</div>:<button onClick={async e=>{const b=e.currentTarget;")
+          rep("<button onClick={async e=>{const b=e.target;", "{IS_STATIC_HOST?<div className=\"updated-note\">{updatedAt?'Atualizado em '+updatedAt:'Atualizado'}</div>:<button onClick={async e=>{const b=e.target;")
           rep("↻ Atualizar coleta (portais oficiais)</button></header>", "↻ Atualizar coleta (portais oficiais)</button>}</header>")
           p.write_text(s)
           css=Path('frontend/src/styles.css')
