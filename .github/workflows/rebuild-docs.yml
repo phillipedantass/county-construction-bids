@@ -66,4 +66,4 @@ jobs:
           git add docs data
           if git diff --cached --quiet; then echo 'already up to date'; exit 0; fi
           git commit -m 'Daily update: collect, index, report, rebuild docs [skip ci]'
-          git push
+          for i in 1 2 3; do git push && break; echo 'push rejected, rebasing onto latest main'; git pull --rebase -X theirs origin main || git rebase --abort; sleep 5; done; git push
