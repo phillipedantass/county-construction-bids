@@ -6,7 +6,7 @@ const money = v => v ? '$'+Number(v).toLocaleString('en-US') : '';
 const CSS = `.ix{margin:28px 0}.ix h2{margin:0 0 6px}.ix .sub{opacity:.8;margin:0 0 14px}.ixbar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.ixbar input,.ixbar select{padding:10px 12px;border-radius:10px;border:1px solid #cbd5e1;min-width:180px}.ixchip{padding:8px 12px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;cursor:pointer}.ixchip.on{background:#0f4c81;color:#fff;border-color:#0f4c81}.ixgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:14px}.ixcard{border:1px solid #e2e8f0;border-radius:14px;padding:14px;background:#fff}.ixcard h3{margin:6px 0;font-size:17px;line-height:1.3}.ixmeta{font-size:13px;opacity:.85;line-height:1.5}.ixbadge{display:inline-block;padding:3px 8px;border-radius:999px;background:#e0f2fe;font-size:12px;margin-right:6px}.ixbadge.warn{background:#fef3c7}.ixbadge.stage{background:#dcfce7}.ixbtn{display:inline-block;margin-top:10px;padding:10px 14px;border-radius:10px;background:#0f4c81;color:#fff;text-decoration:none;font-weight:700}.ixmap{width:100%;height:420px;border:1px solid #e2e8f0;border-radius:14px;background:#f0f9ff}`;
 export function BidButton({job, item, small}){
   const it = item || job || {};
-  const url = it.bid_url || it.source_url || it.source || '';
+  const url = it.bid_url || it.source_url || it.url || '';
   if(!url) return <span className="ixbadge warn">No bid link in source data</span>;
   const login = it.login_required;
   const portalSearch = it.link_kind && it.link_kind !== 'specific';
