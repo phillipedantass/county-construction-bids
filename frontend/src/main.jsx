@@ -1,165 +1,189 @@
-import React,{memo,useCallback,useDeferredValue,useEffect,useMemo,useRef,useState} from 'react';
+import React,{memo,useCallback,useEffect,useMemo,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import './styles.css';
 const money=v=>v?new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(v):'Not published';
-const PAGE=40, cache=new Map(), detailCache=new Map();
-const CACHE_MAX=60;
-function cacheSet(map,key,value){map.set(key,value);if(map.size>CACHE_MAX)map.delete(map.keys().next().value)}
-const safeSource=u=>{try{const x=new URL(u);return['http:','https:'].includes(x.protocol)?x.href:null}catch{return null}};
+const PAGE=40;
+const safeSource=u=>{try{const x=new URL(u);return ['http:','https:'].includes(x.protocol)?x.href:null}catch{return null}};
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function fmtDate(v){if(!v)return 'Not published';const s=String(v);let m=s.match(/^(\d{2})\/(\d{2})\/(\d{4})(.*)$/);if(m)return m[2]+'/'+m[1]+'/'+m[3]+m[4];m=s.match(/^(\d{4})-(\d{2})-(\d{2})(.*)$/);if(m)return m[2]+'/'+m[3]+'/'+m[1]+m[4];return s;}
 function circleGeoJSON(lat,lng,mi){const pts=[];for(let i=0;i<=72;i++){const a=i/72*2*Math.PI;pts.push([lng+(mi/69.17)*Math.sin(a)/Math.cos(lat*Math.PI/180),lat+(mi/69.0)*Math.cos(a)]);}
- return {type:'FeatureCollection',features:[{type:'Feature',properties:{},geometry:{type:'Polygon',coordinates:[pts]}}]};}
+return {type:'FeatureCollection',features:[{type:'Feature',properties:{},geometry:{type:'Polygon',coordinates:[pts]}}]};}
 let mapLoading=null;
-function loadMap(){ // lazy: 1.3MB map lib loads after first paint, never blocks list
- if(window.MapHelpers)return Promise.resolve(true);
- if(!mapLoading)mapLoading=new Promise(res=>{
-  if(!document.querySelector('link[href="assets/maps.css"]')){const css=document.createElement('link');css.rel='stylesheet';css.href='assets/maps.css';document.head.append(css)}
-  const s1=document.createElement('script');s1.async=true;s1.src='assets/maps.js';
-  s1.onload=()=>{const s2=document.createElement('script');s2.async=true;s2.src='assets/map_helpers.js';
-   s2.onload=()=>res(!!window.MapHelpers);s2.onerror=()=>res(false);document.head.append(s2)};
-  s1.onerror=()=>res(false);document.head.append(s1);});
- return mapLoading;}
-
+function loadMap(){if(window.MapHelpers)return Promise.resolve(true);
+if(!mapLoading)mapLoading=new Promise(res=>{
+if(!document.querySelector('link[href="assets/maps.css"]')){const css=document.createElement('link');css.rel='stylesheet';css.href='assets/maps.css';document.head.append(css);}
+const s1=document.createElement('script');s1.async=true;s1.src='assets/maps.js';
+s1.onload=()=>{const s2=document.createElement('script');s2.async=true;s2.src='assets/map_helpers.js';
+s2.onload=()=>res(!!window.MapHelpers);s2.onerror=()=>{mapLoading=null;res(false)};document.head.append(s2)};
+s1.onerror=()=>{mapLoading=null;res(false)};document.head.append(s1);});
+return mapLoading;}
 let STATIC=null;
 const IS_STATIC_HOST=typeof location!=='undefined'&&location.hostname.endsWith('.github.io');
-async function staticData(){
- if(STATIC)return STATIC;
- const paths=['data/jobs.json','./data/jobs.json','../data/jobs.json'];
- for(const p of paths){try{const r=await fetch(p);if(r.ok){STATIC=await r.json();try{const m=JSON.parse(localStorage.getItem('ccm-marks')||'{}');STATIC.forEach(j=>{if(m[j.id]){j.star=m[j.id].star;j.note=m[j.id].note}})}catch(e){}return STATIC}}catch{}}
- throw new Error('data unavailable');
-}
+async function staticData(force){
+if(STATIC&&!force)return STATIC;
+const paths=['data/jobs.json','./data/jobs.json','../data/jobs.json'];
+for(const p of paths){try{const r=await fetch(force?p+'?v='+Date.now():p,{cache:force?'no-store':'default'});if(r.ok){STATIC=await r.json();try{const m=JSON.parse(localStorage.getItem('ccm-marks')||'{}');STATIC.forEach(j=>{if(m[j.id]){j.star=m[j.id].star;j.note=m[j.id].note;}});}catch{}return STATIC;}}catch{}}
+throw new Error('Data unavailable. Check your connection and tap Retry.');}
+function haystack(j){if(!j._hay)j._hay=norm([j.title,j.city,(j.trades||[]).join(' '),j.source,j.owner,j.description].join(' '));return j._hay;}
 function applyFilters(all,f){
- let jobs=all.filter(j=>{
-  const q=(f.q||'').toLowerCase();
-  if(q&&!JSON.stringify(j).toLowerCase().includes(q))return false;
-  if(f.city&&j.city!==f.city)return false;
-  if(f.trade&&!(j.trades||[]).includes(f.trade))return false;
-  if(f.min_value&&!(j.value_max>=+f.min_value))return false;
-  if(f.max_distance&&j.distance_mi!=null&&j.distance_mi>+f.max_distance)return false;
-  if(f.closing_before&&(!j.closing_date||j.closing_date>f.closing_before))return false;
-  if(f.starred&&!j.star)return false;
-  return true});
- const sort=f.sort||'closing';
- jobs.sort((a,b)=>sort==='value_desc'?(b.value_max||0)-(a.value_max||0):sort==='distance'?(a.distance_mi??999)-(b.distance_mi??999):sort==='city'?String(a.city).localeCompare(String(b.city)):String(a.closing_date||'9999').localeCompare(String(b.closing_date||'9999')));
- const cmap=new Map();
- for(const j of jobs){if(j.lat==null)continue;const c=cmap.get(j.city)||{city:j.city,lat:j.lat,lng:j.lng,count:0,first_id:j.id};c.count++;cmap.set(j.city,c)}
- return {jobs,total:jobs.length,cities:[...cmap.values()]};
-}
-async function fetchJobs(p,f){
- try{if(IS_STATIC_HOST)throw 0;const r=await fetch('/api/jobs?'+p);const x=await r.json();if(!r.ok)throw new Error(x.mensagem||('HTTP '+r.status));return x}
- catch(e){return applyFilters(await staticData(),f)}
-}
-async function fetchFacets(){
- try{if(IS_STATIC_HOST)throw 0;const r=await fetch('/api/facets');if(r.ok)return await r.json();throw 0}
- catch{const all=await staticData();const count=k=>{const m=new Map();for(const j of all){const vals=k==='trades'?(j.trades||[]):[j[k]];for(const v of vals)if(v)m.set(v,(m.get(v)||0)+1)}return[...m].sort((a,b)=>b[1]-a[1])};
- return {cities:count('city'),trades:count('trades'),audit:{total:all.length,fields:{value_max:all.filter(j=>j.value_max).length,walkthrough:all.filter(j=>j.walkthrough).length,award:all.filter(j=>j.award).length},filters:{starred:all.filter(j=>j.star).length}}}}
-}
-
-function Skeleton(){return <div aria-busy="true">{[1,2,3,4,5].map(i=><div className="skel" key={i}/>)}</div>}
+const tokens=norm(f.q).split(/\s+/).filter(Boolean);
+let jobs=all.filter(j=>{
+if(tokens.length&&!tokens.every(t=>haystack(j).includes(t)))return false;
+if(f.city&&j.city!==f.city)return false;
+if(f.trade&&!(j.trades||[]).includes(f.trade))return false;
+if(f.min_value==='published'&&!j.value_max)return false;
+else if(f.min_value&&!(j.value_max>=+f.min_value))return false;
+if(f.max_distance&&j.distance_mi!=null&&j.distance_mi>+f.max_distance)return false;
+if(f.closing_before&&(!j.closing_date||j.closing_date>f.closing_before))return false;
+if(f.starred&&!j.star)return false;
+return true;});
+const sort=f.sort||'closing';const today=new Date();today.setHours(0,0,0,0);
+const closeRank=j=>{if(!j.closing_date)return 2;return new Date(j.closing_date+'T12:00:00')>=today?0:1;};
+jobs.sort((a,b)=>{
+if(sort==='value_desc')return (b.value_max||0)-(a.value_max||0);
+if(sort==='value_asc')return (a.value_max||Infinity)-(b.value_max||Infinity);
+if(sort==='distance')return (a.distance_mi??999)-(b.distance_mi??999);
+if(sort==='city')return String(a.city).localeCompare(String(b.city))||String(a.closing_date||'9999').localeCompare(String(b.closing_date||'9999'));
+const ra=closeRank(a),rb=closeRank(b);if(ra!==rb)return ra-rb;
+if(ra===1)return String(b.closing_date).localeCompare(String(a.closing_date));
+return String(a.closing_date||'9999').localeCompare(String(b.closing_date||'9999'));});
+const cmap=new Map();
+for(const j of jobs){if(j.lat==null)continue;const c=cmap.get(j.city)||{city:j.city,lat:j.lat,lng:j.lng,count:0,first:j};c.count++;cmap.set(j.city,c);}
+return {jobs,total:jobs.length,cities:[...cmap.values()]};}
+async function fetchJobs(f,force){
+try{if(IS_STATIC_HOST)throw 0;const p=new URLSearchParams();Object.entries(f).forEach(([k,v])=>{if(v!==''&&v!=null&&v!==false)p.set(k,v)});const r=await fetch('/api/jobs?'+p,{cache:force?'no-store':'default'});const x=await r.json();if(!r.ok)throw new Error(x.detail||'Request failed');return x;}
+catch(e){if(e&&e.message&&e.message!=='0'&&!IS_STATIC_HOST&&String(e.message).length>2&&!(e instanceof TypeError))throw e;return applyFilters(await staticData(force),f);}}
+async function fetchFacets(force){
+try{if(IS_STATIC_HOST)throw 0;const r=await fetch('/api/facets',{cache:force?'no-store':'default'});if(r.ok)return await r.json();throw 0;}
+catch{const all=await staticData(force);const count=k=>{const m=new Map();for(const j of all){const vals=k==='trades'?(j.trades||[]):[j[k]];vals.forEach(v=>{if(v)m.set(v,(m.get(v)||0)+1)});}return [...m.entries()].sort((a,b)=>b[1]-a[1]).map(([name,n])=>({name,count:n}));};
+const dates=all.map(j=>j.updated_at||j.collected_at).filter(Boolean).sort();
+return {cities:count('city'),trades:count('trades'),updated_at:dates[dates.length-1]||null,audit:{total:all.length,fields:{value_max:all.filter(j=>j.value_max).length,walkthrough:all.filter(j=>j.walkthrough_display).length,award:all.filter(j=>j.award_display).length}}};}}
+function Skeleton(){return <div aria-busy="true">{[1,2,3,4,5].map(i=><div className="skel" key={i}/>)}</div>;}
+const MapView=memo(function MapView({places,onSelect,empty}){
+const hostRef=useRef(null),cleanupRef=useRef(null),layerRef=useRef(null),selectRef=useRef(onSelect),firstRef=useRef(true);
+const [failed,setFailed]=useState(false);const [retry,setRetry]=useState(0);
+selectRef.current=onSelect;
+const sig=places.map(p=>p.city+':'+p.count).join('|');
+useEffect(()=>{
+if(!places.length)return;
+let cancelled=false;const delay=firstRef.current?0:450;
+const timer=setTimeout(()=>{loadMap().then(ok=>{
+if(cancelled||!hostRef.current)return;
+if(!ok||!window.MapHelpers){setFailed(true);return;}
+setFailed(false);
+const layer=document.createElement('div');layer.className='map-layer';hostRef.current.append(layer);
+let cleanup=null;
+try{cleanup=window.MapHelpers.mountPlaceListMap(layer,{places:places.map(p=>({name:p.city+' ('+p.count+')',lat:p.lat,lng:p.lng,city:p.city})),center:[44.9778,-93.265],radiusGeoJSON:circleGeoJSON(44.9778,-93.265,100),onSelect:pl=>{const hit=places.find(p=>p.city===pl.city);if(hit)selectRef.current(hit.first);}});}catch{setFailed(true);layer.remove();return;}
+const oldLayer=layerRef.current,oldCleanup=cleanupRef.current;
+layerRef.current=layer;cleanupRef.current=typeof cleanup==='function'?cleanup:null;firstRef.current=false;
+if(oldLayer)setTimeout(()=>{try{oldCleanup&&oldCleanup();}catch{}oldLayer.remove();},800);
+});},delay);
+return ()=>{cancelled=true;clearTimeout(timer);};
+},[sig,retry]);
+useEffect(()=>()=>{try{cleanupRef.current&&cleanupRef.current();}catch{}},[]);
+return <div className="mapwrap"><div className="mapbox" ref={hostRef} role="region" aria-label="Map of project cities"/>
+{failed&&<div className="map-fallback"><p>Map could not load. The project list still works.</p><button type="button" className="btn small" onClick={()=>setRetry(r=>r+1)}>Retry map</button></div>}
+{empty&&<div className="map-badge">No pins for these filters — map kept at the last view</div>}
+<p className="map-note">● pin = grouped city (tap to open a project) · dashed circle = 100 mi · pins reflect the filters</p></div>;});
+function Detail({job,onClose,onToggleStar,onSaveNote}){
+const [note,setNote]=useState(job.note||'');const [status,setStatus]=useState(job.note?'Saved in this browser ✓':'');
+useEffect(()=>{setNote(job.note||'');setStatus(job.note?'Saved in this browser ✓':'');},[job.id]);
+useEffect(()=>{const h=e=>{if(e.key==='Escape')onClose();};window.addEventListener('keydown',h);return ()=>window.removeEventListener('keydown',h);},[onClose]);
+useEffect(()=>{if(note===(job.note||''))return;setStatus('Saving…');const t=setTimeout(()=>{onSaveNote(job,note);setStatus('Saved in this browser ✓');},450);return ()=>clearTimeout(t);},[note]);
+const src=safeSource(job.source_url||job.url);
+const rows=[['Bid date',fmtDate(job.bid_date_display)],['Walkthrough',fmtDate(job.walkthrough_display)],['Bid closing',fmtDate(job.closes_display||job.closing_display)],['Award',fmtDate(job.award_display)],['Project value',money(job.value_max)],['Trades',(job.trades||[]).join(', ')||'Not published'],['Distance',job.distance_mi!=null?'~'+job.distance_mi+' mi from Minneapolis':'Not published']];
+return <div className="detail-backdrop" onClick={onClose}><aside className="detail" role="dialog" aria-modal="true" aria-label={job.title} onClick={e=>e.stopPropagation()}>
+<button type="button" className="close" aria-label="Close details" onClick={onClose}>×</button>
+<p className="detail-city">{job.city}</p><h2>{job.title}</h2>
+<dl>{rows.map(([k,v])=><div className="row" key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+<div className="detail-actions">
+{src?<a className="btn primary" href={src} target="_blank" rel="noreferrer">Open official source ↗</a>:<span className="muted">Official source link not published</span>}
+<button type="button" className={'btn '+(job.star?'active':'')} aria-pressed={!!job.star} onClick={()=>onToggleStar(job)}>{job.star?'★ Watching':'☆ Watch this project'}</button></div>
+<label className="note-label">Note (kept across collections)<textarea value={note} onChange={e=>setNote(e.target.value)} placeholder="Add a note…" rows={4}/></label>
+<p className="muted" aria-live="polite">{status}</p>
+<p className="muted">Pin is at the city center. Confirm the deadline and addenda on the owner's portal before bidding.</p>
+</aside></div>;}
+const DEFAULTS={q:'',city:'',trade:'',min_value:'',max_distance:100,closing_before:'',starred:false,sort:'closing'};
 function App(){
- const [jobs,setJobs]=useState([]),[total,setTotal]=useState(0),[cities,setCities]=useState([]),
-  [facets,setFacets]=useState({cities:[],trades:[]}),[sel,setSel]=useState(null),
-  [mapOk,setMapOk]=useState(null),[loading,setLoading]=useState(true),[visible,setVisible]=useState(PAGE),
-  [saved,setSaved]=useState(''),[error,setError]=useState('');
- const [f,setF]=useState({q:'',city:'',trade:'',min_value:'',max_distance:'100',closing_before:'',sort:'closing'});const[updatedAt,setUpdatedAt]=useState('');
- const mapRef=useRef(null),sentinel=useRef(null),seq=useRef(0),openJobRef=useRef(()=>{});
- const deferredF=useDeferredValue(f); // typing stays responsive; fetch uses deferred filters
- const load=useCallback(async(filters,force=false)=>{
-  const p=new URLSearchParams(Object.entries(filters).filter(([,v])=>v));p.set('limit','500');
-  const key=p.toString(),my=++seq.current;
-  if(!force&&cache.has(key)){const d=cache.get(key);setJobs(d.jobs);setTotal(d.total);setCities(d.cities);setLoading(false);return}
-  setLoading(true); // keep previous results visible: no blank flash
-  try{const d=await fetchJobs(p,filters);
-   if(my!==seq.current)return;cacheSet(cache,key,d);setError('');
-   setJobs(d.jobs);setTotal(d.total);setCities(d.cities||[]);setVisible(PAGE);
-  }catch(e){if(my===seq.current)setError('Failed to load: '+e.message)}finally{if(my===seq.current)setLoading(false)}},[]);
- useEffect(()=>{fetchFacets().then(setFacets).catch(()=>{})},[]);
- useEffect(()=>{if(IS_STATIC_HOST)staticData().then(all=>{const d=all.map(j=>j.collected_at).filter(Boolean).sort().pop();if(d)setUpdatedAt(new Date(d).toLocaleDateString('en-US'))}).catch(()=>{})},[]);
- useEffect(()=>{const t=setTimeout(()=>load(deferredF),deferredF.q?250:60);return()=>clearTimeout(t)},[deferredF,load]);
- useEffect(()=>{ // incremental rendering (virtualization-lite): 40 cards, more on scroll
-  const el=sentinel.current;if(!el)return;
-  const io=new IntersectionObserver(e=>{if(e[0].isIntersecting)setVisible(v=>Math.min(v+PAGE,jobs.length))},{rootMargin:'600px'});
-  io.observe(el);return()=>io.disconnect()},[jobs.length]);
- useEffect(()=>{let dead=false;
-  const start=()=>loadMap().then(ok=>{if(!dead)setMapOk(ok)});
-  if('requestIdleCallback'in window)requestIdleCallback(start,{timeout:1200});else setTimeout(start,300);
-  return()=>{dead=true}},[]);
- const places=useMemo(()=>cities.filter(c=>c.lat!=null&&c.lng!=null).map(c=>({label:`${c.city} (${c.count})`,lat:c.lat,lng:c.lng,id:c.first_id})),[cities]);
- const visibleJobs=useMemo(()=>jobs.slice(0,visible),[jobs,visible]);
- useEffect(()=>{if(!mapOk||!mapRef.current||!window.MapHelpers)return;mapRef.current.innerHTML='';
-  window.MapHelpers.mountMap(mapRef.current,{places,baseStyle:'light',
-   overlays:[{id:'radius100',data:circleGeoJSON(44.9778,-93.2650,100),layers:[
-    {id:'radius-fill',type:'fill',source:'radius100',paint:{'fill-color':'#2563eb','fill-opacity':0.07}},
-    {id:'radius-line',type:'line',source:'radius100',paint:{'line-color':'#2563eb','line-width':2,'line-dasharray':[3,2]}}]}],
-   onSelectPlace:i=>{if(i!=null&&places[i])openJobRef.current(places[i].id)}},()=>setMapOk(false));
- },[places,mapOk]);
- const openJob=useCallback(async id=>{
-  if(detailCache.has(id)){setSel(detailCache.get(id));return}
-  const slimJob=jobs.find(j=>j.id===id);if(slimJob)setSel(slimJob); // instant drawer, enrich after
-  const d=IS_STATIC_HOST?null:await fetch('/api/jobs/'+id).then(r=>r.ok?r.json():null).catch(()=>null);
-  if(d&&!d.error){cacheSet(detailCache,id,d);setSel(s=>s&&s.id===id?d:s)}},[jobs]);
- const prefetch=useCallback(id=>{if(!IS_STATIC_HOST&&!detailCache.has(id))fetch('/api/jobs/'+id).then(r=>r.ok?r.json():null).then(d=>{if(d&&!d.error)cacheSet(detailCache,id,d)}).catch(()=>{})},[]);
- openJobRef.current=openJob;
- const set=useCallback((k,v)=>setF(s=>s[k]===v?s:{...s,[k]:v}),[]);
- const mark=async patch=>{ // optimistic UI with rollback
-  const prev=sel,next={...sel,...patch};setSel(next);setSaved('Saving…');
-  setJobs(js=>js.map(j=>j.id===next.id?{...j,star:next.star,note:next.note}:j));
-  cacheSet(detailCache,next.id,next);
-  if(IS_STATIC_HOST){try{const k='ccm-marks';const all=JSON.parse(localStorage.getItem(k)||'{}');all[next.id]={star:next.star,note:next.note};localStorage.setItem(k,JSON.stringify(all))}catch(e){}if(STATIC){const sj=STATIC.find(j=>j.id===next.id);if(sj){sj.star=next.star;sj.note=next.note}}setSaved('Saved in this browser ✓');fetchFacets().then(setFacets).catch(()=>{});return}try{const r=await fetch(`/api/jobs/${next.id}/mark`,{method:'POST',headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({star:!!next.star,note:next.note||''})});
-   if(!r.ok)throw 0;cache.clear();setSaved('Saved ✓');
-  }catch{setSel(prev);setSaved('Failed — try again')}};
- return <div className="app"><header><div><h1>Loyalty Remodeling</h1>
-  <p>Public Works Bid Board · Within 100 miles of Minneapolis · {total} {total===1?'project':'projects'}{loading?' · updating…':''}
-  {facets.audit?` · value published for ${facets.audit.fields.value_max}/${facets.audit.total} · walkthrough for ${facets.audit.fields.walkthrough} · award for ${facets.audit.fields.award} (the rest = not published by the source)`:''}</p></div>
-  {IS_STATIC_HOST?<div className="updated-note">{updatedAt?'Updated on '+updatedAt:'Atualizado'}</div>:<button onClick={async e=>{const b=e.target;b.disabled=true;b.textContent='Collecting from portals…';
-   const r=await fetch('/api/collect',{method:'POST'}).then(x=>x.json()).catch(()=>null);
-   alert(r&&r.ok?`Collection complete: ${r.new} new, ${r.updated} updated, total ${r.total}.\n`+r.sources.map(x=>`${x.source}: ${x.kept} collected${x.errors.length?' — '+x.errors[0]:''}`).join('\n'):'Collection failed: '+(r?.mensagem||'network'));
-   cache.clear();detailCache.clear();b.disabled=false;b.textContent='↻ Refresh collection (official portals)';
-   load(f,true);fetchFacets().then(setFacets)}}>↻ Refresh collection (official portals)</button>}</header>
- <section className="filters">
-  <input placeholder="Search project, city, trade…" value={f.q} onChange={e=>set('q',e.target.value)}/>
-  <select value={f.city} onChange={e=>set('city',e.target.value)}><option value="">All cities</option>
-   {facets.cities.map(([c,n])=><option key={c} value={c}>{c} ({n})</option>)}</select>
-  <select value={f.trade} onChange={e=>set('trade',e.target.value)}><option value="">All trades</option>
-   {facets.trades.map(([t,n])=><option key={t} value={t}>{t} ({n})</option>)}</select>
-  <select value={f.min_value} onChange={e=>set('min_value',e.target.value)}><option value="">Any value</option>
-   <option value="100000">≥ $100k</option><option value="1000000">≥ $1M</option><option value="10000000">≥ $10M</option></select>
-  <label><input type="checkbox" checked={!!f.starred} onChange={e=>set('starred',e.target.checked?'1':'')}/> ★ Watching ({facets.audit?.filters?.starred??0})</label>
-  <label>Distance ≤ <b>{f.max_distance} mi</b><input type="range" min="10" max="100" step="5" value={f.max_distance} onChange={e=>set('max_distance',e.target.value)}/></label>
-  <label>Closes by<input type="date" value={f.closing_before} onChange={e=>set('closing_before',e.target.value)}/></label>
-  <select value={f.sort} onChange={e=>set('sort',e.target.value)}>
-   <option value="closing">Closing date ↑</option><option value="value_desc">Highest value</option>
-   <option value="distance">Nearest</option><option value="city">City A–Z</option></select>
- </section>
- <main>
-  <section className="mapwrap">{mapOk===false
-   ?<div className="map fallback">Map unavailable in this browser — the list beside it is still complete.</div>
-   :<div ref={mapRef} className="map">{mapOk===null&&<div className="fallback">Loading map…</div>}</div>}
-   <div className="legend">● pin = grouped city (click to open a project) · dashed circle = 100 mi · pins reflect the filters</div></section>
-  <section className="list" style={{opacity:loading&&jobs.length?0.65:1}}>
-   {loading&&!jobs.length?<Skeleton/>:visibleJobs.map(j=>
-    <article key={j.id} onClick={()=>openJob(j.id)} onMouseEnter={()=>prefetch(j.id)} className={sel?.id===j.id?'on':''}>
-    <div className="top"><span className="city">{j.star?'★ ':''}{j.city}{j.distance_mi!=null?` · ~${j.distance_mi} mi`:''}</span><b>{money(j.value_max)}</b></div>
-    <h3>{j.title}</h3><p>Closes: <b>{j.closing||'Not published'}</b> · Walkthrough: {j.walkthrough||'—'}</p>
-    <div>{(j.trades||[]).slice(0,4).map(t=><span className="tag" key={t}>{t}</span>)}</div></article>)}
-   {visible<jobs.length&&<div ref={sentinel} className="empty">Showing {visible} of {jobs.length} — scroll for more…</div>}
-   {error&&<p className="empty" role="alert">{error}</p>}
-   {!loading&&!jobs.length&&!error&&<p className="empty">No projects match these filters.</p>}</section>
- </main>
- {sel&&<aside className="drawer"><button className="x" onClick={()=>setSel(null)}>×</button>
-  <span className="city">{sel.location||sel.city}</span><h2>{sel.title}</h2>
-  <dl><dt>Bid date</dt><dd>{sel.bid_date||'Not published'}</dd>
-  <dt>Walkthrough</dt><dd>{sel.walkthrough||'Not published'}</dd>
-  <dt>Bid closing</dt><dd>{sel.closing||'Not published'}</dd>
-  <dt>Award</dt><dd>{sel.award||'Not published'}</dd>
-  <dt>Project value</dt><dd>{sel.value_text||money(sel.value_max)}</dd>
-  <dt>Trades</dt><dd>{(sel.trades||[]).join(', ')}</dd></dl>
-  {safeSource(sel.source)&&<a href={safeSource(sel.source)} target="_blank" rel="noopener noreferrer">Open official source ↗</a>}
-  <div><button onClick={()=>mark({star:!sel.star})}>{sel.star?'★ Watching':'☆ Watch'}</button>
-  <textarea placeholder="Note (kept across collections)" defaultValue={sel.note||''} key={sel.id}
-   onBlur={e=>{if(e.target.value!==(sel.note||''))mark({note:e.target.value})}}/>
-  {saved&&<span className="note"> {saved}</span>}</div>
-  <p className="note">Pin is at the city center. Confirm the deadline and addenda on the owner's portal before bidding.</p></aside>}
- </div>;
-}
+const [jobs,setJobs]=useState([]),[total,setTotal]=useState(0),[cities,setCities]=useState([]);
+const [facets,setFacets]=useState({cities:[],trades:[],audit:null,updated_at:null});
+const [sel,setSel]=useState(null),[loading,setLoading]=useState(true),[visible,setVisible]=useState(PAGE);
+const [error,setError]=useState(''),[busy,setBusy]=useState(''),[toast,setToast]=useState('');
+const [f,setF]=useState(DEFAULTS);const listRef=useRef(null),toastTimer=useRef(null),reqRef=useRef(0);
+const showToast=useCallback(msg=>{setToast(msg);clearTimeout(toastTimer.current);toastTimer.current=setTimeout(()=>setToast(''),3600);},[]);
+const load=useCallback(async(force)=>{
+const req=++reqRef.current;setLoading(true);
+try{const [res,fac]=await Promise.all([fetchJobs(f,force),fetchFacets(force)]);
+if(req!==reqRef.current)return;
+setJobs(res.jobs||[]);setTotal(res.total??(res.jobs||[]).length);setCities(res.cities||[]);setFacets(fac);setError('');
+}catch(e){if(req===reqRef.current)setError(e.message||'Could not load projects.');}
+finally{if(req===reqRef.current)setLoading(false);}},[f]);
+useEffect(()=>{const t=setTimeout(()=>load(false),f.q?120:0);return ()=>clearTimeout(t);},[load]);
+useEffect(()=>{setVisible(PAGE);if(listRef.current)listRef.current.scrollTop=0;},[f]);
+const set=(k,v)=>setF(prev=>({...prev,[k]:v}));
+const hasFilters=JSON.stringify({...f,sort:'closing'})!==JSON.stringify(DEFAULTS);
+const clearFilters=()=>{setF(DEFAULTS);showToast('Filters cleared');};
+const watchingCount=useMemo(()=>jobs.filter(j=>j.star).length,[jobs]);
+const persistMark=useCallback(job=>{try{const m=JSON.parse(localStorage.getItem('ccm-marks')||'{}');m[job.id]={star:!!job.star,note:job.note||''};localStorage.setItem('ccm-marks',JSON.stringify(m));}catch{}},[]);
+const patchJob=useCallback((job,patch)=>{Object.assign(job,patch);persistMark(job);setJobs(prev=>[...prev]);setSel(prev=>prev&&prev.id===job.id?{...job}:prev);},[persistMark]);
+const toggleStar=useCallback(job=>{patchJob(job,{star:!job.star});showToast(job.star?'★ Added to Watching':'Removed from Watching');},[patchJob,showToast]);
+const saveNote=useCallback((job,note)=>patchJob(job,{note}),[patchJob]);
+const refresh=async()=>{if(busy)return;setBusy('refresh');try{await load(true);showToast(IS_STATIC_HOST?'Checked for the latest published collection':'Data refreshed');}finally{setBusy('');}};
+const collect=async()=>{if(busy)return;setBusy('collect');try{const r=await fetch('/api/collect',{method:'POST'});const x=await r.json().catch(()=>({}));if(!r.ok)throw new Error(x.detail||'Collection failed');showToast(x.message||'Collection finished');await load(true);}catch(e){showToast(e.message||'Collection failed');}finally{setBusy('');}};
+const exportCsv=()=>{
+if(!jobs.length){showToast('Nothing to export — clear the filters first');return;}
+const esc=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+const head=['Title','City','Distance (mi)','Project value (USD)','Bid closing','Walkthrough','Trades','Watching','Note','Official source'];
+const lines=[head.join(',')].concat(jobs.map(j=>[j.title,j.city,j.distance_mi??'',j.value_max??'',fmtDate(j.closes_display||j.closing_display),fmtDate(j.walkthrough_display),(j.trades||[]).join('; '),j.star?'Yes':'',j.note||'',j.source_url||j.url||''].map(esc).join(',')));
+const blob=new Blob(['\ufeff'+lines.join('\n')],{type:'text/csv;charset=utf-8'});
+const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='loyalty-remodeling-bids-'+new Date().toISOString().slice(0,10)+'.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+showToast('Exported '+jobs.length+' project'+(jobs.length===1?'':'s')+' to CSV');};
+const closesIn=days=>{const d=new Date();d.setDate(d.getDate()+days);set('closing_before',d.toISOString().slice(0,10));};
+const audit=facets.audit;
+const updated=facets.updated_at?fmtDate(String(facets.updated_at).slice(0,10)):null;
+return <div className="shell">
+<header className="top"><div><h1>Loyalty Remodeling</h1>
+<p className="sub">Public Works Bid Board · Within 100 miles of Minneapolis{audit?' · '+audit.total+' projects collected · value published for '+audit.fields.value_max+'/'+audit.total+' · walkthrough for '+audit.fields.walkthrough+' · award for '+audit.fields.award+' (the rest = not published by the source)':''}</p></div>
+<div className="actions">
+<span className="updated">{updated?'Updated on '+updated:'Updated with the latest collection'}</span>
+<button type="button" className="btn" onClick={refresh} disabled={!!busy}>{busy==='refresh'?'Refreshing…':'↻ Refresh data'}</button>
+{!IS_STATIC_HOST&&<button type="button" className="btn primary" onClick={collect} disabled={!!busy}>{busy==='collect'?'Collecting…':'Run collection'}</button>}
+<button type="button" className="btn" onClick={exportCsv}>⬇ Export CSV</button>
+</div></header>
+{IS_STATIC_HOST&&<p className="static-note">Static board: search, filters, Watching, notes and export work instantly in your browser. New projects appear when a new collection is published — Refresh data checks for it.</p>}
+<section className="filters" aria-label="Filters">
+<label className="field search"><span>Search</span><input type="search" value={f.q} onChange={e=>set('q',e.target.value)} placeholder="Search project, city, trade…" aria-label="Search project, city, trade"/></label>
+<label className="field"><span>City</span><select value={f.city} onChange={e=>set('city',e.target.value)} aria-label="City"><option value="">All cities</option>{facets.cities.map(c=><option key={c.name} value={c.name}>{c.name} ({c.count})</option>)}</select></label>
+<label className="field"><span>Trade</span><select value={f.trade} onChange={e=>set('trade',e.target.value)} aria-label="Trade"><option value="">All trades</option>{facets.trades.map(c=><option key={c.name} value={c.name}>{c.name} ({c.count})</option>)}</select></label>
+<label className="field"><span>Value</span><select value={f.min_value} onChange={e=>set('min_value',e.target.value)} aria-label="Minimum value"><option value="">Any value</option><option value="published">Value published</option><option value="100000">≥ $100k</option><option value="1000000">≥ $1M</option><option value="10000000">≥ $10M</option></select></label>
+<button type="button" className={'btn watch-toggle '+(f.starred?'active':'')} aria-pressed={f.starred} onClick={()=>set('starred',!f.starred)}>{f.starred?'★':'☆'} Watching</button>
+<div className="field"><span>Distance ≤ <b>{f.max_distance} mi</b></span><input type="range" min="10" max="100" step="5" value={f.max_distance} onChange={e=>set('max_distance',+e.target.value)} aria-label="Maximum distance in miles"/>
+<div className="chips">{[25,50,100].map(d=><button type="button" key={d} className={'chip '+(f.max_distance===d?'active':'')} onClick={()=>set('max_distance',d)}>{d} mi</button>)}</div></div>
+<div className="field"><span>Closes by</span><input type="date" value={f.closing_before} onChange={e=>set('closing_before',e.target.value)} aria-label="Closes by date"/>
+<div className="chips"><button type="button" className="chip" onClick={()=>closesIn(7)}>Next 7 days</button><button type="button" className="chip" onClick={()=>closesIn(30)}>Next 30 days</button>{f.closing_before&&<button type="button" className="chip" onClick={()=>set('closing_before','')}>Clear date</button>}</div></div>
+<label className="field"><span>Sort by</span><select value={f.sort} onChange={e=>set('sort',e.target.value)} aria-label="Sort by"><option value="closing">Closing date ↑ (upcoming first)</option><option value="value_desc">Highest value</option><option value="value_asc">Lowest value</option><option value="distance">Nearest</option><option value="city">City A–Z</option></select></label>
+</section>
+<div className="toolbar" aria-live="polite"><span>{loading?'Loading projects…':'Showing '+Math.min(visible,total)+' of '+total+' project'+(total===1?'':'s')+(watchingCount?' · ★ '+watchingCount+' watching in view':'')}</span>
+<span className="toolbar-btns"><button type="button" className="btn small" onClick={clearFilters} disabled={!hasFilters&&f.sort==='closing'}>Clear filters</button>
+<button type="button" className="btn small" onClick={exportCsv} disabled={!jobs.length}>Export these {total||''} to CSV</button></span></div>
+{error?<div className="error" role="alert"><p>{error}</p><button type="button" className="btn primary" onClick={()=>load(true)}>Retry</button></div>:
+<main className="grid">
+<MapView places={cities} onSelect={setSel} empty={!loading&&total===0}/>
+<section className="list" ref={listRef} aria-label="Projects">
+{loading&&!jobs.length?<Skeleton/>:total===0?<div className="empty"><h2>No projects match these filters</h2><p>Try a shorter search, a wider distance, or clear everything.</p><button type="button" className="btn primary" onClick={clearFilters}>Clear all filters</button></div>:
+<>{jobs.slice(0,visible).map(j=><article className="card" key={j.id} tabIndex={0} role="button" aria-label={'Open details: '+j.title} onClick={()=>setSel(j)} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setSel(j);}}}>
+<div className="card-top"><span className="city">{j.star?'★ ':''}{j.city}{j.distance_mi!=null?' · ~'+j.distance_mi+' mi':''}</span>
+<span className="card-right"><b className="value">{money(j.value_max)}</b>
+<button type="button" className={'star-btn '+(j.star?'active':'')} aria-label={(j.star?'Remove from Watching: ':'Watch: ')+j.title} aria-pressed={!!j.star} onClick={e=>{e.stopPropagation();toggleStar(j);}}>{j.star?'★':'☆'}</button></span></div>
+<h3>{j.title}</h3>
+<p className="meta">Closes: <b>{fmtDate(j.closes_display||j.closing_display)}</b> · Walkthrough: {fmtDate(j.walkthrough_display)==='Not published'?'—':fmtDate(j.walkthrough_display)}</p>
+<div className="tags">{(j.trades||[]).slice(0,5).map(t=><button type="button" className="tag" key={t} onClick={e=>{e.stopPropagation();set('trade',t);showToast('Filtered by trade: '+t);}}>{t}</button>)}</div>
+{j.note&&<p className="note-preview">📝 {j.note}</p>}
+</article>)}
+{visible<total&&<button type="button" className="btn show-more" onClick={()=>setVisible(v=>v+PAGE)}>Show more projects ({total-visible} remaining)</button>}
+</>}
+</section></main>}
+{sel&&<Detail job={sel} onClose={()=>setSel(null)} onToggleStar={toggleStar} onSaveNote={saveNote}/>}
+{toast&&<div className="toast" role="status">{toast}</div>}
+</div>;}
 createRoot(document.getElementById('root')).render(<App/>);
