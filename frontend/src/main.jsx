@@ -31,7 +31,7 @@ let jobs=all.filter(j=>{
 if(tokens.length&&!tokens.every(t=>haystack(j).includes(t)))return false;
 if(f.city&&j.city!==f.city)return false;
 if(f.trade&&!(j.trades||[]).includes(f.trade))return false;
-if(f.min_value==='published'&&!j.value_max)return false;
+if(f.min_value==='published'){if(!j.value_max)return false;}
 else if(f.min_value&&!(j.value_max>=+f.min_value))return false;
 if(f.max_distance&&j.distance_mi!=null&&j.distance_mi>+f.max_distance)return false;
 if(f.closing_before&&(!j.closing_date||j.closing_date>f.closing_before))return false;
