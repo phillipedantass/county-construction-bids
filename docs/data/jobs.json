@@ -243,13 +243,13 @@
   "bid_date_iso": null,
   "value_min": null,
   "value_max": null,
-  "hash": "38cd5bc2d080",
+  "hash": "f5d554ca5953",
   "lat": 44.9239,
   "lng": -92.9594,
   "identity": "8ec9ecb8b832e43f",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "600c19a9eeec70d53efdb6e2abdb728b57b9d25cc791777573059511f8009bd7"
+  "uid": "f748905628cd78b78b85f39992a64f15de50bce0193b7092a90507268be40f9a"
  },
  {
   "id": 9,
@@ -273,13 +273,13 @@
   "bid_date_iso": null,
   "value_min": null,
   "value_max": null,
-  "hash": "dc2cadc902bc",
+  "hash": "38e5561f31e7",
   "lat": 44.7974,
   "lng": -93.5269,
   "identity": "3118b6b6dcd5d18b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "e2467e1a9766de713edfbf1b9b382f93081c68659912ab4aac3b6dc49793dcdd"
+  "uid": "5d67b0c4e1ebfc893e4d28848cdb236a0e99efb6ac6fc668f6ed12fd8c5a2077"
  },
  {
   "id": 10,
@@ -427,13 +427,13 @@
   "bid_date_iso": null,
   "value_min": null,
   "value_max": null,
-  "hash": "2f01e334d37d",
+  "hash": "6bb0e1a8bcc1",
   "lat": 44.9483,
   "lng": -93.348,
   "identity": "7eac085abcdd267a",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "b496eeef07b7028097ea748ac5cec7b5b70eb5daf08d379d35b0fb7034c19147"
+  "uid": "56696e6fbf3bf7ad379d501e0bf684006b1ee8071a7cf5297e1538b3505e2ced"
  },
  {
   "id": 15,
@@ -2279,13 +2279,13 @@
   "bid_date_iso": null,
   "value_min": null,
   "value_max": null,
-  "hash": "1344b687f000",
+  "hash": "243cef2549b1",
   "lat": 45.0725,
   "lng": -93.4558,
   "identity": "1c8846924893bcfc",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "a9795ccfcd610ea2b146e314a8c24ca0f852e9fd42410357353fae1b93db24b2"
+  "uid": "259d85141035a3185551d4fae1b76d8786a648bcd43db1863aba49708511fd80"
  },
  {
   "id": 76,
@@ -2338,13 +2338,13 @@
   "bid_date_iso": null,
   "value_min": null,
   "value_max": null,
-  "hash": "858b59805047",
+  "hash": "1401c59c7870",
   "lat": 44.9239,
   "lng": -92.9594,
   "identity": "193788172ead0e35",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "089887cdf9613c226b61ffaebb92814b65f4a129c77539917c4f790a44d4683c"
+  "uid": "18729e3be08bca058a49ed1695f7b0468a609cf3dfd922844f09492254897ee1"
  },
  {
   "id": 78,
@@ -2456,13 +2456,13 @@
   "bid_date_iso": null,
   "value_min": null,
   "value_max": null,
-  "hash": "c21f334e2db5",
+  "hash": "d8b4cae2457c",
   "lat": 45.0761,
   "lng": -93.3327,
   "identity": "8ca10dcb1a06bab6",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "33a46a683509e4030fc87f43baa499cb59fde5fe2bc572b0fa7f05d1dc99a447"
+  "uid": "912eb27f0d5cc08bb5f02b49c9165e37d40a8dc347963641ea6b4afd377ff4ea"
  },
  {
   "id": 82,
@@ -2544,13 +2544,13 @@
   "bid_date_iso": null,
   "value_min": 6100000.0,
   "value_max": 6100000.0,
-  "hash": "de8f4173cb52",
+  "hash": "6826f3041290",
   "lat": 44.8897,
   "lng": -93.35,
   "identity": "add559ee1641a069",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "f1b7c8205c6ed535c3eb2d644ebacc56ed2c4cdf64ea80c057c91b50b8b2f6e0"
+  "uid": "1b9f49c7c76fa09c0b6b5f0ffd72bfe44b9ff8ed133e51eade3938d789b506e9"
  },
  {
   "id": 85,
@@ -5815,13 +5815,13 @@
   "bid_date_iso": "2026-11-06",
   "value_min": 1000000.0,
   "value_max": 1000000.0,
-  "hash": "873684dab516",
+  "hash": "251a6e90505e",
   "lat": 44.9778,
   "lng": -93.265,
   "identity": "abccd058c7f6012b",
   "walkthrough_iso": null,
   "award_iso": null,
-  "uid": "9fad1c59ccdf0ae6b86f5b8153b8db6a853821fdf0f9be742e602ddba8590d5f"
+  "uid": "2a8cd4f088cbec69aea0898f459e19238f3e44e14e7eedc8ae637fa9813e4baf"
  },
  {
   "id": 193,
