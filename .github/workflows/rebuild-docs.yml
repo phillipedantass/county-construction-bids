@@ -1,0 +1,52 @@
+name: Rebuild docs
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'frontend/**'
+      - '.github/workflows/rebuild-docs.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-docs
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Build frontend
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build
+      - name: Publish build to docs (GitHub Pages), preserving collected data
+        run: |
+          rm -rf /tmp/docs-data
+          if [ -d docs/data ]; then cp -r docs/data /tmp/docs-data; fi
+          rm -rf docs
+          mkdir docs
+          cp -r frontend/dist/. docs/
+          mkdir -p docs/data
+          if [ -f data/jobs.json ]; then cp data/jobs.json docs/data/jobs.json;
+          elif [ -f /tmp/docs-data/jobs.json ]; then cp /tmp/docs-data/jobs.json docs/data/jobs.json; fi
+          test -f docs/index.html
+          test -f docs/data/jobs.json
+          ls -R docs | head -50
+      - name: Commit rebuilt docs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs
+          if git diff --cached --quiet; then echo 'docs already up to date'; exit 0; fi
+          git commit -m 'Rebuild docs (GitHub Pages) [skip ci]'
+          git push
