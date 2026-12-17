@@ -23,3 +23,5 @@
 .list{scroll-behavior:smooth;overscroll-behavior:contain}
 
 .updated-note{background:#121c31;border:1px solid #2a3a5f;color:#9fb0d0;border-radius:10px;padding:11px 16px;font-weight:700;white-space:nowrap;align-self:flex-start}
+
+.drawer textarea{display:block;width:100%;margin-top:12px;min-height:76px;background:#0b1220;color:#e8eefc;border:1px solid #2a3a5f;border-radius:10px;padding:10px;font:inherit;resize:vertical;box-sizing:border-box}.drawer .note{display:block;margin-top:8px}@media(max-width:900px){.app{padding:14px}.app header{flex-wrap:wrap}.app h1{font-size:26px}.drawer{right:12px;left:12px;top:12px;width:auto}}
