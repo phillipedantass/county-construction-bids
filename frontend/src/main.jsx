@@ -76,7 +76,7 @@ let cleanup=null;
 try{cleanup=window.MapHelpers.mountMap(layer,{places:places.map(p=>({label:p.city+' ('+p.count+')',lat:p.lat,lng:p.lng,id:p.first&&p.first.id})),baseStyle:'light',overlays:[{id:'radius100',data:circleGeoJSON(44.9778,-93.265,100),layers:[{id:'radius-fill',type:'fill',source:'radius100',paint:{'fill-color':'#2563eb','fill-opacity':0.06}},{id:'radius-line',type:'line',source:'radius100',paint:{'line-color':'#2563eb','line-width':2,'line-dasharray':[3,2]}}]}],onSelectPlace:i=>{if(i!=null&&places[i])selectRef.current(places[i].first);}},()=>setFailed(true));}catch{setFailed(true);layer.remove();return;}
 layer.querySelectorAll('.pin').forEach((el,i)=>{el.style.cursor='pointer';el.addEventListener('click',()=>{if(places[i])selectRef.current(places[i].first);});});const oldLayer=layerRef.current,oldCleanup=cleanupRef.current;
 layerRef.current=layer;cleanupRef.current=typeof cleanup==='function'?cleanup:()=>{try{cleanup&&cleanup.remove&&cleanup.remove();}catch{}};firstRef.current=false;
-if(oldLayer)setTimeout(()=>{try{oldCleanup&&oldCleanup();}catch{}oldLayer.remove();},800);
+if(oldLayer)setTimeout(()=>{try{oldCleanup&&oldCleanup();}catch{}oldLayer.remove();},1800);
 });},delay);
 return ()=>{cancelled=true;clearTimeout(timer);};
 },[sig,retry]);
@@ -103,7 +103,7 @@ return <div className="detail-backdrop" onClick={onClose}><aside className="deta
 <p className="muted" aria-live="polite">{status}</p>
 <p className="muted">Pin is at the city center. Confirm the deadline and addenda on the owner's portal before bidding.</p>
 </aside></div>;}
-function badge(j){const m=String(j.closes_display||'').match(/^(\d{2})\/(\d{2})\/(\d{4})/);const iso=m?m[3]+'-'+m[2]+'-'+m[1]:j.closing_date;if(!iso)return null;const d=Math.round((new Date(iso+'T12:00:00')-new Date(new Date().toDateString()))/86400000);if(d<0)return <span className="badge closed">Closed</span>;if(d===0)return <span className="badge urgent">Closes today</span>;if(d<=7)return <span className="badge urgent">Closes in {d} day{d===1?'':'s'}</span>;if(d<=30)return <span className="badge soon">Closes in {d} days</span>;return null;} const DEFAULTS={q:'',city:'',trade:'',min_value:'',max_distance:100,closing_before:'',starred:false,sort:'closing'};
+function badge(j){const m=String(j.closes_display||'').match(/^(\d{2})\/(\d{2})\/(\d{4})/);const iso=m?m[3]+'-'+m[2]+'-'+m[1]:j.closing_date;if(!iso)return null;const d=Math.floor((new Date(iso+'T12:00:00')-new Date(new Date().toDateString()))/86400000);if(d<0)return <span className="badge closed">Closed</span>;if(d===0)return <span className="badge urgent">Closes today</span>;if(d<=7)return <span className="badge urgent">Closes in {d} day{d===1?'':'s'}</span>;if(d<=30)return <span className="badge soon">Closes in {d} days</span>;return null;} const DEFAULTS={q:'',city:'',trade:'',min_value:'',max_distance:100,closing_before:'',starred:false,sort:'closing'};
 function App(){
 const [jobs,setJobs]=useState([]),[total,setTotal]=useState(0),[cities,setCities]=useState([]);
 const [facets,setFacets]=useState({cities:[],trades:[],audit:null,updated_at:null});
