@@ -44,10 +44,12 @@ def snapshot():
         'records': ids(load('records.json'), 'records'),
     }
 
-def run_step(label, script, errors):
+def run_step(label, script, errors, timeout=600):
     print(f'=== {label}: python3 backend/{script} ===', flush=True)
-    p = subprocess.run([sys.executable, str(ROOT / 'backend' / script)],
-                       cwd=ROOT, capture_output=True, text=True, timeout=1800)
+    try:
+        p = subprocess.run([sys.executable, str(ROOT / 'backend' / script)], cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        errors.append(f'{label} timed out after {timeout}s'); print(errors[-1], flush=True); return False
     tail = (p.stdout or '')[-3000:]
     if tail:
         print(tail, flush=True)
@@ -61,7 +63,7 @@ def main():
     before = snapshot()
     errors = []
     collector_ok = run_step('collector', 'collector.py', errors)
-    indexer_ok = run_step('indexer', 'indexer.py', errors)
+    indexer_ok = run_step('indexer', 'indexer.py', errors, timeout=900)
     after = snapshot()
     projects, records, audit = load('projects.json'), load('records.json'), load('bid_link_audit.json')
     for doc in (projects, records):
