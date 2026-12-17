@@ -213,14 +213,14 @@ def official_pages():
 def noaa():
     out = []
     for year in (TODAY.year, TODAY.year-1):
-        base = 'https://www.ncei.noaa.gov/data/storm-events/access/original/' + str(year) + '/'
+        base = 'https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/'
         listing = fetch_text(base)
-        fns = sorted(re.findall('href="(StormEvents_details[^"]+[.]csv)"', listing), reverse=True)[:8]
+        fns = sorted(re.findall('href="(StormEvents_details-ftp_v1.0_d' + str(year) + '_c[0-9]+[.]csv[.]gz)"', listing), reverse=True)[:1]
         if not fns: continue
-        text = chr(10).join(fetch_text(urljoin(base, fn), 120) for fn in fns)
+        text = gzip.decompress(fetch(urljoin(base, fns[0]), 120)).decode('utf-8', 'replace')
         pass  # monthly NOAA csv files concatenated; repeated headers filtered by STATE check
         for r in csv.DictReader(io.StringIO(text)):
-            if r.get('STATE') != 'MINNESOTA' or r.get('EVENT_TYPE') not in ('Hail','Thunderstorm Wind'): continue
+            if (r.get('STATE') or '').strip().upper() != 'MINNESOTA' or r.get('EVENT_TYPE') not in ('Hail','Thunderstorm Wind'): continue
             ym, day = r.get('BEGIN_YEARMONTH',''), r.get('BEGIN_DAY','1')
             d = ym[:4]+'-'+ym[4:6]+'-'+format(int(day),'02d') if len(ym)==6 else None
             county = clean(r.get('CZ_NAME')).title(); mag = clean(r.get('MAGNITUDE'))
@@ -231,10 +231,10 @@ def noaa():
             rec = {'id':'noaa-'+clean(r.get('EVENT_ID')),'board':'storm','title':r['EVENT_TYPE']+' - '+county+' County'+((' ('+mag+' '+unit+')') if mag else ''),'type':'hail' if r['EVENT_TYPE']=='Hail' else 'wind','stage':'storm','source':'NOAA NCEI Storm Events','city':county+' County','address':'','date':d,'closing_date':None,'value':None,'lat':lat,'lng':lng,'detail':('Damage property '+(clean(r.get('DAMAGE_PROPERTY')) or 'not reported')+'. '+clean(r.get('EVENT_NARRATIVE'),260)).strip()}
             rec.update(bid_meta('https://www.ncei.noaa.gov/access/storm-events-database/event?id='+clean(r.get('EVENT_ID')))); out.append(rec)
         if len(out) >= 400: break
-    out.sort(key=lambda x: x.get('date') or '', reverse=True)
+    (ERRORS.append('noaa: no MN hail/wind rows parsed from monthly CSVs') if not out else None); out.sort(key=lambda x: x.get('date') or '', reverse=True)
     return out[:400]
 def union_records():
-    pages = [('MN DLI Prevailing Wage - Commercial Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage-commercial-rates'),('MN DLI Prevailing Wage - Residential Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage'),('MN DLI Prevailing Wage - Highway-Heavy Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage'),('MN DLI Prevailing Wage','https://www.dli.mn.gov/business/employment-practices/prevailing-wage'),('MN Building and Construction Trades - Project Labor Agreements','https://mntrades.org/resources/project-labor-agreements/')]
+    pages = [('MN DLI Prevailing Wage - Commercial Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage-commercial-rates'),('MN DLI Prevailing Wage - Residential Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage-residential-rates'),('MN DLI Prevailing Wage - Highway-Heavy Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage-highway-and-heavy-rates'),('MN DLI Prevailing Wage','https://www.dli.mn.gov/business/employment-practices/prevailing-wage-highway-and-heavy-rates'),('MN Building and Construction Trades - Project Labor Agreements','https://mntrades.org/resources/project-labor-agreements/')]
     out = []
     for name, url in pages:
         rec = {'id':hid(name,url),'board':'union','title':name,'type':'union','stage':'union','source':name.split(' - ')[0],'city':'Minnesota','address':'','date':None,'closing_date':None,'value':None,'lat':None,'lng':None,'detail':'Official current list/page; open for county rates, classifications and PLA guidance.'}
