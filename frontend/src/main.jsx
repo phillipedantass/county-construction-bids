@@ -22,7 +22,7 @@ const IS_STATIC_HOST=typeof location!=='undefined'&&location.hostname.endsWith('
 async function staticData(force){
 if(STATIC&&!force)return STATIC;
 const paths=['data/jobs.json','./data/jobs.json','../data/jobs.json'];
-for(const p of paths){try{const r=await fetch(force?p+'?v='+Date.now():p,{cache:force?'no-store':'default'});if(r.ok){STATIC=await r.json();try{const m=JSON.parse(localStorage.getItem('ccm-marks')||'{}');STATIC.forEach(j=>{if(m[j.id]){j.star=m[j.id].star;j.note=m[j.id].note;}});}catch{}return STATIC;}}catch{}}
+for(const p of paths){try{const r=await fetch(force?p+'?v='+Date.now():p,{cache:force?'no-store':'default'});if(r.ok){STATIC=await r.json();STATIC.forEach(j=>{j.closes_display=j.closing;j.walkthrough_display=j.walkthrough;j.bid_date_display=j.bid_date;j.award_display=j.award;j.source_url=j.source;});try{const m=JSON.parse(localStorage.getItem('ccm-marks')||'{}');STATIC.forEach(j=>{if(m[j.id]){j.star=m[j.id].star;j.note=m[j.id].note;}});}catch{}return STATIC;}}catch{}}
 throw new Error('Data unavailable. Check your connection and tap Retry.');}
 function haystack(j){if(!j._hay)j._hay=norm([j.title,j.city,(j.trades||[]).join(' '),j.source,j.owner,j.description].join(' '));return j._hay;}
 function applyFilters(all,f){
@@ -73,9 +73,9 @@ if(!ok||!window.MapHelpers){setFailed(true);return;}
 setFailed(false);
 const layer=document.createElement('div');layer.className='map-layer';hostRef.current.append(layer);
 let cleanup=null;
-try{cleanup=window.MapHelpers.mountPlaceListMap(layer,{places:places.map(p=>({name:p.city+' ('+p.count+')',lat:p.lat,lng:p.lng,city:p.city})),center:[44.9778,-93.265],radiusGeoJSON:circleGeoJSON(44.9778,-93.265,100),onSelect:pl=>{const hit=places.find(p=>p.city===pl.city);if(hit)selectRef.current(hit.first);}});}catch{setFailed(true);layer.remove();return;}
-const oldLayer=layerRef.current,oldCleanup=cleanupRef.current;
-layerRef.current=layer;cleanupRef.current=typeof cleanup==='function'?cleanup:null;firstRef.current=false;
+try{cleanup=window.MapHelpers.mountPlaceListMap(layer,{rows:[],places:places.map(p=>({name:p.city+' ('+p.count+')',lat:p.lat,lng:p.lng,city:p.city})),center:[44.9778,-93.265],radiusGeoJSON:circleGeoJSON(44.9778,-93.265,100),onSelect:pl=>{const hit=places.find(p=>p.city===pl.city);if(hit)selectRef.current(hit.first);}});}catch{setFailed(true);layer.remove();return;}
+layer.querySelectorAll('.pin').forEach((el,i)=>{el.style.cursor='pointer';el.addEventListener('click',()=>{if(places[i])selectRef.current(places[i].first);});});const oldLayer=layerRef.current,oldCleanup=cleanupRef.current;
+layerRef.current=layer;cleanupRef.current=typeof cleanup==='function'?cleanup:()=>{try{cleanup&&cleanup.remove&&cleanup.remove();}catch{}};firstRef.current=false;
 if(oldLayer)setTimeout(()=>{try{oldCleanup&&oldCleanup();}catch{}oldLayer.remove();},800);
 });},delay);
 return ()=>{cancelled=true;clearTimeout(timer);};
@@ -103,7 +103,7 @@ return <div className="detail-backdrop" onClick={onClose}><aside className="deta
 <p className="muted" aria-live="polite">{status}</p>
 <p className="muted">Pin is at the city center. Confirm the deadline and addenda on the owner's portal before bidding.</p>
 </aside></div>;}
-const DEFAULTS={q:'',city:'',trade:'',min_value:'',max_distance:100,closing_before:'',starred:false,sort:'closing'};
+function badge(j){if(!j.closing_date)return null;const d=Math.round((new Date(j.closing_date+'T12:00:00')-new Date(new Date().toDateString()))/86400000);if(d<0)return <span className="badge closed">Closed</span>;if(d===0)return <span className="badge urgent">Closes today</span>;if(d<=7)return <span className="badge urgent">Closes in {d} day{d===1?'':'s'}</span>;if(d<=30)return <span className="badge soon">Closes in {d} days</span>;return null;} const DEFAULTS={q:'',city:'',trade:'',min_value:'',max_distance:100,closing_before:'',starred:false,sort:'closing'};
 function App(){
 const [jobs,setJobs]=useState([]),[total,setTotal]=useState(0),[cities,setCities]=useState([]);
 const [facets,setFacets]=useState({cities:[],trades:[],audit:null,updated_at:null});
@@ -142,8 +142,8 @@ const closesIn=days=>{const d=new Date();d.setDate(d.getDate()+days);set('closin
 const audit=facets.audit;
 const updated=facets.updated_at?fmtDate(String(facets.updated_at).slice(0,10)):null;
 return <div className="shell">
-<header className="top"><div><h1>Loyalty Remodeling</h1>
-<p className="sub">Public Works Bid Board · Within 100 miles of Minneapolis{audit?' · '+audit.total+' projects collected · value published for '+audit.fields.value_max+'/'+audit.total+' · walkthrough for '+audit.fields.walkthrough+' · award for '+audit.fields.award+' (the rest = not published by the source)':''}</p></div>
+<header className="top"><div className="brand"><div className="logo" aria-hidden="true">L</div><div><p className="eyebrow">Minneapolis · 100-mile radius</p><h1>Loyalty Remodeling</h1>
+<p className="sub">Public Works Bid Board · Within 100 miles of Minneapolis{audit?' · '+audit.total+' projects collected · value published for '+audit.fields.value_max+'/'+audit.total+' · walkthrough for '+audit.fields.walkthrough+' · award for '+audit.fields.award+' (the rest = not published by the source)':''}</p></div></div>
 <div className="actions">
 <span className="updated">{updated?'Updated on '+updated:'Updated with the latest collection'}</span>
 <button type="button" className="btn" onClick={refresh} disabled={!!busy}>{busy==='refresh'?'Refreshing…':'↻ Refresh data'}</button>
@@ -175,7 +175,7 @@ return <div className="shell">
 <div className="card-top"><span className="city">{j.star?'★ ':''}{j.city}{j.distance_mi!=null?' · ~'+j.distance_mi+' mi':''}</span>
 <span className="card-right"><b className="value">{money(j.value_max)}</b>
 <button type="button" className={'star-btn '+(j.star?'active':'')} aria-label={(j.star?'Remove from Watching: ':'Watch: ')+j.title} aria-pressed={!!j.star} onClick={e=>{e.stopPropagation();toggleStar(j);}}>{j.star?'★':'☆'}</button></span></div>
-<h3>{j.title}</h3>
+<h3>{j.title}</h3>{badge(j)}
 <p className="meta">Closes: <b>{fmtDate(j.closes_display||j.closing_display)}</b> · Walkthrough: {fmtDate(j.walkthrough_display)==='Not published'?'—':fmtDate(j.walkthrough_display)}</p>
 <div className="tags">{(j.trades||[]).slice(0,5).map(t=><button type="button" className="tag" key={t} onClick={e=>{e.stopPropagation();set('trade',t);showToast('Filtered by trade: '+t);}}>{t}</button>)}</div>
 {j.note&&<p className="note-preview">📝 {j.note}</p>}
