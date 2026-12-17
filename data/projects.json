@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:58:13.057588+00:00",
+ "generated_at": "2026-12-17T16:19:27.832554+00:00",
  "errors": [
   "page Minneapolis Planning Commission: HTTP Error 404: Not Found",
   "page Minneapolis Public Schools Procurement: HTTP Error 403: Forbidden",
@@ -8,13 +8,13 @@
  ],
  "note": "Public data only. Permit applicant/owner/contractor names are not indexed. DemandStar public pages redirect to login, so no DemandStar records are invented; QuestCDN postings are in existing jobs via collector groups.",
  "counts": {
-  "total": 1752,
+  "total": 1751,
   "existing_jobs": 217,
   "by_stage": {
    "planning": 39,
    "design": 21,
    "final-planning": 2,
-   "bidding": 287,
+   "bidding": 286,
    "permit": 1355,
    "post-bid": 48
   },
@@ -24,7 +24,7 @@
    "https://publicbidsearch.com/bids/shady-oak-station-development-site-rfp-hopkins-mn-26a17c": 1,
    "https://stpaulfeed.com/ramsey-county-seeks-development-partner-for-riversedge-project/": 1,
    "https://hennepinherald.org/p/fewer-budget-dollars-puts-the-focus-on-critical-county-needs": 1,
-   "BidNet Direct - Minnesota": 105,
+   "BidNet Direct - Minnesota": 104,
    "Saint Paul Planning Commission": 16,
    "University of Minnesota Capital Projects": 10,
    "https://instantmarkets.com/bid/mctc-subcontractor-request-for-qualifications-n4mnEerJ5ue29KKx0NbWQ0k": 1,
@@ -209,7 +209,7 @@
   },
   "by_type": {
    "roof": 578,
-   "general": 895,
+   "general": 894,
    "commercial": 208,
    "siding": 70,
    "union": 1
@@ -7141,28 +7141,6 @@
    "lng": null,
    "bid_url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444246806236/abstract?purchasingGroupId=700134101&origin=1",
    "source_url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444246806236/abstract?purchasingGroupId=700134101&origin=1",
-   "portal": "BidNet Direct",
-   "link_kind": "specific",
-   "login_required": true,
-   "search_term": ""
-  },
-  {
-   "id": "8e80fad9306d2f39",
-   "title": "BRIDGE REPLACEMENT, APPROACH GRADING & TRAIL PAVING",
-   "source": "BidNet Direct - Minnesota",
-   "stage": "bidding",
-   "type": "general",
-   "sector": "public",
-   "city": "Minnesota",
-   "address": "",
-   "date": null,
-   "closing_date": null,
-   "value": null,
-   "detail": "Public BidNet listing; vendor registration/login required to download documents and submit.",
-   "lat": null,
-   "lng": null,
-   "bid_url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444247099432/abstract?purchasingGroupId=700134101&origin=1",
-   "source_url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444247099432/abstract?purchasingGroupId=700134101&origin=1",
    "portal": "BidNet Direct",
    "link_kind": "specific",
    "login_required": true,
