@@ -1,6 +1,6 @@
 # Loyalty daily update report
 
-Generated: 2026-12-17T16:30:27.733585+00:00
+Generated: 2026-12-17T16:49:27.431190+00:00
 Collector: ok · Indexer: ok
 Jobs: 217 (+0 new, -0 removed)
 Indexed projects: 1751 (+0 new, -0 removed) by stage {'planning': 39, 'design': 21, 'final-planning': 2, 'bidding': 286, 'permit': 1355, 'post-bid': 48}
