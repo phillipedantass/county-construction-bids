@@ -109,7 +109,7 @@ function App(){
    if(!r.ok)throw 0;cache.clear();setSaved('Saved ✓');
   }catch{setSel(prev);setSaved('Failed — try again')}};
  return <div className="app"><header><div><h1>Loyalty Remodeling</h1>
-  <p>Public Works Bid Board · Within 100 miles of Minneapolis · {total} projects{loading?' · updating…':''}
+  <p>Public Works Bid Board · Within 100 miles of Minneapolis · {total} {total===1?'project':'projects'}{loading?' · updating…':''}
   {facets.audit?` · value published for ${facets.audit.fields.value_max}/${facets.audit.total} · walkthrough for ${facets.audit.fields.walkthrough} · award for ${facets.audit.fields.award} (the rest = not published by the source)`:''}</p></div>
   {IS_STATIC_HOST?<div className="updated-note">{updatedAt?'Updated on '+updatedAt:'Atualizado'}</div>:<button onClick={async e=>{const b=e.target;b.disabled=true;b.textContent='Collecting from portals…';
    const r=await fetch('/api/collect',{method:'POST'}).then(x=>x.json()).catch(()=>null);
