@@ -20,10 +20,11 @@ function loadMap(){ // lazy: 1.3MB map lib loads after first paint, never blocks
  return mapLoading;}
 
 let STATIC=null;
+const IS_STATIC_HOST=typeof location!=='undefined'&&location.hostname.endsWith('.github.io');
 async function staticData(){
  if(STATIC)return STATIC;
  const paths=['data/jobs.json','./data/jobs.json','../data/jobs.json'];
- for(const p of paths){try{const r=await fetch(p);if(r.ok){STATIC=await r.json();return STATIC}}catch{}}
+ for(const p of paths){try{const r=await fetch(p);if(r.ok){STATIC=await r.json();try{const m=JSON.parse(localStorage.getItem('ccm-marks')||'{}');STATIC.forEach(j=>{if(m[j.id]){j.star=m[j.id].star;j.note=m[j.id].note}})}catch(e){}return STATIC}}catch{}}
  throw new Error('dados indisponiveis');
 }
 function applyFilters(all,f){
@@ -44,13 +45,13 @@ function applyFilters(all,f){
  return {jobs,total:jobs.length,cities:[...cmap.values()]};
 }
 async function fetchJobs(p,f){
- try{const r=await fetch('/api/jobs?'+p);const x=await r.json();if(!r.ok)throw new Error(x.mensagem||('HTTP '+r.status));return x}
+ try{if(IS_STATIC_HOST)throw 0;const r=await fetch('/api/jobs?'+p);const x=await r.json();if(!r.ok)throw new Error(x.mensagem||('HTTP '+r.status));return x}
  catch(e){return applyFilters(await staticData(),f)}
 }
 async function fetchFacets(){
- try{const r=await fetch('/api/facets');if(r.ok)return await r.json();throw 0}
+ try{if(IS_STATIC_HOST)throw 0;const r=await fetch('/api/facets');if(r.ok)return await r.json();throw 0}
  catch{const all=await staticData();const count=k=>{const m=new Map();for(const j of all){const vals=k==='trades'?(j.trades||[]):[j[k]];for(const v of vals)if(v)m.set(v,(m.get(v)||0)+1)}return[...m].sort((a,b)=>b[1]-a[1])};
- return {cities:count('city'),trades:count('trades'),audit:{total:all.length,fields:{value_max:all.filter(j=>j.value_max).length,walkthrough:all.filter(j=>j.walkthrough).length,award:all.filter(j=>j.award).length},filters:{starred:0}}}}
+ return {cities:count('city'),trades:count('trades'),audit:{total:all.length,fields:{value_max:all.filter(j=>j.value_max).length,walkthrough:all.filter(j=>j.walkthrough).length,award:all.filter(j=>j.award).length},filters:{starred:all.filter(j=>j.star).length}}}}
 }
 
 function Skeleton(){return <div aria-busy="true">{[1,2,3,4,5].map(i=><div className="skel" key={i}/>)}</div>}
@@ -59,7 +60,7 @@ function App(){
   [facets,setFacets]=useState({cities:[],trades:[]}),[sel,setSel]=useState(null),
   [mapOk,setMapOk]=useState(null),[loading,setLoading]=useState(true),[visible,setVisible]=useState(PAGE),
   [saved,setSaved]=useState(''),[error,setError]=useState('');
- const [f,setF]=useState({q:'',city:'',trade:'',min_value:'',max_distance:'100',closing_before:'',sort:'closing'});
+ const [f,setF]=useState({q:'',city:'',trade:'',min_value:'',max_distance:'100',closing_before:'',sort:'closing'});const[updatedAt,setUpdatedAt]=useState('');
  const mapRef=useRef(null),sentinel=useRef(null),seq=useRef(0),openJobRef=useRef(()=>{});
  const deferredF=useDeferredValue(f); // typing stays responsive; fetch uses deferred filters
  const load=useCallback(async(filters,force=false)=>{
@@ -72,6 +73,7 @@ function App(){
    setJobs(d.jobs);setTotal(d.total);setCities(d.cities||[]);setVisible(PAGE);
   }catch(e){if(my===seq.current)setError('Falha ao carregar: '+e.message)}finally{if(my===seq.current)setLoading(false)}},[]);
  useEffect(()=>{fetchFacets().then(setFacets).catch(()=>{})},[]);
+ useEffect(()=>{if(IS_STATIC_HOST)staticData().then(all=>{const d=all.map(j=>j.collected_at).filter(Boolean).sort().pop();if(d)setUpdatedAt(new Date(d).toLocaleDateString('pt-BR'))}).catch(()=>{})},[]);
  useEffect(()=>{const t=setTimeout(()=>load(deferredF),deferredF.q?250:60);return()=>clearTimeout(t)},[deferredF,load]);
  useEffect(()=>{ // incremental rendering (virtualization-lite): 40 cards, more on scroll
   const el=sentinel.current;if(!el)return;
@@ -93,27 +95,27 @@ function App(){
  const openJob=useCallback(async id=>{
   if(detailCache.has(id)){setSel(detailCache.get(id));return}
   const slimJob=jobs.find(j=>j.id===id);if(slimJob)setSel(slimJob); // instant drawer, enrich after
-  const d=await fetch('/api/jobs/'+id).then(r=>r.ok?r.json():null).catch(()=>null);
+  const d=IS_STATIC_HOST?null:await fetch('/api/jobs/'+id).then(r=>r.ok?r.json():null).catch(()=>null);
   if(d&&!d.error){cacheSet(detailCache,id,d);setSel(s=>s&&s.id===id?d:s)}},[jobs]);
- const prefetch=useCallback(id=>{if(!detailCache.has(id))fetch('/api/jobs/'+id).then(r=>r.ok?r.json():null).then(d=>{if(d&&!d.error)cacheSet(detailCache,id,d)}).catch(()=>{})},[]);
+ const prefetch=useCallback(id=>{if(!IS_STATIC_HOST&&!detailCache.has(id))fetch('/api/jobs/'+id).then(r=>r.ok?r.json():null).then(d=>{if(d&&!d.error)cacheSet(detailCache,id,d)}).catch(()=>{})},[]);
  openJobRef.current=openJob;
  const set=useCallback((k,v)=>setF(s=>s[k]===v?s:{...s,[k]:v}),[]);
  const mark=async patch=>{ // optimistic UI with rollback
   const prev=sel,next={...sel,...patch};setSel(next);setSaved('Salvando…');
   setJobs(js=>js.map(j=>j.id===next.id?{...j,star:next.star,note:next.note}:j));
   cacheSet(detailCache,next.id,next);
-  try{const r=await fetch(`/api/jobs/${next.id}/mark`,{method:'POST',headers:{'Content-Type':'application/json'},
+  if(IS_STATIC_HOST){try{const k='ccm-marks';const all=JSON.parse(localStorage.getItem(k)||'{}');all[next.id]={star:next.star,note:next.note};localStorage.setItem(k,JSON.stringify(all))}catch(e){}setSaved('Salvo neste navegador ✓');return}try{const r=await fetch(`/api/jobs/${next.id}/mark`,{method:'POST',headers:{'Content-Type':'application/json'},
     body:JSON.stringify({star:!!next.star,note:next.note||''})});
    if(!r.ok)throw 0;cache.clear();setSaved('Salvo ✓');
   }catch{setSel(prev);setSaved('Falhou — tente de novo')}};
  return <div className="app"><header><div><h1>County Construction MN</h1>
   <p>Public Works Bid Board · Raio de 100 milhas de Minneapolis · {total} projetos{loading?' · atualizando…':''}
   {facets.audit?` · valor publicado em ${facets.audit.fields.value_max}/${facets.audit.total} · walkthrough em ${facets.audit.fields.walkthrough} · award em ${facets.audit.fields.award} (resto = não publicado na fonte)`:''}</p></div>
-  <button onClick={async e=>{const b=e.target;b.disabled=true;b.textContent='Coletando nos portais…';
+  {IS_STATIC_HOST?<div className="updated-note">{updatedAt?'Atualizado em '+updatedAt:'Atualizado'}</div>:<button onClick={async e=>{const b=e.target;b.disabled=true;b.textContent='Coletando nos portais…';
    const r=await fetch('/api/collect',{method:'POST'}).then(x=>x.json()).catch(()=>null);
    alert(r&&r.ok?`Coleta real: ${r.new} novos, ${r.updated} atualizados, total ${r.total}.\n`+r.sources.map(x=>`${x.source}: ${x.kept} coletados${x.errors.length?' — '+x.errors[0]:''}`).join('\n'):'Coleta falhou: '+(r?.mensagem||'rede'));
    cache.clear();detailCache.clear();b.disabled=false;b.textContent='↻ Atualizar coleta (portais oficiais)';
-   load(f,true);fetchFacets().then(setFacets)}}>↻ Atualizar coleta (portais oficiais)</button></header>
+   load(f,true);fetchFacets().then(setFacets)}}>↻ Atualizar coleta (portais oficiais)</button>}</header>
  <section className="filters">
   <input placeholder="Buscar projeto, cidade, trade…" value={f.q} onChange={e=>set('q',e.target.value)}/>
   <select value={f.city} onChange={e=>set('city',e.target.value)}><option value="">Todas as cidades</option>
