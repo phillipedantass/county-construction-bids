@@ -97,7 +97,7 @@ return <div className="detail-backdrop" onClick={onClose}><aside className="deta
 <p className="detail-city">{job.city}</p><h2>{job.title}</h2>
 <dl>{rows.map(([k,v])=><div className="row" key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
 <div className="detail-actions">
-{src?<a className="btn primary" href={src} target="_blank" rel="noreferrer">Open bid page / Submit bid ↗</a>{job.login_required&&<span className="badge"> Login / registration required to submit</span>}{job.link_kind==='portal-search'&&<span className="badge"> Portal search: search {job.search_term}</span>}:<span className="muted">Official source link not published</span>}
+{src?<><a className="btn primary" href={src} target="_blank" rel="noreferrer">Open bid page / Submit bid ↗</a>{job.login_required&&<span className="badge"> Login / registration required to submit</span>}{job.link_kind==='portal-search'&&<span className="badge"> Portal search: search {job.search_term}</span>}</>:<span className="muted">Official source link not published</span>}
 <button type="button" className={'btn '+(job.star?'active':'')} aria-pressed={!!job.star} onClick={()=>onToggleStar(job)}>{job.star?'★ Watching':'☆ Watch this project'}</button></div>
 <label className="note-label">Note (kept across collections)<textarea value={note} onChange={e=>setNote(e.target.value)} placeholder="Add a note…" rows={4}/></label>
 <p className="muted" aria-live="polite">{status}</p>
