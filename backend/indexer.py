@@ -70,7 +70,7 @@ def dedupe(items):
     seen, out = set(), []
     for it in items:
         if not it: continue
-        k1 = norm(it.get('bid_url'))
+        k1 = norm(it.get('bid_url')) if it.get('link_kind') == 'specific' else ''
         k2 = norm(it.get('title')) + norm(it.get('address') or it.get('city'))
         if k1 in seen or (k2 in seen and it.get('stage') != 'permit'): continue
         seen.add(k1); seen.add(k2); out.append(it)
@@ -106,7 +106,7 @@ def sam():
             if not rows: break
             for raw in rows:
                 r = raw.get('_source', raw); oid = r.get('_id') or raw.get('_id')
-                if not oid or oid in seen or r.get('isActive') is False: continue
+                if not oid or oid in seen or (r.get('responseDate') and str(r.get('responseDate'))[:10] < TODAY.isoformat()): continue
                 title = clean(r.get('title')); blob = json.dumps(r)[:4000]
                 if not CONSTRUCTION.search(title): continue
                 if not re.search('Minnesota|Camp Ripley|Fort Snelling|Minneapolis|Saint Paul|Duluth|Rochester', blob): continue
@@ -122,11 +122,11 @@ def sam():
 def bidnet():
     out = []
     for page in range(1, 13):
-        url = 'https://www.bidnetdirect.com/minnesota/solicitations/open-bids?pageNumber=' + str(page)
+        url = 'https://www.bidnetdirect.com/minnesota?pageNumber=' + str(page)
         try: doc = fetch_text(url)
         except Exception: break
         found = 0
-        for m in re.finditer('href="([^"]*/solicitations/open-bids/[^"]+)"[^>]*>(.*?)</a>', doc, re.S|re.I):
+        for m in re.finditer('href="([^"]*/public/supplier/solicitations/[^"]+)"[^>]*>(.*?)</a>', doc, re.S|re.I):
             href, title = urljoin(url, html.unescape(m.group(1))), clean(m.group(2), 200)
             if len(title) < 8 or not CONSTRUCTION.search(title): continue
             near = clean(doc[m.end():m.end()+900], 500)
@@ -142,7 +142,7 @@ def arcgis_query(service, where, fields, order, count):
 def minneapolis_permits():
     svc = 'https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/CCS_Permits/FeatureServer/0'
     where = "(UPPER(comments) LIKE '%ROOF%' OR UPPER(comments) LIKE '%SIDING%' OR UPPER(workType) LIKE '%ROOF%' OR permit_Value >= 50000)"
-    rows = arcgis_query(svc, where, 'Display,permitNumber,permitType,workType,comments,issueDate,Latitude,Longitude,permit_Value,status,occupancyType', 'issueDate DESC', 600)
+    rows = arcgis_query(svc, where, 'Display,permitNumber,permitType,workType,comments,issueDate,Latitude,Longitude,permit_Value,status,occupancyType', 'issueDate DESC', 900)
     out = []
     for a in rows:
         desc = clean(a.get('comments'), 220) or clean(a.get('workType'))
@@ -152,7 +152,7 @@ def minneapolis_permits():
     return [p for p in out if p]
 def saint_paul_permits():
     svc = 'https://services1.arcgis.com/9meaaHE3uiba0zr8/arcgis/rest/services/New_Dwellings_-_Census_-_Approved_Building_Permits/FeatureServer/0'
-    rows = arcgis_query(svc, '1=1', 'ADDRESS,ISSUEDATE,FOLDER_TYPE,SUB_TYPE,WORK_TYPE,FOLDERDESCRIPTION,LATITUDE,LONGITUDE,PERMITNUMBER,EST_VALUE_OF_WORK,WARD', 'ISSUEDATE DESC', 500)
+    rows = arcgis_query(svc, '1=1', '*', 'ISSUEDATE DESC', 500)
     out = []
     for a in rows:
         desc = clean(a.get('FOLDERDESCRIPTION'), 220) or clean(a.get('WORK_TYPE'))
@@ -207,7 +207,7 @@ def official_pages():
             href, title = urljoin(url, html.unescape(m.group(1))), clean(m.group(2), 190)
             if len(title) < 14 or n >= 30: continue
             if not re.search('bid|rfp|rfq|project|construction|renovation|roof|agenda|development|capital|procurement|solicitation', title+' '+href, re.I): continue
-            if re.search('privacy|accessibility|contact|login|facebook|twitter|instagram|youtube', title, re.I): continue
+            if re.search('privacy|accessibility|contact|login|facebook|twitter|instagram|youtube|translate|skip|downpayment|program|admission|tuition|calendar|directory|search', title, re.I): continue
             out.append(project(title, name, href, stage=stage_from_text(title, stage), city=city, detail='Official '+name+' page link; open for documents, deadlines and submission instructions.', sector='institutional')); n += 1
     return [p for p in out if p]
 def noaa():
@@ -234,7 +234,7 @@ def noaa():
     out.sort(key=lambda x: x.get('date') or '', reverse=True)
     return out[:400]
 def union_records():
-    pages = [('MN DLI Prevailing Wage - Commercial Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage-commercial-rates'),('MN DLI Prevailing Wage - Residential Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage-residential-rates'),('MN DLI Prevailing Wage - Highway-Heavy Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage-highway-heavy-rates'),('MN DLI Prevailing Wage','https://www.dli.mn.gov/business/employment-practices/prevailing-wage'),('MN Building and Construction Trades - Project Labor Agreements','https://mntrades.org/resources/project-labor-agreements/')]
+    pages = [('MN DLI Prevailing Wage - Commercial Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage-commercial-rates'),('MN DLI Prevailing Wage - Residential Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage'),('MN DLI Prevailing Wage - Highway-Heavy Rates','https://www.dli.mn.gov/business/employment-practices/prevailing-wage'),('MN DLI Prevailing Wage','https://www.dli.mn.gov/business/employment-practices/prevailing-wage'),('MN Building and Construction Trades - Project Labor Agreements','https://mntrades.org/resources/project-labor-agreements/')]
     out = []
     for name, url in pages:
         rec = {'id':hid(name,url),'board':'union','title':name,'type':'union','stage':'union','source':name.split(' - ')[0],'city':'Minnesota','address':'','date':None,'closing_date':None,'value':None,'lat':None,'lng':None,'detail':'Official current list/page; open for county rates, classifications and PLA guidance.'}
