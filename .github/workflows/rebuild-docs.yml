@@ -1,13 +1,20 @@
-name: Rebuild docs
+name: Daily update and deploy (Loyalty)
 
+# Fully automatic: every day at 11:17 UTC (08:17 America/Sao_Paulo) this runs
+# the collector (public portals, merge/dedupe into data/jobs.json), then the
+# indexer (SAM/BidNet/permits/planning/NOAA/DLI, dedupe, bid-link audit),
+# writes data/update_report.json/.md (new/removed/errors, also in the run
+# summary), rebuilds the frontend into docs/, commits data+docs, and GitHub
+# Pages deploys docs/ automatically. No manual step. workflow_dispatch is
+# only for testing on demand.
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 12 * * 1'
+    - cron: '17 11 * * *'
   push:
     paths:
       - 'frontend/**'
-      - 'backend/indexer.py'
+      - 'backend/**'
       - '.github/workflows/rebuild-docs.yml'
 
 permissions:
@@ -20,6 +27,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,31 +38,32 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Index public data (SAM/BidNet/permits/planning/NOAA/DLI) and audit bid links
-        run: python3 backend/indexer.py
+      - name: Daily integrated update (collector + indexer + report)
+        run: python3 backend/daily_update.py
       - name: Build frontend
         working-directory: frontend
         run: |
           npm ci
           npm run build
-      - name: Publish build to docs (GitHub Pages) with indexed data
+      - name: Publish build to docs (GitHub Pages) with indexed data and report
         run: |
           rm -rf docs
           mkdir docs
           cp -r frontend/dist/. docs/
           mkdir -p docs/data
-          cp data/jobs.json data/projects.json data/records.json data/bid_link_audit.json docs/data/
+          cp data/jobs.json data/projects.json data/records.json data/bid_link_audit.json data/update_report.json data/update_report.md docs/data/
           test -f docs/index.html
           test -f docs/data/jobs.json
           test -f docs/data/projects.json
           test -f docs/data/records.json
-          python3 -c "import json; p=json.load(open('data/projects.json')); r=json.load(open('data/records.json')); a=json.load(open('data/bid_link_audit.json')); print('projects',p['counts']); print('records',r['counts']); print('audit',a['counts']); assert p['counts']['total']>=217; assert r['counts']['total']>50"
-          ls -R docs | head -50
-      - name: Commit rebuilt docs and indexed data
+          test -f docs/data/update_report.json
+          python3 -c "import json; p=json.load(open('data/projects.json')); r=json.load(open('data/records.json')); a=json.load(open('data/bid_link_audit.json')); u=json.load(open('data/update_report.json')); print('projects',p['counts']); print('records',r['counts']); print('audit',a['counts']); print('new',u['new'],'removed',u['removed'],'errors',len(u['errors'])); assert p['counts']['total']>=217; assert r['counts']['total']>50"
+          cat data/update_report.md
+      - name: Commit rebuilt docs, data and update report
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add docs data
           if git diff --cached --quiet; then echo 'already up to date'; exit 0; fi
-          git commit -m 'Index public data, audit bid links, rebuild docs [skip ci]'
+          git commit -m 'Daily update: collect, index, report, rebuild docs [skip ci]'
           git push
