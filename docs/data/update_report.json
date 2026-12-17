@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:19:27.898821+00:00",
+ "generated_at": "2026-12-17T16:30:27.733585+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "counts": {
@@ -116,7 +116,7 @@
  },
  "removed": {
   "jobs": 0,
-  "projects": 1,
+  "projects": 0,
   "records": 0
  },
  "new_project_ids_sample": [],
