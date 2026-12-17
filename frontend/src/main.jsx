@@ -109,7 +109,7 @@ const [jobs,setJobs]=useState([]),[total,setTotal]=useState(0),[cities,setCities
 const [facets,setFacets]=useState({cities:[],trades:[],audit:null,updated_at:null});
 const [sel,setSel]=useState(null),[loading,setLoading]=useState(true),[visible,setVisible]=useState(PAGE);
 const [error,setError]=useState(''),[busy,setBusy]=useState(''),[toast,setToast]=useState('');
-const [f,setF]=useState(DEFAULTS);const listRef=useRef(null),toastTimer=useRef(null),reqRef=useRef(0);
+const [f,setF]=useState(DEFAULTS);const [draft,setDraft]=useState(DEFAULTS);const listRef=useRef(null),toastTimer=useRef(null),reqRef=useRef(0);
 const showToast=useCallback(msg=>{setToast(msg);clearTimeout(toastTimer.current);toastTimer.current=setTimeout(()=>setToast(''),3600);},[]);
 const load=useCallback(async(force)=>{
 const req=++reqRef.current;setLoading(true);
@@ -120,9 +120,9 @@ setJobs(res.jobs||[]);setTotal(res.total??(res.jobs||[]).length);setCities(res.c
 finally{if(req===reqRef.current)setLoading(false);}},[f]);
 useEffect(()=>{const t=setTimeout(()=>load(false),f.q?120:0);return ()=>clearTimeout(t);},[load]);
 useEffect(()=>{setVisible(PAGE);if(listRef.current)listRef.current.scrollTop=0;},[f]);
-const set=(k,v)=>setF(prev=>({...prev,[k]:v}));
-const hasFilters=JSON.stringify({...f,sort:'closing'})!==JSON.stringify(DEFAULTS);
-const clearFilters=()=>{setF(DEFAULTS);showToast('Filters cleared');};
+const set=(k,v)=>setDraft(prev=>({...prev,[k]:v}));const pending=JSON.stringify(draft)!==JSON.stringify(f);const applyNow=()=>{setF(draft);showToast('Filters applied');setTimeout(()=>{const el=document.querySelector('.toolbar');if(el)el.scrollIntoView({behavior:'smooth',block:'start'});},80);};
+const hasFilters=JSON.stringify({...draft,sort:'closing'})!==JSON.stringify(DEFAULTS)||JSON.stringify({...f,sort:'closing'})!==JSON.stringify(DEFAULTS);
+const clearFilters=()=>{setDraft(DEFAULTS);setF(DEFAULTS);showToast('Filters cleared');};
 const watchingCount=useMemo(()=>jobs.filter(j=>j.star).length,[jobs]);
 const persistMark=useCallback(job=>{try{const m=JSON.parse(localStorage.getItem('ccm-marks')||'{}');m[job.id]={star:!!job.star,note:job.note||''};localStorage.setItem('ccm-marks',JSON.stringify(m));}catch{}},[]);
 const patchJob=useCallback((job,patch)=>{Object.assign(job,patch);persistMark(job);setJobs(prev=>[...prev]);setSel(prev=>prev&&prev.id===job.id?{...job}:prev);},[persistMark]);
@@ -150,21 +150,21 @@ return <div className="shell">
 {!IS_STATIC_HOST&&<button type="button" className="btn primary" onClick={collect} disabled={!!busy}>{busy==='collect'?'Collecting…':'Run collection'}</button>}
 <button type="button" className="btn" onClick={exportCsv}>⬇ Export CSV</button>
 </div></header>
-{IS_STATIC_HOST&&<p className="static-note">Static board: search, filters, Watching, notes and export work instantly in your browser. New projects appear when a new collection is published — Refresh data checks for it.</p>}
+{IS_STATIC_HOST&&<p className="static-note">Pick your filters, then tap the big Apply filters button. Watching, notes and export work in your browser. New projects appear when a new collection is published — Refresh data checks for it.</p>}
 <section className="filters" aria-label="Filters">
-<label className="field search"><span>Search</span><input type="search" value={f.q} onChange={e=>set('q',e.target.value)} placeholder="Search project, city, trade…" aria-label="Search project, city, trade"/></label>
-<label className="field"><span>City</span><select value={f.city} onChange={e=>set('city',e.target.value)} aria-label="City"><option value="">All cities</option>{facets.cities.map(c=><option key={c.name} value={c.name}>{c.name} ({c.count})</option>)}</select></label>
-<label className="field"><span>Trade</span><select value={f.trade} onChange={e=>set('trade',e.target.value)} aria-label="Trade"><option value="">All trades</option>{facets.trades.map(c=><option key={c.name} value={c.name}>{c.name} ({c.count})</option>)}</select></label>
-<div className="field value-field"><span>Value</span><div className="chips value-chips" role="group" aria-label="Minimum value">{[['','Any'],['published','Published'],['100000','≥ $100k'],['1000000','≥ $1M'],['10000000','≥ $10M']].map(([v,label])=><button type="button" key={label} className={'chip '+(String(f.min_value)===v?'active':'')} aria-pressed={String(f.min_value)===v} onClick={()=>{set('min_value',v);showToast(v?'Value filter: '+label:'Value filter cleared');}}>{label}{facets.values&&facets.values[v]!=null?' ('+facets.values[v]+')':''}</button>)}</div></div>
-<button type="button" className={'btn watch-toggle '+(f.starred?'active':'')} aria-pressed={f.starred} onClick={()=>set('starred',!f.starred)}>{f.starred?'★':'☆'} Watching</button>
-<div className="field"><span>Distance ≤ <b>{f.max_distance} mi</b></span><input type="range" min="10" max="100" step="5" value={f.max_distance} onChange={e=>set('max_distance',+e.target.value)} aria-label="Maximum distance in miles"/>
-<div className="chips">{[25,50,100].map(d=><button type="button" key={d} className={'chip '+(f.max_distance===d?'active':'')} onClick={()=>set('max_distance',d)}>{d} mi</button>)}</div></div>
-<div className="field"><span>Closes by</span><input type="date" value={f.closing_before} onChange={e=>set('closing_before',e.target.value)} aria-label="Closes by date"/>
-<div className="chips"><button type="button" className="chip" onClick={()=>closesIn(7)}>Next 7 days</button><button type="button" className="chip" onClick={()=>closesIn(30)}>Next 30 days</button>{f.closing_before&&<button type="button" className="chip" onClick={()=>set('closing_before','')}>Clear date</button>}</div></div>
-<label className="field"><span>Sort by</span><select value={f.sort} onChange={e=>set('sort',e.target.value)} aria-label="Sort by"><option value="closing">Closing date ↑ (upcoming first)</option><option value="value_desc">Highest value</option><option value="value_asc">Lowest value</option><option value="distance">Nearest</option><option value="city">City A–Z</option></select></label>
+<label className="field search"><span>Search</span><input type="search" value={draft.q} onChange={e=>set('q',e.target.value)} placeholder="Search project, city, trade…" aria-label="Search project, city, trade" onKeyDown={e=>{if(e.key==='Enter'){e.preventDefault();applyNow();}}}/></label>
+<label className="field"><span>City</span><select value={draft.city} onChange={e=>set('city',e.target.value)} aria-label="City"><option value="">All cities</option>{facets.cities.map(c=><option key={c.name} value={c.name}>{c.name} ({c.count})</option>)}</select></label>
+<label className="field"><span>Trade</span><select value={draft.trade} onChange={e=>set('trade',e.target.value)} aria-label="Trade"><option value="">All trades</option>{facets.trades.map(c=><option key={c.name} value={c.name}>{c.name} ({c.count})</option>)}</select></label>
+<div className="field value-field"><span>Value</span><div className="chips value-chips" role="group" aria-label="Minimum value">{[['','Any'],['published','Published'],['100000','≥ $100k'],['1000000','≥ $1M'],['10000000','≥ $10M']].map(([v,label])=><button type="button" key={label} className={'chip '+(String(draft.min_value)===v?'active':'')} aria-pressed={String(draft.min_value)===v} onClick={()=>{set('min_value',v);showToast(v?'Selected '+label+' — tap Apply filters':'Value cleared — tap Apply filters');}}>{label}{facets.values&&facets.values[v]!=null?' ('+facets.values[v]+')':''}</button>)}</div></div>
+<button type="button" className={'btn watch-toggle '+(draft.starred?'active':'')} aria-pressed={draft.starred} onClick={()=>set('starred',!draft.starred)}>{draft.starred?'★':'☆'} Watching</button>
+<div className="field"><span>Distance ≤ <b>{draft.max_distance} mi</b></span><input type="range" min="10" max="100" step="5" value={draft.max_distance} onChange={e=>set('max_distance',+e.target.value)} aria-label="Maximum distance in miles"/>
+<div className="chips">{[25,50,100].map(d=><button type="button" key={d} className={'chip '+(draft.max_distance===d?'active':'')} onClick={()=>set('max_distance',d)}>{d} mi</button>)}</div></div>
+<div className="field"><span>Closes by</span><input type="date" value={draft.closing_before} onChange={e=>set('closing_before',e.target.value)} aria-label="Closes by date"/>
+<div className="chips"><button type="button" className="chip" onClick={()=>closesIn(7)}>Next 7 days</button><button type="button" className="chip" onClick={()=>closesIn(30)}>Next 30 days</button>{draft.closing_before&&<button type="button" className="chip" onClick={()=>set('closing_before','')}>Clear date</button>}</div></div>
+<label className="field"><span>Sort by</span><select value={draft.sort} onChange={e=>set('sort',e.target.value)} aria-label="Sort by"><option value="closing">Closing date ↑ (upcoming first)</option><option value="value_desc">Highest value</option><option value="value_asc">Lowest value</option><option value="distance">Nearest</option><option value="city">City A–Z</option></select></label>
 </section>
 <div className="toolbar" aria-live="polite"><span>{loading?'Loading projects…':'Showing '+Math.min(visible,total)+' of '+total+' project'+(total===1?'':'s')+(watchingCount?' · ★ '+watchingCount+' watching in view':'')}</span>
-<span className="toolbar-btns"><button type="button" className="btn small" onClick={clearFilters} disabled={!hasFilters&&f.sort==='closing'}>Clear filters</button>
+<span className="toolbar-btns"><button type="button" className="btn small primary" onClick={applyNow}>Apply filters</button><button type="button" className="btn small" onClick={clearFilters} disabled={!hasFilters&&draft.sort==='closing'}>Clear filters</button>
 <button type="button" className="btn small" onClick={exportCsv} disabled={!jobs.length}>Export these {total||''} to CSV</button></span></div>
 {error?<div className="error" role="alert"><p>{error}</p><button type="button" className="btn primary" onClick={()=>load(true)}>Retry</button></div>:
 <main className="grid">
@@ -177,13 +177,13 @@ return <div className="shell">
 <button type="button" className={'star-btn '+(j.star?'active':'')} aria-label={(j.star?'Remove from Watching: ':'Watch: ')+j.title} aria-pressed={!!j.star} onClick={e=>{e.stopPropagation();toggleStar(j);}}>{j.star?'★':'☆'}</button></span></div>
 <h3>{j.title}</h3>{badge(j)}
 <p className="meta">Closes: <b>{fmtDate(j.closes_display||j.closing_display)}</b> · Walkthrough: {fmtDate(j.walkthrough_display)==='Not published'?'—':fmtDate(j.walkthrough_display)}</p>
-<div className="tags">{(j.trades||[]).slice(0,5).map(t=><button type="button" className="tag" key={t} onClick={e=>{e.stopPropagation();set('trade',t);showToast('Filtered by trade: '+t);}}>{t}</button>)}</div>
+<div className="tags">{(j.trades||[]).slice(0,5).map(t=><button type="button" className="tag" key={t} onClick={e=>{e.stopPropagation();setDraft(prev=>({...prev,trade:t}));setF(prev=>({...prev,trade:t}));showToast('Filtered by trade: '+t);}}>{t}</button>)}</div>
 {j.note&&<p className="note-preview">📝 {j.note}</p>}
 </article>)}
 {visible<total&&<button type="button" className="btn show-more" onClick={()=>setVisible(v=>v+PAGE)}>Show more projects ({total-visible} remaining)</button>}
 </>}
 </section></main>}
 {sel&&<Detail job={sel} onClose={()=>setSel(null)} onToggleStar={toggleStar} onSaveNote={saveNote}/>}
-{toast&&<div className="toast" role="status">{toast}</div>}
+<div className="apply-bar" role="region" aria-label="Apply filters"><span className="apply-status">{pending?'● Changes not applied yet':'✓ Filters applied'}</span><button type="button" className="btn apply-btn" onClick={applyNow}>Apply filters</button><button type="button" className="btn apply-clear" onClick={clearFilters}>Clear</button></div>{toast&&<div className="toast" role="status">{toast}</div>}
 </div>;}
 createRoot(document.getElementById('root')).render(<App/>);
