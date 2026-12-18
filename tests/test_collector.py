@@ -1,6 +1,7 @@
 import sys, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent/'backend'))
+import collector
 from collector import adapt_met_council, adapt_quest_detail, merge, identity, make_job
 
 MET = """<table><tr><th>Division</th><th>Number</th><th>Title</th><th>Issue</th><th>Due</th><th>Type</th></tr>
@@ -93,3 +94,17 @@ class Edge(unittest.TestCase):
         inc=[dict(make_job('Shakopee','Fuel Tank','https://example.org',closing='12/18/2026',walkthrough='12/17/2026'),lat=None,lng=None,distance_mi=None)]
         merged,_=merge(old,inc)
         self.assertIsNotNone(merged[0]['lat']); self.assertEqual(merged[0]['walkthrough'],'12/17/2026')
+
+
+class CleaningTrades(unittest.TestCase):
+    def test_light_duty_cleaner_every_city(self):
+        for title in ("Janitorial Services - City Hall",
+                      "Light Duty Cleaner - Library",
+                      "Custodial and Housekeeping Services"):
+            trades = collector.infer_trades(title)
+            self.assertIn("cleaning", trades)
+            self.assertIn("light-duty-cleaner", trades)
+
+    def test_sewer_cleaning_is_not_building_cleaning(self):
+        trades = collector.infer_trades("Sanitary Sewer Cleaning & Televising")
+        self.assertNotIn("light-duty-cleaner", trades)
