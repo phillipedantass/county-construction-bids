@@ -33,7 +33,7 @@
   "login_required": false,
   "portal": "Public Bid Search",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 2,
@@ -73,7 +73,7 @@
   "login_required": true,
   "portal": "QuestCDN",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 3,
@@ -110,7 +110,7 @@
   "login_required": false,
   "portal": "Public Bid Search",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 4,
@@ -147,7 +147,7 @@
   "login_required": true,
   "portal": "DemandStar",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 5,
@@ -4600,7 +4600,7 @@
   "login_required": false,
   "portal": "Public Bid Search",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 128,
@@ -5573,7 +5573,7 @@
   "login_required": false,
   "portal": "app.buildingconnected.com",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 155,
@@ -5610,7 +5610,7 @@
   "login_required": false,
   "portal": "construction.com",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 156,
@@ -5648,7 +5648,7 @@
   "login_required": false,
   "portal": "dasselcokato.com",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 157,
@@ -5688,7 +5688,7 @@
   "login_required": false,
   "portal": "bidscopeai.com",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 158,
@@ -5726,7 +5726,7 @@
   "login_required": false,
   "portal": "noticeregistry.com",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 159,
@@ -6242,7 +6242,7 @@
   "login_required": false,
   "portal": "Public Bid Search",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 173,
@@ -6277,7 +6277,7 @@
   "login_required": false,
   "portal": "noticeregistry.com",
   "search_term": "",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 174,
@@ -7680,7 +7680,7 @@
   "login_required": false,
   "portal": "metrocouncil.org",
   "search_term": "Electric Motor Repair & Testing (Rebid) (26P114R, Met Council ES IFB)",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 212,
@@ -7715,7 +7715,7 @@
   "login_required": false,
   "portal": "metrocouncil.org",
   "search_term": "BEaR Fixed Route Transit Services (26P278, Met Council MTS RFP)",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 213,
