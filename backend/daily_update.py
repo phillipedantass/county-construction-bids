@@ -76,6 +76,13 @@ def main():
     for name in ('jobs.json','projects.json','records.json','storms.json','bid_link_audit.json'):
         src = DATA / name
         if src.exists(): shutil.copyfile(src, docs_data / name)
+    # Existing rebuild-docs workflow wipes docs/ and copies a fixed file
+    # list that omits storms.json; Vite copies frontend/public/** into
+    # dist/, so staging storms there keeps the Storms tab published.
+    pub_data = ROOT / 'frontend' / 'public' / 'data'
+    pub_data.mkdir(parents=True, exist_ok=True)
+    if (DATA / 'storms.json').exists():
+        shutil.copyfile(DATA / 'storms.json', pub_data / 'storms.json')
     after = snapshot()
     projects, records, audit = load('projects.json'), load('records.json'), load('bid_link_audit.json')
     for doc in (projects, records):
