@@ -41,6 +41,13 @@ TRADE_KEYWORDS = [
  ("renovation",r"renovation|remodel|rehabilitation|restoration"),("painting",r"paint|coating"),
  ("landscaping",r"landscape|turf|tree|planting"),("demolition",r"demolition"),
  ("general construction",r"construction|building|facility|station|park and ride|apron|fueling"),
+ # Light-duty cleaner / janitorial in every city search: list-page adapters
+ # fetch whole portal lists, so classification here is what makes cleaning
+ # work findable per city/trade. Sewer/pipe/reservoir cleaning is a
+ # different trade and is excluded in infer_trades.
+ ("cleaning",r"light[- ]?duty cleaner|janitor|custodial|housekeeping|cleaning services|building cleaning|facility cleaning"),
+ ("light-duty-cleaner",r"light[- ]?duty|janitor|custodial|housekeeping|building cleaning|facility cleaning"),
+ ("janitorial",r"janitor|custodial|housekeeping"),
 ]
 
 # ---------- fetch ----------
@@ -147,9 +154,15 @@ def us_date(s):
     except ValueError: return None, None
     return iso, f"{int(m.group(2)):02d}/{int(m.group(1)):02d}/{m.group(3)}"
 
+_NOT_BUILDING_CLEANING = re.compile(
+    r"sewer|pipe cleaning|reservoir|grease trap|duct cleaning|tank cleaning")
+
 def infer_trades(title, extra=""):
     t = (title + " " + extra).lower()
     out = [name for name, pat in TRADE_KEYWORDS if re.search(pat, t)]
+    if _NOT_BUILDING_CLEANING.search(t):
+        out = [n for n in out if n not in
+               ("cleaning", "light-duty-cleaner", "janitorial")]
     return out or ["general construction"]
 
 def haversine_mi(lat1, lng1, lat2, lng2):

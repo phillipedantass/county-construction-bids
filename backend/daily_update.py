@@ -64,6 +64,18 @@ def main():
     errors = []
     collector_ok = run_step('collector', 'collector.py', errors)
     indexer_ok = run_step('indexer', 'indexer.py', errors, timeout=900)
+    # SAM.gov federal construction+cleaning, MN + 200 mi, official public
+    # daily extract (no API key); replaces stale SAM entries.
+    sam_ok = run_step('sam', 'sam.py', errors, timeout=600) if indexer_ok else False
+    # Light-duty cleaner/janitorial classification across every source/city.
+    cleaning_ok = run_step('cleaning', 'cleaning.py', errors, timeout=120) if indexer_ok else False
+    storms_ok = run_step('storms', 'storms.py', errors, timeout=300) if indexer_ok else False
+    # Publish copies: docs/data mirrors data/ (GitHub Pages + Cloudflare).
+    import shutil
+    docs_data = ROOT / 'docs' / 'data'; docs_data.mkdir(parents=True, exist_ok=True)
+    for name in ('jobs.json','projects.json','records.json','storms.json','bid_link_audit.json'):
+        src = DATA / name
+        if src.exists(): shutil.copyfile(src, docs_data / name)
     after = snapshot()
     projects, records, audit = load('projects.json'), load('records.json'), load('bid_link_audit.json')
     for doc in (projects, records):
@@ -74,6 +86,13 @@ def main():
         'generated_at': datetime.now(timezone.utc).isoformat(),
         'collector_ok': collector_ok,
         'indexer_ok': indexer_ok,
+        'sam_ok': sam_ok,
+        'sam_gov_records': (projects.get('counts') or {}).get('sam_gov'),
+        'sam_open': (projects.get('counts') or {}).get('sam_open'),
+        'sam_cleaning': (projects.get('counts') or {}).get('sam_cleaning'),
+        'cleaning_ok': cleaning_ok,
+        'cleaning_records': (projects.get('counts') or {}).get('cleaning'),
+        'storms_ok': storms_ok,
         'counts': {
             'jobs': len(after['jobs']),
             'projects': (projects.get('counts') or {}).get('total', len(after['projects'])),
@@ -93,6 +112,8 @@ def main():
              f"Generated: {report['generated_at']}",
              f"Collector: {'ok' if collector_ok else 'FAILED (see errors)'} · Indexer: {'ok' if indexer_ok else 'FAILED'}",
              f"Jobs: {report['counts']['jobs']} (+{report['new']['jobs']} new, -{report['removed']['jobs']} removed)",
+             "SAM.gov federal MN+200mi construction+cleaning: %s records, %s open, %s cleaning (%s)" % ((projects.get('counts') or {}).get('sam_gov'), (projects.get('counts') or {}).get('sam_open'), (projects.get('counts') or {}).get('sam_cleaning'), 'ok' if sam_ok else 'FAILED'),
+             "Cleaning/light-duty classified: %s records (%s)" % ((projects.get('counts') or {}).get('cleaning'), 'ok' if cleaning_ok else 'FAILED'),
              f"Indexed projects: {report['counts']['projects']} (+{report['new']['projects']} new, -{report['removed']['projects']} removed) by stage {report['counts']['projects_by_stage']}",
              f"Storm/union records: {report['counts']['records']} (+{report['new']['records']} new, -{report['removed']['records']} removed) by type {report['counts']['records_by_type']}",
              f"Bid-link audit: {report['counts']['bid_link_audit']}", '', '## Errors']
