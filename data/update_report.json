@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-18T16:50:43.614325+00:00",
+ "generated_at": "2026-12-17T16:52:45.859324+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "counts": {
   "jobs": 217,
-  "projects": 1743,
+  "projects": 1751,
   "records": 850,
   "projects_by_stage": {
    "planning": 39,
    "design": 21,
    "final-planning": 2,
-   "bidding": 264,
+   "bidding": 286,
    "permit": 1355,
-   "post-bid": 62
+   "post-bid": 48
   },
   "records_by_type": {
    "wind": 90,
@@ -111,21 +111,14 @@
  },
  "new": {
   "jobs": 0,
-  "projects": 6,
+  "projects": 0,
   "records": 0
  },
  "removed": {
   "jobs": 0,
-  "projects": 14,
+  "projects": 0,
   "records": 0
  },
- "new_project_ids_sample": [
-  "130f51c36d467c8e",
-  "37e110e6294ed3e6",
-  "507b45efaca20fa6",
-  "6c81e1f03597405f",
-  "a81440023e48e09e",
-  "f674779c34e567d7"
- ],
+ "new_project_ids_sample": [],
  "errors": []
 }
