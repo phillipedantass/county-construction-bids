@@ -151,7 +151,7 @@ if (Test-Path $vhsReq) {
     & $Py -m pip install --quiet -r $vhsReq
     if ($LASTEXITCODE -ne 0) { Aviso 'pip do VideoHelperSuite retornou erro; seguindo pra verificacao real no Comfy.' }
 }
-& $Py -c 'import gguf; print("gguf ok")'
+& $Py -c 'import gguf'
 if ($LASTEXITCODE -ne 0) { Falha 'Modulo gguf nao importa no python_embeded.' }
 Ok 'Dependencias Python ok.'
 
