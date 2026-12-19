@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T18:49:06.012132+00:00",
- "source_generated_at": "2026-12-17T16:52:45.805911+00:00",
+ "generated_at": "2026-12-19T15:58:26.555341+00:00",
+ "source_generated_at": "2026-12-19T15:58:22.979435+00:00",
  "method": "Hail-dominant score 0-100 from public signals only: hail size 0-70 + hail frequency 0-10 (hail = 80/100), wind 0-5, hail recency 0-10, roof/siding permits within 25 mi 0-5, rain 0. This weight is not an accuracy promise. Individual insurance claims are not public and are not shown or estimated.",
  "counts": {
   "areas": 67,
   "hail_events": 130,
   "wind_events": 90,
-  "roof_siding_permits": 610
+  "roof_siding_permits": 2
  },
  "spc_day1_outlook": {
   "ok": true,
@@ -42,12 +42,12 @@
  "areas": [
   {
    "area": "Hubbard County",
-   "score": 91.0,
+   "score": 90.9,
    "tier": "High",
    "breakdown": {
     "hail_size": 70,
     "wind": 4.4,
-    "recency": 7.3,
+    "recency": 7.2,
     "frequency": 9.3,
     "permit_density": 0,
     "rain": 0
@@ -57,7 +57,7 @@
    "hail_events": 7,
    "wind_events": 1,
    "newest_event": "2026-08-17",
-   "age_days": 122,
+   "age_days": 124,
    "permits_within_25mi": 0,
    "lat": 46.9875,
    "lng": -95.01875,
@@ -96,12 +96,12 @@
   },
   {
    "area": "Clay County",
-   "score": 89.4,
+   "score": 89.3,
    "tier": "High",
    "breakdown": {
     "hail_size": 70,
     "wind": 3.4,
-    "recency": 7.3,
+    "recency": 7.2,
     "frequency": 8.7,
     "permit_density": 0,
     "rain": 0
@@ -111,7 +111,7 @@
    "hail_events": 6,
    "wind_events": 1,
    "newest_event": "2026-08-17",
-   "age_days": 122,
+   "age_days": 124,
    "permits_within_25mi": 0,
    "lat": 46.90571428571428,
    "lng": -96.63428571428572,
@@ -165,7 +165,7 @@
    "hail_events": 5,
    "wind_events": 2,
    "newest_event": "2026-08-20",
-   "age_days": 119,
+   "age_days": 121,
    "permits_within_25mi": 0,
    "lat": 46.464285714285715,
    "lng": -95.08285714285714,
@@ -203,60 +203,6 @@
    ]
   },
   {
-   "area": "Ramsey County",
-   "score": 89.2,
-   "tier": "High",
-   "breakdown": {
-    "hail_size": 70,
-    "wind": 0.0,
-    "recency": 5.5,
-    "frequency": 8.7,
-    "permit_density": 5,
-    "rain": 0
-   },
-   "max_hail_in": 2.25,
-   "max_wind_kt": null,
-   "hail_events": 6,
-   "wind_events": 0,
-   "newest_event": "2026-06-19",
-   "age_days": 181,
-   "permits_within_25mi": 608,
-   "lat": 44.99166666666667,
-   "lng": -93.09666666666668,
-   "events": [
-    {
-     "title": "Hail - Ramsey County (1.00 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354975"
-    },
-    {
-     "title": "Hail - Ramsey County (1.25 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354992"
-    },
-    {
-     "title": "Hail - Ramsey County (1.75 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354917"
-    },
-    {
-     "title": "Hail - Ramsey County (2.00 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354948"
-    },
-    {
-     "title": "Hail - Ramsey County (1.50 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354972"
-    }
-   ]
-  },
-  {
    "area": "Crow Wing County",
    "score": 88.8,
    "tier": "High",
@@ -273,7 +219,7 @@
    "hail_events": 6,
    "wind_events": 3,
    "newest_event": "2026-08-20",
-   "age_days": 119,
+   "age_days": 121,
    "permits_within_25mi": 0,
    "lat": 46.55444444444444,
    "lng": -94.06444444444445,
@@ -312,12 +258,12 @@
   },
   {
    "area": "Otter Tail County",
-   "score": 88.2,
+   "score": 88.1,
    "tier": "High",
    "breakdown": {
     "hail_size": 70,
     "wind": 3.9,
-    "recency": 7.3,
+    "recency": 7.2,
     "frequency": 7.0,
     "permit_density": 0,
     "rain": 0
@@ -327,7 +273,7 @@
    "hail_events": 4,
    "wind_events": 2,
    "newest_event": "2026-08-17",
-   "age_days": 122,
+   "age_days": 124,
    "permits_within_25mi": 0,
    "lat": 46.43333333333334,
    "lng": -95.64,
@@ -381,7 +327,7 @@
    "hail_events": 4,
    "wind_events": 3,
    "newest_event": "2026-08-25",
-   "age_days": 114,
+   "age_days": 116,
    "permits_within_25mi": 0,
    "lat": 47.44714285714286,
    "lng": -92.73285714285714,
@@ -435,7 +381,7 @@
    "hail_events": 5,
    "wind_events": 1,
    "newest_event": "2026-08-20",
-   "age_days": 119,
+   "age_days": 121,
    "permits_within_25mi": 0,
    "lat": 46.525,
    "lng": -93.41833333333334,
@@ -489,7 +435,7 @@
    "hail_events": 4,
    "wind_events": 3,
    "newest_event": "2026-08-20",
-   "age_days": 119,
+   "age_days": 121,
    "permits_within_25mi": 0,
    "lat": 47.14,
    "lng": -94.37142857142858,
@@ -543,7 +489,7 @@
    "hail_events": 4,
    "wind_events": 0,
    "newest_event": "2026-08-20",
-   "age_days": 119,
+   "age_days": 121,
    "permits_within_25mi": 0,
    "lat": 44.628,
    "lng": -95.47525,
@@ -591,7 +537,7 @@
    "hail_events": 4,
    "wind_events": 0,
    "newest_event": "2026-08-20",
-   "age_days": 119,
+   "age_days": 121,
    "permits_within_25mi": 0,
    "lat": 44.4095,
    "lng": -95.269,
@@ -623,6 +569,60 @@
    ]
   },
   {
+   "area": "Ramsey County",
+   "score": 84.1,
+   "tier": "High",
+   "breakdown": {
+    "hail_size": 70,
+    "wind": 0.0,
+    "recency": 5.4,
+    "frequency": 8.7,
+    "permit_density": 0,
+    "rain": 0
+   },
+   "max_hail_in": 2.25,
+   "max_wind_kt": null,
+   "hail_events": 6,
+   "wind_events": 0,
+   "newest_event": "2026-06-19",
+   "age_days": 183,
+   "permits_within_25mi": 0,
+   "lat": 44.99166666666667,
+   "lng": -93.09666666666668,
+   "events": [
+    {
+     "title": "Hail - Ramsey County (1.00 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354975"
+    },
+    {
+     "title": "Hail - Ramsey County (1.25 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354992"
+    },
+    {
+     "title": "Hail - Ramsey County (1.75 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354917"
+    },
+    {
+     "title": "Hail - Ramsey County (2.00 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354948"
+    },
+    {
+     "title": "Hail - Ramsey County (1.50 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354972"
+    }
+   ]
+  },
+  {
    "area": "Meeker County",
    "score": 83.3,
    "tier": "High",
@@ -639,7 +639,7 @@
    "hail_events": 3,
    "wind_events": 0,
    "newest_event": "2026-08-20",
-   "age_days": 119,
+   "age_days": 121,
    "permits_within_25mi": 0,
    "lat": 45.09,
    "lng": -94.69,
@@ -666,12 +666,12 @@
   },
   {
    "area": "Carlton County",
-   "score": 82.6,
+   "score": 82.5,
    "tier": "High",
    "breakdown": {
     "hail_size": 66.5,
     "wind": 2.6,
-    "recency": 7.5,
+    "recency": 7.4,
     "frequency": 6.0,
     "permit_density": 0,
     "rain": 0
@@ -681,7 +681,7 @@
    "hail_events": 3,
    "wind_events": 1,
    "newest_event": "2026-08-25",
-   "age_days": 114,
+   "age_days": 116,
    "permits_within_25mi": 0,
    "lat": 46.6075,
    "lng": -92.6575,
@@ -729,7 +729,7 @@
    "hail_events": 1,
    "wind_events": 2,
    "newest_event": "2026-07-24",
-   "age_days": 146,
+   "age_days": 148,
    "permits_within_25mi": 0,
    "lat": 48.089999999999996,
    "lng": -95.86666666666667,
@@ -756,12 +756,12 @@
   },
   {
    "area": "Stearns County",
-   "score": 79.0,
+   "score": 78.9,
    "tier": "High",
    "breakdown": {
     "hail_size": 63.0,
     "wind": 2.0,
-    "recency": 7.0,
+    "recency": 6.9,
     "frequency": 7.0,
     "permit_density": 0,
     "rain": 0
@@ -771,7 +771,7 @@
    "hail_events": 4,
    "wind_events": 1,
    "newest_event": "2026-08-07",
-   "age_days": 132,
+   "age_days": 134,
    "permits_within_25mi": 0,
    "lat": 45.494,
    "lng": -94.4,
@@ -825,7 +825,7 @@
    "hail_events": 3,
    "wind_events": 2,
    "newest_event": "2026-08-20",
-   "age_days": 119,
+   "age_days": 121,
    "permits_within_25mi": 0,
    "lat": 47.42,
    "lng": -93.498,
@@ -879,7 +879,7 @@
    "hail_events": 2,
    "wind_events": 5,
    "newest_event": "2026-08-24",
-   "age_days": 115,
+   "age_days": 117,
    "permits_within_25mi": 0,
    "lat": 48.28285714285715,
    "lng": -96.62857142857142,
@@ -933,7 +933,7 @@
    "hail_events": 2,
    "wind_events": 0,
    "newest_event": "2026-08-20",
-   "age_days": 119,
+   "age_days": 121,
    "permits_within_25mi": 0,
    "lat": 45.644000000000005,
    "lng": -95.423,
@@ -954,12 +954,12 @@
   },
   {
    "area": "Todd County",
-   "score": 77.6,
+   "score": 77.5,
    "tier": "High",
    "breakdown": {
     "hail_size": 63.0,
     "wind": 2.8,
-    "recency": 7.3,
+    "recency": 7.2,
     "frequency": 4.5,
     "permit_density": 0,
     "rain": 0
@@ -969,7 +969,7 @@
    "hail_events": 2,
    "wind_events": 2,
    "newest_event": "2026-08-17",
-   "age_days": 122,
+   "age_days": 124,
    "permits_within_25mi": 0,
    "lat": 46.047650000000004,
    "lng": -94.97765,
@@ -1017,7 +1017,7 @@
    "hail_events": 3,
    "wind_events": 0,
    "newest_event": "2026-07-24",
-   "age_days": 146,
+   "age_days": 148,
    "permits_within_25mi": 0,
    "lat": 47.95333333333334,
    "lng": -96.45,
@@ -1044,12 +1044,12 @@
   },
   {
    "area": "Benton County",
-   "score": 74.5,
+   "score": 74.4,
    "tier": "High",
    "breakdown": {
     "hail_size": 63.0,
     "wind": 0.0,
-    "recency": 7.0,
+    "recency": 6.9,
     "frequency": 4.5,
     "permit_density": 0,
     "rain": 0
@@ -1059,7 +1059,7 @@
    "hail_events": 2,
    "wind_events": 0,
    "newest_event": "2026-08-07",
-   "age_days": 132,
+   "age_days": 134,
    "permits_within_25mi": 0,
    "lat": 45.57,
    "lng": -94.16,
@@ -1080,12 +1080,12 @@
   },
   {
    "area": "Norman County",
-   "score": 73.5,
+   "score": 73.4,
    "tier": "High",
    "breakdown": {
     "hail_size": 63.0,
     "wind": 0.0,
-    "recency": 6.0,
+    "recency": 5.9,
     "frequency": 4.5,
     "permit_density": 0,
     "rain": 0
@@ -1095,7 +1095,7 @@
    "hail_events": 2,
    "wind_events": 0,
    "newest_event": "2026-07-06",
-   "age_days": 164,
+   "age_days": 166,
    "permits_within_25mi": 0,
    "lat": 47.37,
    "lng": -96.265,
@@ -1131,7 +1131,7 @@
    "hail_events": 1,
    "wind_events": 0,
    "newest_event": "2026-07-24",
-   "age_days": 146,
+   "age_days": 148,
    "permits_within_25mi": 0,
    "lat": 47.96,
    "lng": -96.13,
@@ -1145,109 +1145,13 @@
    ]
   },
   {
-   "area": "Hennepin County",
-   "score": 71.0,
-   "tier": "High",
-   "breakdown": {
-    "hail_size": 52.5,
-    "wind": 2.0,
-    "recency": 5.5,
-    "frequency": 6.0,
-    "permit_density": 5,
-    "rain": 0
-   },
-   "max_hail_in": 1.25,
-   "max_wind_kt": 50.0,
-   "hail_events": 3,
-   "wind_events": 1,
-   "newest_event": "2026-06-19",
-   "age_days": 181,
-   "permits_within_25mi": 608,
-   "lat": 45.0975,
-   "lng": -93.33250000000001,
-   "events": [
-    {
-     "title": "Hail - Hennepin County (0.88 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354886"
-    },
-    {
-     "title": "Hail - Hennepin County (1.00 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354910"
-    },
-    {
-     "title": "Hail - Hennepin County (1.25 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354907"
-    },
-    {
-     "title": "Thunderstorm Wind - Hennepin County (50.00 kt wind)",
-     "date": "2026-06-19",
-     "type": "wind",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1355003"
-    }
-   ]
-  },
-  {
-   "area": "Washington County",
-   "score": 70.0,
-   "tier": "High",
-   "breakdown": {
-    "hail_size": 52.5,
-    "wind": 0.0,
-    "recency": 5.5,
-    "frequency": 7.0,
-    "permit_density": 5,
-    "rain": 0
-   },
-   "max_hail_in": 1.25,
-   "max_wind_kt": null,
-   "hail_events": 4,
-   "wind_events": 0,
-   "newest_event": "2026-06-19",
-   "age_days": 181,
-   "permits_within_25mi": 608,
-   "lat": 44.980000000000004,
-   "lng": -92.9425,
-   "events": [
-    {
-     "title": "Hail - Washington County (1.00 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354977"
-    },
-    {
-     "title": "Hail - Washington County (1.25 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354980"
-    },
-    {
-     "title": "Hail - Washington County (0.88 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354996"
-    },
-    {
-     "title": "Hail - Washington County (0.75 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354978"
-    }
-   ]
-  },
-  {
    "area": "Clearwater County",
-   "score": 68.4,
+   "score": 68.3,
    "tier": "High",
    "breakdown": {
     "hail_size": 52.5,
     "wind": 4.4,
-    "recency": 7.0,
+    "recency": 6.9,
     "frequency": 4.5,
     "permit_density": 0,
     "rain": 0
@@ -1257,7 +1161,7 @@
    "hail_events": 2,
    "wind_events": 1,
    "newest_event": "2026-08-07",
-   "age_days": 132,
+   "age_days": 134,
    "permits_within_25mi": 0,
    "lat": 47.55666666666667,
    "lng": -95.33666666666666,
@@ -1284,12 +1188,12 @@
   },
   {
    "area": "Becker County",
-   "score": 68.4,
+   "score": 68.3,
    "tier": "High",
    "breakdown": {
     "hail_size": 52.5,
     "wind": 4.4,
-    "recency": 7.0,
+    "recency": 6.9,
     "frequency": 4.5,
     "permit_density": 0,
     "rain": 0
@@ -1299,7 +1203,7 @@
    "hail_events": 2,
    "wind_events": 4,
    "newest_event": "2026-08-07",
-   "age_days": 132,
+   "age_days": 134,
    "permits_within_25mi": 0,
    "lat": 46.931383333333336,
    "lng": -95.76708333333333,
@@ -1337,90 +1241,6 @@
    ]
   },
   {
-   "area": "Anoka County",
-   "score": 67.5,
-   "tier": "High",
-   "breakdown": {
-    "hail_size": 52.5,
-    "wind": 0.0,
-    "recency": 5.5,
-    "frequency": 4.5,
-    "permit_density": 5,
-    "rain": 0
-   },
-   "max_hail_in": 1.25,
-   "max_wind_kt": null,
-   "hail_events": 2,
-   "wind_events": 0,
-   "newest_event": "2026-06-19",
-   "age_days": 181,
-   "permits_within_25mi": 608,
-   "lat": 45.065,
-   "lng": -93.255,
-   "events": [
-    {
-     "title": "Hail - Anoka County (1.00 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354906"
-    },
-    {
-     "title": "Hail - Anoka County (1.25 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354927"
-    }
-   ]
-  },
-  {
-   "area": "Beltrami County",
-   "score": 67.4,
-   "tier": "High",
-   "breakdown": {
-    "hail_size": 52.5,
-    "wind": 3.4,
-    "recency": 7.0,
-    "frequency": 4.5,
-    "permit_density": 0,
-    "rain": 0
-   },
-   "max_hail_in": 1.25,
-   "max_wind_kt": 61.0,
-   "hail_events": 2,
-   "wind_events": 2,
-   "newest_event": "2026-08-07",
-   "age_days": 132,
-   "permits_within_25mi": 0,
-   "lat": 47.9075,
-   "lng": -94.8,
-   "events": [
-    {
-     "title": "Hail - Beltrami County (1.00 in hail)",
-     "date": "2026-08-07",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1368999"
-    },
-    {
-     "title": "Thunderstorm Wind - Beltrami County (61.00 kt wind)",
-     "date": "2026-08-03",
-     "type": "wind",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1368975"
-    },
-    {
-     "title": "Thunderstorm Wind - Beltrami County (58.00 kt wind)",
-     "date": "2026-08-03",
-     "type": "wind",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1368979"
-    },
-    {
-     "title": "Hail - Beltrami County (1.25 in hail)",
-     "date": "2026-07-24",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1366834"
-    }
-   ]
-  },
-  {
    "area": "Mille Lacs County",
    "score": 67.4,
    "tier": "High",
@@ -1437,7 +1257,7 @@
    "hail_events": 3,
    "wind_events": 1,
    "newest_event": "2026-07-04",
-   "age_days": 166,
+   "age_days": 168,
    "permits_within_25mi": 0,
    "lat": 46.0025,
    "lng": -93.6125,
@@ -1469,13 +1289,61 @@
    ]
   },
   {
+   "area": "Beltrami County",
+   "score": 67.3,
+   "tier": "High",
+   "breakdown": {
+    "hail_size": 52.5,
+    "wind": 3.4,
+    "recency": 6.9,
+    "frequency": 4.5,
+    "permit_density": 0,
+    "rain": 0
+   },
+   "max_hail_in": 1.25,
+   "max_wind_kt": 61.0,
+   "hail_events": 2,
+   "wind_events": 2,
+   "newest_event": "2026-08-07",
+   "age_days": 134,
+   "permits_within_25mi": 0,
+   "lat": 47.9075,
+   "lng": -94.8,
+   "events": [
+    {
+     "title": "Hail - Beltrami County (1.00 in hail)",
+     "date": "2026-08-07",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1368999"
+    },
+    {
+     "title": "Thunderstorm Wind - Beltrami County (61.00 kt wind)",
+     "date": "2026-08-03",
+     "type": "wind",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1368975"
+    },
+    {
+     "title": "Thunderstorm Wind - Beltrami County (58.00 kt wind)",
+     "date": "2026-08-03",
+     "type": "wind",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1368979"
+    },
+    {
+     "title": "Hail - Beltrami County (1.25 in hail)",
+     "date": "2026-07-24",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1366834"
+    }
+   ]
+  },
+  {
    "area": "Pine County",
-   "score": 67.1,
+   "score": 67.0,
    "tier": "High",
    "breakdown": {
     "hail_size": 52.5,
     "wind": 2.6,
-    "recency": 7.5,
+    "recency": 7.4,
     "frequency": 4.5,
     "permit_density": 0,
     "rain": 0
@@ -1485,7 +1353,7 @@
    "hail_events": 2,
    "wind_events": 2,
    "newest_event": "2026-08-25",
-   "age_days": 114,
+   "age_days": 116,
    "permits_within_25mi": 0,
    "lat": 46.1375,
    "lng": -92.665,
@@ -1517,13 +1385,145 @@
    ]
   },
   {
+   "area": "Hennepin County",
+   "score": 65.9,
+   "tier": "High",
+   "breakdown": {
+    "hail_size": 52.5,
+    "wind": 2.0,
+    "recency": 5.4,
+    "frequency": 6.0,
+    "permit_density": 0,
+    "rain": 0
+   },
+   "max_hail_in": 1.25,
+   "max_wind_kt": 50.0,
+   "hail_events": 3,
+   "wind_events": 1,
+   "newest_event": "2026-06-19",
+   "age_days": 183,
+   "permits_within_25mi": 0,
+   "lat": 45.0975,
+   "lng": -93.33250000000001,
+   "events": [
+    {
+     "title": "Hail - Hennepin County (0.88 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354886"
+    },
+    {
+     "title": "Hail - Hennepin County (1.00 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354910"
+    },
+    {
+     "title": "Hail - Hennepin County (1.25 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354907"
+    },
+    {
+     "title": "Thunderstorm Wind - Hennepin County (50.00 kt wind)",
+     "date": "2026-06-19",
+     "type": "wind",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1355003"
+    }
+   ]
+  },
+  {
+   "area": "Washington County",
+   "score": 64.9,
+   "tier": "High",
+   "breakdown": {
+    "hail_size": 52.5,
+    "wind": 0.0,
+    "recency": 5.4,
+    "frequency": 7.0,
+    "permit_density": 0,
+    "rain": 0
+   },
+   "max_hail_in": 1.25,
+   "max_wind_kt": null,
+   "hail_events": 4,
+   "wind_events": 0,
+   "newest_event": "2026-06-19",
+   "age_days": 183,
+   "permits_within_25mi": 0,
+   "lat": 44.980000000000004,
+   "lng": -92.9425,
+   "events": [
+    {
+     "title": "Hail - Washington County (1.00 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354977"
+    },
+    {
+     "title": "Hail - Washington County (1.25 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354980"
+    },
+    {
+     "title": "Hail - Washington County (0.88 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354996"
+    },
+    {
+     "title": "Hail - Washington County (0.75 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354978"
+    }
+   ]
+  },
+  {
+   "area": "Anoka County",
+   "score": 62.4,
+   "tier": "High",
+   "breakdown": {
+    "hail_size": 52.5,
+    "wind": 0.0,
+    "recency": 5.4,
+    "frequency": 4.5,
+    "permit_density": 0,
+    "rain": 0
+   },
+   "max_hail_in": 1.25,
+   "max_wind_kt": null,
+   "hail_events": 2,
+   "wind_events": 0,
+   "newest_event": "2026-06-19",
+   "age_days": 183,
+   "permits_within_25mi": 0,
+   "lat": 45.065,
+   "lng": -93.255,
+   "events": [
+    {
+     "title": "Hail - Anoka County (1.00 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354906"
+    },
+    {
+     "title": "Hail - Anoka County (1.25 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354927"
+    }
+   ]
+  },
+  {
    "area": "Winona County",
-   "score": 52.1,
+   "score": 52.0,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 3.3,
-    "recency": 7.3,
+    "recency": 7.2,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -1533,7 +1533,7 @@
    "hail_events": 1,
    "wind_events": 1,
    "newest_event": "2026-08-18",
-   "age_days": 121,
+   "age_days": 123,
    "permits_within_25mi": 0,
    "lat": 44.015,
    "lng": -91.85,
@@ -1554,12 +1554,12 @@
   },
   {
    "area": "Morrison County",
-   "score": 51.9,
+   "score": 51.8,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 3.4,
-    "recency": 5.5,
+    "recency": 5.4,
     "frequency": 4.5,
     "permit_density": 0,
     "rain": 0
@@ -1569,7 +1569,7 @@
    "hail_events": 2,
    "wind_events": 2,
    "newest_event": "2026-07-06",
-   "age_days": 164,
+   "age_days": 166,
    "permits_within_25mi": 0,
    "lat": 46.155,
    "lng": -94.35,
@@ -1617,7 +1617,7 @@
    "hail_events": 1,
    "wind_events": 1,
    "newest_event": "2026-08-09",
-   "age_days": 130,
+   "age_days": 132,
    "permits_within_25mi": 0,
    "lat": 43.644800000000004,
    "lng": -94.53395,
@@ -1638,12 +1638,12 @@
   },
   {
    "area": "Nobles County",
-   "score": 51.4,
+   "score": 51.3,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 2.6,
-    "recency": 7.3,
+    "recency": 7.2,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -1653,7 +1653,7 @@
    "hail_events": 1,
    "wind_events": 1,
    "newest_event": "2026-08-18",
-   "age_days": 121,
+   "age_days": 123,
    "permits_within_25mi": 0,
    "lat": 43.64,
    "lng": -95.85499999999999,
@@ -1674,12 +1674,12 @@
   },
   {
    "area": "Kandiyohi County",
-   "score": 51.3,
+   "score": 51.2,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 2.8,
-    "recency": 7.0,
+    "recency": 6.9,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -1689,7 +1689,7 @@
    "hail_events": 1,
    "wind_events": 1,
    "newest_event": "2026-08-07",
-   "age_days": 132,
+   "age_days": 134,
    "permits_within_25mi": 0,
    "lat": 45.239999999999995,
    "lng": -94.815,
@@ -1710,12 +1710,12 @@
   },
   {
    "area": "Kanabec County",
-   "score": 51.3,
+   "score": 51.2,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 2.8,
-    "recency": 5.5,
+    "recency": 5.4,
     "frequency": 4.5,
     "permit_density": 0,
     "rain": 0
@@ -1725,7 +1725,7 @@
    "hail_events": 2,
    "wind_events": 2,
    "newest_event": "2026-07-07",
-   "age_days": 163,
+   "age_days": 165,
    "permits_within_25mi": 0,
    "lat": 45.8475,
    "lng": -93.30250000000001,
@@ -1758,12 +1758,12 @@
   },
   {
    "area": "Isanti County",
-   "score": 51.0,
+   "score": 50.9,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 2.5,
-    "recency": 5.5,
+    "recency": 5.4,
     "frequency": 4.5,
     "permit_density": 0,
     "rain": 0
@@ -1773,7 +1773,7 @@
    "hail_events": 2,
    "wind_events": 2,
    "newest_event": "2026-06-19",
-   "age_days": 181,
+   "age_days": 183,
    "permits_within_25mi": 0,
    "lat": 45.6875,
    "lng": -93.3475,
@@ -1806,12 +1806,12 @@
   },
   {
    "area": "Koochiching County",
-   "score": 50.6,
+   "score": 50.5,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 3.3,
-    "recency": 5.8,
+    "recency": 5.7,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -1821,7 +1821,7 @@
    "hail_events": 1,
    "wind_events": 2,
    "newest_event": "2026-08-03",
-   "age_days": 136,
+   "age_days": 138,
    "permits_within_25mi": 0,
    "lat": 48.44333333333333,
    "lng": -93.51666666666667,
@@ -1848,12 +1848,12 @@
   },
   {
    "area": "Lyon County",
-   "score": 49.7,
+   "score": 49.6,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 2.8,
-    "recency": 5.4,
+    "recency": 5.3,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -1863,7 +1863,7 @@
    "hail_events": 1,
    "wind_events": 1,
    "newest_event": "2026-08-29",
-   "age_days": 110,
+   "age_days": 112,
    "permits_within_25mi": 0,
    "lat": 44.425,
    "lng": -95.96000000000001,
@@ -1899,7 +1899,7 @@
    "hail_events": 1,
    "wind_events": 1,
    "newest_event": "2026-08-07",
-   "age_days": 132,
+   "age_days": 134,
    "permits_within_25mi": 0,
    "lat": 44.75,
    "lng": -94.13499999999999,
@@ -1920,36 +1920,6 @@
   },
   {
    "area": "Roseau County",
-   "score": 48.9,
-   "tier": "Medium",
-   "breakdown": {
-    "hail_size": 38.5,
-    "wind": 0.0,
-    "recency": 7.4,
-    "frequency": 3.0,
-    "permit_density": 0,
-    "rain": 0
-   },
-   "max_hail_in": 1.0,
-   "max_wind_kt": null,
-   "hail_events": 1,
-   "wind_events": 0,
-   "newest_event": "2026-08-21",
-   "age_days": 118,
-   "permits_within_25mi": 0,
-   "lat": 48.7,
-   "lng": -96.18,
-   "events": [
-    {
-     "title": "Hail - Roseau County (1.00 in hail)",
-     "date": "2026-08-21",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1372772"
-    }
-   ]
-  },
-  {
-   "area": "Olmsted County",
    "score": 48.8,
    "tier": "Medium",
    "breakdown": {
@@ -1964,8 +1934,38 @@
    "max_wind_kt": null,
    "hail_events": 1,
    "wind_events": 0,
+   "newest_event": "2026-08-21",
+   "age_days": 120,
+   "permits_within_25mi": 0,
+   "lat": 48.7,
+   "lng": -96.18,
+   "events": [
+    {
+     "title": "Hail - Roseau County (1.00 in hail)",
+     "date": "2026-08-21",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1372772"
+    }
+   ]
+  },
+  {
+   "area": "Olmsted County",
+   "score": 48.7,
+   "tier": "Medium",
+   "breakdown": {
+    "hail_size": 38.5,
+    "wind": 0.0,
+    "recency": 7.2,
+    "frequency": 3.0,
+    "permit_density": 0,
+    "rain": 0
+   },
+   "max_hail_in": 1.0,
+   "max_wind_kt": null,
+   "hail_events": 1,
+   "wind_events": 0,
    "newest_event": "2026-08-18",
-   "age_days": 121,
+   "age_days": 123,
    "permits_within_25mi": 0,
    "lat": 44.03,
    "lng": -92.25,
@@ -1980,12 +1980,12 @@
   },
   {
    "area": "Brown County",
-   "score": 48.5,
+   "score": 48.4,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 0.0,
-    "recency": 7.0,
+    "recency": 6.9,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -1995,7 +1995,7 @@
    "hail_events": 1,
    "wind_events": 0,
    "newest_event": "2026-08-07",
-   "age_days": 132,
+   "age_days": 134,
    "permits_within_25mi": 0,
    "lat": 44.148,
    "lng": -94.316,
@@ -2010,12 +2010,12 @@
   },
   {
    "area": "Faribault County",
-   "score": 48.5,
+   "score": 48.4,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 0.0,
-    "recency": 7.0,
+    "recency": 6.9,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -2025,7 +2025,7 @@
    "hail_events": 1,
    "wind_events": 0,
    "newest_event": "2026-08-07",
-   "age_days": 132,
+   "age_days": 134,
    "permits_within_25mi": 0,
    "lat": 43.63,
    "lng": -94.1,
@@ -2055,7 +2055,7 @@
    "hail_events": 1,
    "wind_events": 0,
    "newest_event": "2026-07-27",
-   "age_days": 143,
+   "age_days": 145,
    "permits_within_25mi": 0,
    "lat": 47.69,
    "lng": -91.43,
@@ -2085,7 +2085,7 @@
    "hail_events": 1,
    "wind_events": 0,
    "newest_event": "2026-07-24",
-   "age_days": 146,
+   "age_days": 148,
    "permits_within_25mi": 0,
    "lat": 48.7,
    "lng": -96.84,
@@ -2100,12 +2100,12 @@
   },
   {
    "area": "Pipestone County",
-   "score": 47.4,
+   "score": 47.3,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 0.0,
-    "recency": 5.9,
+    "recency": 5.8,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -2115,7 +2115,7 @@
    "hail_events": 1,
    "wind_events": 0,
    "newest_event": "2026-07-02",
-   "age_days": 168,
+   "age_days": 170,
    "permits_within_25mi": 0,
    "lat": 44.17,
    "lng": -96.38,
@@ -2145,7 +2145,7 @@
    "hail_events": 1,
    "wind_events": 0,
    "newest_event": "2026-06-23",
-   "age_days": 177,
+   "age_days": 179,
    "permits_within_25mi": 0,
    "lat": 44.54,
    "lng": -93.75,
@@ -2175,7 +2175,7 @@
    "hail_events": 1,
    "wind_events": 0,
    "newest_event": "2026-06-23",
-   "age_days": 177,
+   "age_days": 179,
    "permits_within_25mi": 0,
    "lat": 44.53,
    "lng": -94.72,
@@ -2190,12 +2190,12 @@
   },
   {
    "area": "Chisago County",
-   "score": 47.0,
+   "score": 46.9,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 38.5,
     "wind": 0.0,
-    "recency": 5.5,
+    "recency": 5.4,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -2205,7 +2205,7 @@
    "hail_events": 1,
    "wind_events": 0,
    "newest_event": "2026-06-19",
-   "age_days": 181,
+   "age_days": 183,
    "permits_within_25mi": 0,
    "lat": 45.65,
    "lng": -92.92,
@@ -2219,49 +2219,13 @@
    ]
   },
   {
-   "area": "Wright County",
-   "score": 44.1,
-   "tier": "Medium",
-   "breakdown": {
-    "hail_size": 30.1,
-    "wind": 2.0,
-    "recency": 5.5,
-    "frequency": 3.0,
-    "permit_density": 3.5,
-    "rain": 0
-   },
-   "max_hail_in": 0.88,
-   "max_wind_kt": 50.0,
-   "hail_events": 1,
-   "wind_events": 1,
-   "newest_event": "2026-06-19",
-   "age_days": 181,
-   "permits_within_25mi": 60,
-   "lat": 45.125,
-   "lng": -93.775,
-   "events": [
-    {
-     "title": "Thunderstorm Wind - Wright County (50.00 kt wind)",
-     "date": "2026-06-19",
-     "type": "wind",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354987"
-    },
-    {
-     "title": "Hail - Wright County (0.88 in hail)",
-     "date": "2026-06-19",
-     "type": "hail",
-     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354876"
-    }
-   ]
-  },
-  {
    "area": "Watonwan County",
-   "score": 42.4,
+   "score": 42.3,
    "tier": "Medium",
    "breakdown": {
     "hail_size": 30.1,
     "wind": 2.3,
-    "recency": 7.0,
+    "recency": 6.9,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -2271,7 +2235,7 @@
    "hail_events": 1,
    "wind_events": 1,
    "newest_event": "2026-08-08",
-   "age_days": 131,
+   "age_days": 133,
    "permits_within_25mi": 0,
    "lat": 43.959999999999994,
    "lng": -94.50999999999999,
@@ -2291,13 +2255,49 @@
    ]
   },
   {
+   "area": "Wright County",
+   "score": 40.5,
+   "tier": "Medium",
+   "breakdown": {
+    "hail_size": 30.1,
+    "wind": 2.0,
+    "recency": 5.4,
+    "frequency": 3.0,
+    "permit_density": 0,
+    "rain": 0
+   },
+   "max_hail_in": 0.88,
+   "max_wind_kt": 50.0,
+   "hail_events": 1,
+   "wind_events": 1,
+   "newest_event": "2026-06-19",
+   "age_days": 183,
+   "permits_within_25mi": 0,
+   "lat": 45.125,
+   "lng": -93.775,
+   "events": [
+    {
+     "title": "Thunderstorm Wind - Wright County (50.00 kt wind)",
+     "date": "2026-06-19",
+     "type": "wind",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354987"
+    },
+    {
+     "title": "Hail - Wright County (0.88 in hail)",
+     "date": "2026-06-19",
+     "type": "hail",
+     "url": "https://www.ncei.noaa.gov/access/storm-events-database/event?id=1354876"
+    }
+   ]
+  },
+  {
    "area": "Jackson County",
-   "score": 34.3,
+   "score": 34.2,
    "tier": "Watch",
    "breakdown": {
     "hail_size": 21.0,
     "wind": 4.4,
-    "recency": 5.9,
+    "recency": 5.8,
     "frequency": 3.0,
     "permit_density": 0,
     "rain": 0
@@ -2307,7 +2307,7 @@
    "hail_events": 1,
    "wind_events": 6,
    "newest_event": "2026-07-02",
-   "age_days": 168,
+   "age_days": 170,
    "permits_within_25mi": 0,
    "lat": 43.66142857142857,
    "lng": -95.0,
@@ -2361,7 +2361,7 @@
    "hail_events": 1,
    "wind_events": 0,
    "newest_event": "2026-06-23",
-   "age_days": 177,
+   "age_days": 179,
    "permits_within_25mi": 0,
    "lat": 44.54,
    "lng": -94.51,
@@ -2391,7 +2391,7 @@
    "hail_events": 0,
    "wind_events": 3,
    "newest_event": "2026-06-10",
-   "age_days": 190,
+   "age_days": 192,
    "permits_within_25mi": 0,
    "lat": 44.97666666666667,
    "lng": -96.19,
@@ -2433,7 +2433,7 @@
    "hail_events": 0,
    "wind_events": 3,
    "newest_event": "2026-07-25",
-   "age_days": 145,
+   "age_days": 147,
    "permits_within_25mi": 0,
    "lat": 43.666666666666664,
    "lng": -96.32,
@@ -2475,7 +2475,7 @@
    "hail_events": 0,
    "wind_events": 5,
    "newest_event": "2026-07-07",
-   "age_days": 163,
+   "age_days": 165,
    "permits_within_25mi": 0,
    "lat": 43.93,
    "lng": -94.968,
@@ -2529,7 +2529,7 @@
    "hail_events": 0,
    "wind_events": 1,
    "newest_event": "2026-07-06",
-   "age_days": 164,
+   "age_days": 166,
    "permits_within_25mi": 0,
    "lat": 48.96,
    "lng": -95.07,
@@ -2559,7 +2559,7 @@
    "hail_events": 0,
    "wind_events": 1,
    "newest_event": "2026-07-06",
-   "age_days": 164,
+   "age_days": 166,
    "permits_within_25mi": 0,
    "lat": 47.26,
    "lng": -95.63,
@@ -2589,7 +2589,7 @@
    "hail_events": 0,
    "wind_events": 2,
    "newest_event": "2026-06-10",
-   "age_days": 190,
+   "age_days": 192,
    "permits_within_25mi": 0,
    "lat": 45.260000000000005,
    "lng": -95.82,
@@ -2625,7 +2625,7 @@
    "hail_events": 0,
    "wind_events": 4,
    "newest_event": "2026-07-07",
-   "age_days": 163,
+   "age_days": 165,
    "permits_within_25mi": 0,
    "lat": 45.525,
    "lng": -96.63499999999999,
@@ -2673,7 +2673,7 @@
    "hail_events": 0,
    "wind_events": 3,
    "newest_event": "2026-06-29",
-   "age_days": 171,
+   "age_days": 173,
    "permits_within_25mi": 0,
    "lat": 46.20333333333334,
    "lng": -96.47666666666667,
@@ -2715,7 +2715,7 @@
    "hail_events": 0,
    "wind_events": 2,
    "newest_event": "2026-07-07",
-   "age_days": 163,
+   "age_days": 165,
    "permits_within_25mi": 0,
    "lat": 45.59,
    "lng": -96.095,
@@ -2751,7 +2751,7 @@
    "hail_events": 0,
    "wind_events": 1,
    "newest_event": "2026-07-06",
-   "age_days": 164,
+   "age_days": 166,
    "permits_within_25mi": 0,
    "lat": 45.99,
    "lng": -95.97,
@@ -2781,7 +2781,7 @@
    "hail_events": 0,
    "wind_events": 2,
    "newest_event": "2026-07-06",
-   "age_days": 164,
+   "age_days": 166,
    "permits_within_25mi": 0,
    "lat": 45.905,
    "lng": -95.4,
@@ -2817,7 +2817,7 @@
    "hail_events": 0,
    "wind_events": 1,
    "newest_event": "2026-07-01",
-   "age_days": 169,
+   "age_days": 171,
    "permits_within_25mi": 0,
    "lat": 43.84,
    "lng": -92.35,

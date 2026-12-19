@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:57:55.105196+00:00",
+ "generated_at": "2026-12-19T15:58:26.739114+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
@@ -11,21 +11,21 @@
  "storms_ok": true,
  "counts": {
   "jobs": 217,
-  "projects": 1521,
-  "records": 850,
+  "projects": 665,
+  "records": 242,
   "projects_by_stage": {
-   "bidding": 107,
+   "bidding": 106,
    "planning": 29,
    "post-bid": 15,
    "design": 13,
    "final-planning": 2,
-   "permit": 1355
+   "permit": 500
   },
   "records_by_type": {
    "wind": 90,
    "hail": 130,
-   "siding": 70,
-   "roof": 540,
+   "siding": 1,
+   "roof": 1,
    "union": 20
   },
   "bid_link_audit": {
@@ -40,41 +40,20 @@
  },
  "new": {
   "jobs": 0,
-  "projects": 26,
+  "projects": 5,
   "records": 0
  },
  "removed": {
   "jobs": 0,
-  "projects": 248,
-  "records": 0
+  "projects": 861,
+  "records": 608
  },
  "new_project_ids_sample": [
-  "45c91689fd6883e7",
-  "c841530c7ec78fc5",
-  "sam-0ebee0543ae7d7e7",
-  "sam-20ee1e61bf4dbdf2",
-  "sam-21a8e10c14619702",
-  "sam-3b497c336f51a434",
-  "sam-40a12797665ccc7c",
-  "sam-4f7c587b50c74caa",
-  "sam-5430a41b9a957a4d",
-  "sam-6fe6afb24d5a0280",
-  "sam-71cebf10010c3151",
-  "sam-89fdcbcbcb416748",
-  "sam-906bef455bf3bc78",
-  "sam-9834630911a47c38",
-  "sam-9e4eb1e98c46704a",
-  "sam-a7196e2402202f6b",
-  "sam-aa05be21295dff39",
-  "sam-b11e6e942e498a73",
-  "sam-b6cf7a3bffd763bf",
-  "sam-c58cbd10c6ccbd46",
-  "sam-cb331c8ebc9e120b",
-  "sam-d0a3724a9b246f4f",
-  "sam-d5796208153d9df0",
-  "sam-e6020e19f9279545",
-  "sam-eba4e7e4c055a855",
-  "sam-f48f9259150d8af9"
+  "b811d944dfd33c20",
+  "cf04757536fe0b47",
+  "dc5a2a4d8502ddfc",
+  "f20d7972f70072c8",
+  "sam-ea7b907dbbc043ec"
  ],
  "errors": []
 }
