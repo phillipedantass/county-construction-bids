@@ -188,7 +188,11 @@ def main():
              "SAM.gov federal MN+200mi construction: %s records, %s open (%s)" % ((projects.get('counts') or {}).get('sam_gov'), (projects.get('counts') or {}).get('sam_open'), 'ok' if sam_ok else 'FAILED'),
              f"Indexed projects: {report['counts']['projects']} (+{report['new']['projects']} new, -{report['removed']['projects']} removed) by stage {report['counts']['projects_by_stage']}",
              f"Storm/union records: {report['counts']['records']} (+{report['new']['records']} new, -{report['removed']['records']} removed) by type {report['counts']['records_by_type']}",
-             f"Bid-link audit: {report['counts']['bid_link_audit']}", '', '## Errors']
+             f"Bid-link audit: {report['counts']['bid_link_audit']}",
+             f"Prospects: Facebook {prospects['counts'].get('facebook')} / Nextdoor {prospects['counts'].get('nextdoor')} (dropped {len(prospects['dropped'])})",
+             f"Cleaning records removed from Loyalty: {cleaning_removed}",
+             f"Tests: {'ok' if tests_ok else 'FAILED'} · Validation: {'ok' if not validation['errors'] else 'FAILED'} {validation['stats']}",
+             '', '## Errors']
     lines += [f'- {e}' for e in errors] or ['- none']
     md = '\n'.join(lines) + '\n'
     (DATA / 'update_report.md').write_text(md, encoding='utf-8')
