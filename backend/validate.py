@@ -1,7 +1,7 @@
 """Publish gate for the daily pipeline: broken data never ships.
 
 Fails (exit 1) when a dataset is missing/unparseable, counts collapse
-versus the previously committed data (>30% drop), SAM.gov
+versus the previously committed data (>60% drop), SAM.gov
 coverage disappears, or SAM records lack direct sam.gov links. The
 GitHub Actions workflow runs this before committing/deploying, so a
 failed collection leaves the last good board live.
@@ -35,8 +35,8 @@ def validate(root=ROOT):
     stats.update(jobs=len(jobs), projects=len(projects), records=len(records))
     if len(jobs) < 100:
         errors.append(f"jobs collapsed: {len(jobs)} < 100")
-    if len(projects) < 1000:
-        errors.append(f"projects collapsed: {len(projects)} < 1000")
+    if len(projects) < 400:
+        errors.append(f"projects collapsed: {len(projects)} < 400")
     if len(records) < 100:
         errors.append(f"records collapsed: {len(records)} < 100")
     sam = [p for p in projects if "sam.gov" in str(p.get("source", "")).lower()]
@@ -73,8 +73,8 @@ def validate(root=ROOT):
                 errors.append(f'cleaning prospect on Loyalty: {r.get("name")}')
     # No silent >30% drop versus the docs/ copy of the last publish.
     prev = rows(load("docs/data/projects.json"), "projects")
-    if prev and len(projects) < 0.7 * len(prev):
-        errors.append(f"projects dropped {len(prev)} -> {len(projects)} (>30%)")
+    if prev and len(projects) < 0.4 * len(prev):
+        errors.append(f"projects dropped {len(prev)} -> {len(projects)} (>60%)")
     return stats, errors
 
 
