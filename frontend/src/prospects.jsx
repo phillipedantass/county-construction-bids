@@ -1,11 +1,11 @@
 import React,{useEffect,useState} from 'react';
-// Prospects are data, not code: data/prospects.json is validated/deduped by
-// backend/prospects.py in the daily pipeline and mirrored to docs/data/.
+// Prospects live in the Cloudflare Worker+KV endpoint (monitors POST new
+// non-cleaning leads there, authenticated); data/prospects.json is fallback.
 // This tab fetches it (no-store) and re-checks every 5 minutes, so a newly
 // published prospect appears without a rebuild or a manual refresh.
 export function Prospects({kind}){
 const [doc,setDoc]=useState(null);const [err,setErr]=useState(false);const [cat,setCat]=useState('All');
-useEffect(()=>{let dead=false;const load=async()=>{for(const p of ['data/prospects.json','./data/prospects.json']){try{const r=await fetch(p+'?v='+Date.now(),{cache:'no-store'});if(r.ok){const d=await r.json();if(!dead){setDoc(d);setErr(false);}return;}}catch{}}if(!dead)setErr(true);};
+useEffect(()=>{let dead=false;const load=async()=>{for(const p of ['https://loyalty-prospects.loyalty-remodeling.workers.dev/prospects','data/prospects.json','./data/prospects.json']){try{const r=await fetch(p+'?v='+Date.now(),{cache:'no-store'});if(r.ok){const d=await r.json();if(!dead){setDoc(d);setErr(false);}return;}}catch{}}if(!dead)setErr(true);};
 load();const t=setInterval(load,5*60*1000);return()=>{dead=true;clearInterval(t);};},[]);
 const items=(doc&&doc[kind])||[];
 const cats=['All',...new Set(items.map(i=>i.trade))];
