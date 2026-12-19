@@ -52,6 +52,25 @@ def validate(root=ROOT):
     stats["storm_areas"] = len(areas) if isinstance(areas, list) else 0
     if stats["storm_areas"] < 10:
         errors.append(f"storm areas collapsed: {stats['storm_areas']} < 10")
+    # Loyalty has no cleaning/house-cleaner (separate site, 2026-12-19).
+    clean = [p.get('title') for p in projects
+             if set(p.get('trades') or []) & {'cleaning','light-duty-cleaner',
+             'janitorial','custodial','commercial-cleaning','office-cleaning'}]
+    stats['cleaning_records'] = len(clean)
+    if clean:
+        errors.append(f'cleaning records on Loyalty: {clean[:3]}')
+    # Prospects tabs: real post links only, no cleaning, both tabs present.
+    prosp = load('data/prospects.json') or {}
+    for kind, host in (('facebook', 'facebook.com'), ('nextdoor', 'nextdoor.com')):
+        rows_p = prosp.get(kind) or []
+        stats[f'prospects_{kind}'] = len(rows_p)
+        if not rows_p:
+            errors.append(f'prospects {kind} empty')
+        for r in rows_p:
+            if host not in str(r.get('url', '')):
+                errors.append(f'prospect {kind} bad url: {r.get("url")}')
+            if 'clean' in str(r.get('trade', '')).lower():
+                errors.append(f'cleaning prospect on Loyalty: {r.get("name")}')
     # No silent >30% drop versus the docs/ copy of the last publish.
     prev = rows(load("docs/data/projects.json"), "projects")
     if prev and len(projects) < 0.7 * len(prev):

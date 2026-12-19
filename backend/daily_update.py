@@ -9,7 +9,8 @@ failure is reported but does not block indexing the existing data; an
 indexer failure fails the run. Nothing is invented: failed sources are
 listed in the report.
 """
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -59,20 +60,83 @@ def run_step(label, script, errors, timeout=600):
         print(errors[-1], flush=True)
     return p.returncode == 0
 
+CLEAN_TRADES = {'cleaning','light-duty-cleaner','janitorial','custodial',
+                'commercial-cleaning','office-cleaning','laundry'}
+CLEAN_TITLE = re.compile(r'light[- ]?duty|janitor|custodial|housekeep|'
+                         r'cleaning services|facility cleaning|laundry', re.I)
+
+def strip_cleaning():
+    """House-cleaner/cleaning left Loyalty 2026-12-19 (separate site):
+    remove cleaning records and trades from every published dataset so the
+    daily collection can never reintroduce them."""
+    removed = 0
+    for name, key in (('jobs.json', None), ('projects.json', 'projects'),
+                      ('records.json', 'records')):
+        path = DATA / name
+        if not path.exists():
+            continue
+        doc = json.loads(path.read_text(encoding='utf-8'))
+        rows = doc if isinstance(doc, list) else doc.get(key) or []
+        kept = []
+        for r in rows:
+            trades = [t for t in (r.get('trades') or []) if t not in CLEAN_TRADES]
+            if (set(r.get('trades') or []) & CLEAN_TRADES
+                    and CLEAN_TITLE.search(str(r.get('title') or ''))):
+                removed += 1
+                continue
+            r['trades'] = trades
+            kept.append(r)
+        if isinstance(doc, list):
+            doc = kept
+        else:
+            doc[key] = kept
+            counts = doc.get('counts') or {}
+            counts['total'] = len(kept)
+            counts.pop('cleaning', None); counts.pop('sam_cleaning', None)
+            if key == 'projects':
+                counts['by_stage'] = dict(Counter(r.get('stage') for r in kept))
+                sam = [r for r in kept if 'sam.gov' in str(r.get('source','')).lower()]
+                counts['sam_gov'] = len(sam)
+                counts['sam_open'] = sum(1 for r in sam if r.get('status') == 'open')
+                if isinstance(counts.get('by_type'), dict):
+                    counts['by_type'].pop('cleaning', None)
+            doc['counts'] = counts
+        path.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + '\n',
+                        encoding='utf-8')
+    return removed
+
+
 def main():
     before = snapshot()
     errors = []
+    # Publish gate 1: unit tests. Broken code never ships new data.
+    tests_ok = run_step('tests', '../tests/run_all.py', errors, timeout=300) \
+        if (ROOT / 'tests' / 'run_all.py').exists() else True
     collector_ok = run_step('collector', 'collector.py', errors)
     indexer_ok = run_step('indexer', 'indexer.py', errors, timeout=900)
     # SAM.gov federal construction, MN + 200 mi, official public
     # daily extract (no API key); replaces stale SAM entries.
     sam_ok = run_step('sam', 'sam.py', errors, timeout=600) if indexer_ok else False
-    # Cleaning/house-cleaner removed from Loyalty site 2026-12-19 (separate site).
     storms_ok = run_step('storms', 'storms.py', errors, timeout=300) if indexer_ok else False
+    # House-cleaner/cleaning removed from Loyalty 2026-12-19 (separate
+    # site): strip from published datasets, then sync prospects tabs.
+    cleaning_removed = strip_cleaning() if indexer_ok else 0
+    prospects = {'counts': {}, 'dropped': []}
+    if indexer_ok:
+        sys.path.insert(0, str(ROOT / 'backend'))
+        import prospects as prospects_mod
+        prospects = prospects_mod.sync(ROOT)
+    # Publish gate 2: validate counts/coverage/no-cleaning/prospects.
+    validation = {'stats': {}, 'errors': []}
+    if indexer_ok:
+        import validate as validate_mod
+        stats, verrs = validate_mod.validate(ROOT)
+        validation = {'stats': stats, 'errors': verrs}
+        errors += [f'validate: {e}' for e in verrs]
     # Publish copies: docs/data mirrors data/ (GitHub Pages + Cloudflare).
     import shutil
     docs_data = ROOT / 'docs' / 'data'; docs_data.mkdir(parents=True, exist_ok=True)
-    for name in ('jobs.json','projects.json','records.json','storms.json','bid_link_audit.json'):
+    for name in ('jobs.json','projects.json','records.json','storms.json','prospects.json','bid_link_audit.json','update_report.json','update_report.md'):
         src = DATA / name
         if src.exists(): shutil.copyfile(src, docs_data / name)
     # Existing rebuild-docs workflow wipes docs/ and copies a fixed file
@@ -80,8 +144,10 @@ def main():
     # dist/, so staging storms there keeps the Storms tab published.
     pub_data = ROOT / 'frontend' / 'public' / 'data'
     pub_data.mkdir(parents=True, exist_ok=True)
-    if (DATA / 'storms.json').exists():
-        shutil.copyfile(DATA / 'storms.json', pub_data / 'storms.json')
+    for name in ('storms.json', 'prospects.json', 'jobs.json',
+                 'projects.json', 'records.json'):
+        if (DATA / name).exists():
+            shutil.copyfile(DATA / name, pub_data / name)
     after = snapshot()
     projects, records, audit = load('projects.json'), load('records.json'), load('bid_link_audit.json')
     for doc in (projects, records):
@@ -96,6 +162,10 @@ def main():
         'sam_gov_records': (projects.get('counts') or {}).get('sam_gov'),
         'sam_open': (projects.get('counts') or {}).get('sam_open'),
         'storms_ok': storms_ok,
+        'tests_ok': tests_ok,
+        'cleaning_removed': cleaning_removed,
+        'prospects': prospects,
+        'validation': validation,
         'counts': {
             'jobs': len(after['jobs']),
             'projects': (projects.get('counts') or {}).get('total', len(after['projects'])),
@@ -127,7 +197,7 @@ def main():
     if summary:
         with open(summary, 'a', encoding='utf-8') as fh:
             fh.write(md)
-    return 0 if indexer_ok else 1
+    return 0 if (indexer_ok and tests_ok and not validation['errors']) else 1
 
 if __name__ == '__main__':
     sys.exit(main())
