@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:58:22.979435+00:00",
+ "generated_at": "2026-12-19T20:28:55.627277+00:00",
  "errors": [
   "minneapolis_permits: RuntimeError: {'code': 400, 'message': 'Cannot perform query. Invalid query parameters.', 'details': ['Unable to perform query. Please check your parameters.']}",
   "page Minneapolis Planning Commission: HTTP Error 404: Not Found",

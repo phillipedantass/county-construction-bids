@@ -1,13 +1,10 @@
 {
- "generated_at": "2026-12-19T15:58:26.739114+00:00",
+ "generated_at": "2026-12-19T20:28:58.217353+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
  "sam_gov_records": 24,
  "sam_open": 2,
- "sam_cleaning": 2,
- "cleaning_ok": true,
- "cleaning_records": 3,
  "storms_ok": true,
  "counts": {
   "jobs": 217,
@@ -40,20 +37,14 @@
  },
  "new": {
   "jobs": 0,
-  "projects": 5,
+  "projects": 0,
   "records": 0
  },
  "removed": {
   "jobs": 0,
-  "projects": 861,
-  "records": 608
+  "projects": 0,
+  "records": 0
  },
- "new_project_ids_sample": [
-  "b811d944dfd33c20",
-  "cf04757536fe0b47",
-  "dc5a2a4d8502ddfc",
-  "f20d7972f70072c8",
-  "sam-ea7b907dbbc043ec"
- ],
+ "new_project_ids_sample": [],
  "errors": []
 }
