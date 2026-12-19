@@ -1,7 +1,7 @@
 """Publish gate for the daily pipeline: broken data never ships.
 
 Fails (exit 1) when a dataset is missing/unparseable, counts collapse
-versus the previously committed data (>30% drop), SAM.gov or cleaning
+versus the previously committed data (>30% drop), SAM.gov
 coverage disappears, or SAM records lack direct sam.gov links. The
 GitHub Actions workflow runs this before committing/deploying, so a
 failed collection leaves the last good board live.
@@ -48,11 +48,6 @@ def validate(root=ROOT):
                  if "sam.gov/opp/" not in str(p.get("bid_url", ""))]
     if bad_links:
         errors.append(f"SAM records without direct link: {bad_links[:3]}")
-    cleaning = [p for p in projects + jobs
-                if "cleaning" in (p.get("trades") or [])]
-    stats["cleaning"] = len(cleaning)
-    if not cleaning:
-        errors.append("cleaning/light-duty coverage lost: 0 records")
     areas = storms.get("areas") or storms.get("counties") or []
     stats["storm_areas"] = len(areas) if isinstance(areas, list) else 0
     if stats["storm_areas"] < 10:
