@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T20:28:58.173262+00:00",
- "source_generated_at": "2026-12-19T20:28:55.627277+00:00",
+ "generated_at": "2026-12-19T20:41:42.207874+00:00",
+ "source_generated_at": "2026-12-19T20:41:38.854891+00:00",
  "method": "Hail-dominant score 0-100 from public signals only: hail size 0-70 + hail frequency 0-10 (hail = 80/100), wind 0-5, hail recency 0-10, roof/siding permits within 25 mi 0-5, rain 0. This weight is not an accuracy promise. Individual insurance claims are not public and are not shown or estimated.",
  "counts": {
   "areas": 67,
