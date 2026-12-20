@@ -80,8 +80,15 @@ def strip_cleaning():
         kept = []
         for r in rows:
             trades = [t for t in (r.get('trades') or []) if t not in CLEAN_TRADES]
-            if (set(r.get('trades') or []) & CLEAN_TRADES
-                    and CLEAN_TITLE.search(str(r.get('title') or ''))):
+            title = str(r.get('title') or '')
+            # Title/type alone also removes: BidNet rows arrive with no
+            # trades, so requiring a cleaning trade let "Facility
+            # Cleaning Services" survive in published data (2026-12-20).
+            # Sewer/pipe/reservoir cleaning is construction, never removed.
+            if (CLEAN_TITLE.search(title)
+                    and not re.search(r'sewer|pipe|reservoir|duct|tank|grease',
+                                      title, re.I)) \
+                    or str(r.get('type') or '') in CLEAN_TRADES:
                 removed += 1
                 continue
             r['trades'] = trades

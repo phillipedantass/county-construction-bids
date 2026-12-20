@@ -339,7 +339,7 @@ def merge_into_projects(path,records):
         sam_by_state=by_state,sam_by_status=by_status)
     doc["counts"] = counts
     doc["generated_at"] = datetime.now(timezone.utc).isoformat()
-    doc["note"] = ("SAM.gov federal construction + cleaning/light-duty from the official "
+    doc["note"] = ("SAM.gov federal construction from the official "
         "public daily extract (no API key): all of MN plus WI/IA/ND/SD within 200 mi "
         "of Minneapolis (state labelled); open + planning, closed 12mo, awards 24mo "
         "(post-bid labelled); value = published award only.")

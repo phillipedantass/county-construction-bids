@@ -53,9 +53,18 @@ def validate(root=ROOT):
     if stats["storm_areas"] < 10:
         errors.append(f"storm areas collapsed: {stats['storm_areas']} < 10")
     # Loyalty has no cleaning/house-cleaner (separate site, 2026-12-19).
+    import re as _re
+    _ct = _re.compile(r'light[- ]?duty|janitor|custodial|housekeep|'
+                      r'cleaning services|facility cleaning|laundry', _re.I)
     clean = [p.get('title') for p in projects
              if set(p.get('trades') or []) & {'cleaning','light-duty-cleaner',
-             'janitorial','custodial','commercial-cleaning','office-cleaning'}]
+             'janitorial','custodial','commercial-cleaning','office-cleaning'}
+             or str(p.get('type') or '') in {'cleaning','light-duty-cleaner',
+             'janitorial','custodial','commercial-cleaning','office-cleaning',
+             'laundry'}
+             or (_ct.search(str(p.get('title') or ''))
+                 and not _re.search(r'sewer|pipe|reservoir|duct|tank|grease',
+                                    str(p.get('title') or ''), _re.I))]
     stats['cleaning_records'] = len(clean)
     if clean:
         errors.append(f'cleaning records on Loyalty: {clean[:3]}')
