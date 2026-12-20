@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:21:55.655781+00:00",
+ "generated_at": "2026-12-20T16:15:20.109285+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
@@ -7,7 +7,7 @@
  "sam_open": 1,
  "storms_ok": true,
  "tests_ok": true,
- "cleaning_removed": 9,
+ "cleaning_removed": 3,
  "prospects": {
   "counts": {
    "facebook": 13,
@@ -18,8 +18,8 @@
  "validation": {
   "stats": {
    "jobs": 217,
-   "projects": 1508,
-   "records": 848,
+   "projects": 659,
+   "records": 242,
    "sam": 19,
    "sam_open": 1,
    "storm_areas": 67,
@@ -31,21 +31,21 @@
  },
  "counts": {
   "jobs": 217,
-  "projects": 1508,
-  "records": 848,
+  "projects": 659,
+  "records": 242,
   "projects_by_stage": {
    "planning": 26,
    "post-bid": 14,
    "design": 13,
    "final-planning": 2,
    "bidding": 104,
-   "permit": 1349
+   "permit": 500
   },
   "records_by_type": {
    "wind": 90,
    "hail": 130,
-   "siding": 70,
-   "roof": 538,
+   "siding": 1,
+   "roof": 1,
    "union": 20
   },
   "bid_link_audit": {
@@ -65,8 +65,8 @@
  },
  "removed": {
   "jobs": 0,
-  "projects": 0,
-  "records": 0
+  "projects": 849,
+  "records": 606
  },
  "new_project_ids_sample": [],
  "errors": []

@@ -1,15 +1,15 @@
 # Loyalty daily update report
 
-Generated: 2026-12-20T05:21:55.655781+00:00
+Generated: 2026-12-20T16:15:20.109285+00:00
 Collector: ok · Indexer: ok
 Jobs: 217 (+0 new, -0 removed)
 SAM.gov federal MN+200mi construction: 19 records, 1 open (ok)
-Indexed projects: 1508 (+0 new, -0 removed) by stage {'planning': 26, 'post-bid': 14, 'design': 13, 'final-planning': 2, 'bidding': 104, 'permit': 1349}
-Storm/union records: 848 (+0 new, -0 removed) by type {'wind': 90, 'hail': 130, 'siding': 70, 'roof': 538, 'union': 20}
+Indexed projects: 659 (+0 new, -849 removed) by stage {'planning': 26, 'post-bid': 14, 'design': 13, 'final-planning': 2, 'bidding': 104, 'permit': 500}
+Storm/union records: 242 (+0 new, -606 removed) by type {'wind': 90, 'hail': 130, 'siding': 1, 'roof': 1, 'union': 20}
 Bid-link audit: {'total': 217, 'specific': 0, 'portal_search': 217, 'login_required': 0, 'by_portal': {'Official source': 217}}
 Prospects: Facebook 13 / Nextdoor 3 (dropped 0)
-Cleaning records removed from Loyalty: 9
-Tests: ok · Validation: ok {'jobs': 217, 'projects': 1508, 'records': 848, 'sam': 19, 'sam_open': 1, 'storm_areas': 67, 'cleaning_records': 0, 'prospects_facebook': 13, 'prospects_nextdoor': 3}
+Cleaning records removed from Loyalty: 3
+Tests: ok · Validation: ok {'jobs': 217, 'projects': 659, 'records': 242, 'sam': 19, 'sam_open': 1, 'storm_areas': 67, 'cleaning_records': 0, 'prospects_facebook': 13, 'prospects_nextdoor': 3}
 
 ## Errors
 - none
