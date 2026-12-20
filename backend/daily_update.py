@@ -68,7 +68,8 @@ CLEAN_TITLE = re.compile(r'light[- ]?duty|janitor|custodial|housekeep|'
 def strip_cleaning():
     """House-cleaner/cleaning left Loyalty 2026-12-19 (separate site):
     remove cleaning records and trades from every published dataset so the
-    daily collection can never reintroduce them."""
+    daily collection can never reintroduce them. Forced rerun 2026-12-20
+    at Phillipe's request to republish without waiting for the daily."""
     removed = 0
     for name, key in (('jobs.json', None), ('projects.json', 'projects'),
                       ('records.json', 'records')):
