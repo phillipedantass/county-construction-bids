@@ -1,11 +1,11 @@
 # Loyalty daily update report
 
-Generated: 2026-12-20T04:57:16.619506+00:00
+Generated: 2026-12-20T05:21:55.655781+00:00
 Collector: ok · Indexer: ok
 Jobs: 217 (+0 new, -0 removed)
 SAM.gov federal MN+200mi construction: 19 records, 1 open (ok)
-Indexed projects: 1508 (+849 new, -4 removed) by stage {'planning': 26, 'post-bid': 14, 'design': 13, 'final-planning': 2, 'bidding': 104, 'permit': 1349}
-Storm/union records: 848 (+606 new, -0 removed) by type {'wind': 90, 'hail': 130, 'siding': 70, 'roof': 538, 'union': 20}
+Indexed projects: 1508 (+0 new, -0 removed) by stage {'planning': 26, 'post-bid': 14, 'design': 13, 'final-planning': 2, 'bidding': 104, 'permit': 1349}
+Storm/union records: 848 (+0 new, -0 removed) by type {'wind': 90, 'hail': 130, 'siding': 70, 'roof': 538, 'union': 20}
 Bid-link audit: {'total': 217, 'specific': 0, 'portal_search': 217, 'login_required': 0, 'by_portal': {'Official source': 217}}
 Prospects: Facebook 13 / Nextdoor 3 (dropped 0)
 Cleaning records removed from Loyalty: 9
