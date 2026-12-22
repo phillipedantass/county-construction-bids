@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T20:20:05.739148+00:00",
+ "generated_at": "2026-12-22T18:03:18.407367+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
  "sam_gov_records": 19,
- "sam_open": 1,
+ "sam_open": 2,
  "storms_ok": true,
  "tests_ok": true,
  "cleaning_removed": 9,
@@ -18,10 +18,10 @@
  "validation": {
   "stats": {
    "jobs": 217,
-   "projects": 1509,
-   "records": 848,
+   "projects": 1506,
+   "records": 846,
    "sam": 19,
-   "sam_open": 1,
+   "sam_open": 2,
    "storm_areas": 67,
    "cleaning_records": 0,
    "prospects_facebook": 13,
@@ -31,14 +31,14 @@
  },
  "counts": {
   "jobs": 217,
-  "projects": 1509,
-  "records": 848,
+  "projects": 1506,
+  "records": 846,
   "projects_by_stage": {
-   "planning": 26,
+   "planning": 25,
    "post-bid": 14,
-   "design": 13,
+   "design": 12,
    "final-planning": 2,
-   "bidding": 105,
+   "bidding": 104,
    "permit": 1349
   },
   "records_by_type": {
@@ -46,7 +46,7 @@
    "hail": 130,
    "siding": 70,
    "roof": 538,
-   "union": 20
+   "union": 18
   },
   "bid_link_audit": {
    "total": 217,
@@ -60,65 +60,20 @@
  },
  "new": {
   "jobs": 0,
-  "projects": 853,
-  "records": 606
+  "projects": 5,
+  "records": 0
  },
  "removed": {
   "jobs": 0,
-  "projects": 3,
-  "records": 0
+  "projects": 8,
+  "records": 2
  },
  "new_project_ids_sample": [
-  "00033493b9c1d250",
-  "0064ba4ee22a4831",
-  "00d7ac567a8ac127",
-  "00f046936ba72a53",
-  "0130126a78829b36",
-  "0137812c910e755a",
-  "0195c4222adbd638",
-  "019d7523a081a069",
-  "01b28ed622ea3d74",
-  "0257c351a7bbefaf",
-  "028f3a338c7423e7",
-  "030e07ebd9c4b0de",
-  "036d8ae0ecef685d",
-  "039f22233a1d6e2b",
-  "03cbb8db97e8aeaa",
-  "03eeb0dd47e30978",
-  "0477e5110de6da1e",
-  "04ea2dbe01ebf562",
-  "057a32aac1c23446",
-  "0617ce3260606412",
-  "0621da511c8aeb5e",
-  "0658baf36dab222c",
-  "06b31c97cf175791",
-  "06c4f1761cf0b133",
-  "06d0c9cb4f4434e5",
-  "06f2712598b3ca96",
-  "078992945d06c662",
-  "07976801fb84d0b5",
-  "082daa69a958057b",
-  "0832c9801a470cbf",
-  "086a2df095ffd9b2",
-  "08d98378091e7f34",
-  "08fe4f9991595ce3",
-  "092958e2c8aac1c1",
-  "092a0c560bfeec36",
-  "09c26aeb098e135b",
-  "0a0ebc14b1b7a08b",
-  "0a195a90f66c6a87",
-  "0a5dec65e1c15162",
-  "0a8da49aeb353a7d",
-  "0af2be529aca2871",
-  "0b05bfd924e284ea",
-  "0b10de97df1253b0",
-  "0bde37e92fc751a8",
-  "0be8598ad9bba06d",
-  "0c07954009c78b2f",
-  "0c18a2d91d01c851",
-  "0c9e16228afab127",
-  "0d2ecf994ea09c46",
-  "0d720d75281ac14d"
+  "171bd19503988bed",
+  "cf576ba3b6fe3b59",
+  "e1963e1a89506c56",
+  "f76fdc488b8c7c4c",
+  "sam-2cab99a3820a4096"
  ],
  "errors": []
 }

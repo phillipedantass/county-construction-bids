@@ -1,25 +1,26 @@
 {
- "generated_at": "2026-12-21T20:20:01.682280+00:00",
+ "generated_at": "2026-12-22T18:03:12.539426+00:00",
  "errors": [
   "hub_planning: HTTPError: HTTP Error 410: Gone",
   "page Minneapolis Planning Commission: HTTP Error 404: Not Found",
   "page Minneapolis Public Schools Procurement: HTTP Error 403: Forbidden",
   "page Saint Paul Public Schools Procurement: HTTP Error 403: Forbidden",
-  "page Hennepin Healthcare Suppliers: HTTP Error 403: Forbidden"
+  "page Hennepin Healthcare Suppliers: HTTP Error 403: Forbidden",
+  "union MN Building and Construction Trades - Project Labor Agreements: HTTP Error 504: Gateway Timeout"
  ],
  "note": "Public data only. Permit applicant/owner/contractor names are not indexed. DemandStar public pages redirect to login, so no DemandStar records are invented; QuestCDN postings are in existing jobs via collector groups.",
  "counts": {
-  "total": 848,
+  "total": 846,
   "by_board": {
    "storm": 828,
-   "union": 20
+   "union": 18
   },
   "by_type": {
    "wind": 90,
    "hail": 130,
    "siding": 70,
    "roof": 538,
-   "union": 20
+   "union": 18
   }
  },
  "records": [
@@ -8024,7 +8025,7 @@
    "closing_date": null,
    "value": 37000,
    "detail": "Permit BLDG1213306 | Res | Misc | SFD | status Closed. No applicant names indexed.",
-   "lat": 44.9218,
+   "lat": 44.92186,
    "lng": -93.2879,
    "bid_url": "https://opendata.minneapolismn.gov/datasets/ccs-permits/explore?q=BLDG1213306",
    "source_url": "https://opendata.minneapolismn.gov/datasets/ccs-permits/explore?q=BLDG1213306",
@@ -12896,8 +12897,8 @@
    "closing_date": null,
    "value": 39900,
    "detail": "Permit BLDG1208493 | Commercial | Remodel | MFD | status Issued. No applicant names indexed.",
-   "lat": 44.94992,
-   "lng": -93.26588,
+   "lat": 44.94994,
+   "lng": -93.26586,
    "bid_url": "https://opendata.minneapolismn.gov/datasets/ccs-permits/explore?q=BLDG1208493",
    "source_url": "https://opendata.minneapolismn.gov/datasets/ccs-permits/explore?q=BLDG1208493",
    "portal": "opendata.minneapolismn.gov",
@@ -20084,52 +20085,6 @@
    "bid_url": "https://mntrades.org/resources/project-labor-agreements/",
    "source_url": "https://mntrades.org/resources/project-labor-agreements/",
    "portal": "mntrades.org",
-   "link_kind": "specific",
-   "login_required": false,
-   "search_term": "",
-   "trades": []
-  },
-  {
-   "id": "0930b829aaa21a37",
-   "board": "union",
-   "title": "Prevailing Wage - MN Building and Construction Trades - Project Labor Agreements",
-   "type": "union",
-   "stage": "union",
-   "source": "MN Building and Construction Trades",
-   "city": "Minnesota",
-   "address": "",
-   "date": null,
-   "closing_date": null,
-   "value": null,
-   "lat": null,
-   "lng": null,
-   "detail": "Official DLI/PLA list document or rate page.",
-   "bid_url": "https://mntrades.org/resources/prevailing-wage/",
-   "source_url": "https://mntrades.org/resources/prevailing-wage/",
-   "portal": "mntrades.org",
-   "link_kind": "specific",
-   "login_required": false,
-   "search_term": "",
-   "trades": []
-  },
-  {
-   "id": "bb4acb047d707e9a",
-   "board": "union",
-   "title": "What is a Project Labor Agreement Infographic - MN Building and Construction Trades - Project Labor Agreements",
-   "type": "union",
-   "stage": "union",
-   "source": "MN Building and Construction Trades",
-   "city": "Minnesota",
-   "address": "",
-   "date": null,
-   "closing_date": null,
-   "value": null,
-   "lat": null,
-   "lng": null,
-   "detail": "Official DLI/PLA list document or rate page.",
-   "bid_url": "https://www.seattle.gov/Documents/Departments/FAS/PurchasingAndContracting/Labor/LaborAgreement.pdf",
-   "source_url": "https://www.seattle.gov/Documents/Departments/FAS/PurchasingAndContracting/Labor/LaborAgreement.pdf",
-   "portal": "seattle.gov",
    "link_kind": "specific",
    "login_required": false,
    "search_term": "",
