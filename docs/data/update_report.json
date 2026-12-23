@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22T18:03:18.407367+00:00",
+ "generated_at": "2026-12-23T17:58:18.050525+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
- "sam_gov_records": 19,
- "sam_open": 2,
+ "sam_gov_records": 18,
+ "sam_open": 4,
  "storms_ok": true,
  "tests_ok": true,
- "cleaning_removed": 9,
+ "cleaning_removed": 8,
  "prospects": {
   "counts": {
    "facebook": 13,
@@ -18,10 +18,10 @@
  "validation": {
   "stats": {
    "jobs": 217,
-   "projects": 1506,
-   "records": 846,
-   "sam": 19,
-   "sam_open": 2,
+   "projects": 1494,
+   "records": 848,
+   "sam": 18,
+   "sam_open": 4,
    "storm_areas": 67,
    "cleaning_records": 0,
    "prospects_facebook": 13,
@@ -31,14 +31,14 @@
  },
  "counts": {
   "jobs": 217,
-  "projects": 1506,
-  "records": 846,
+  "projects": 1494,
+  "records": 848,
   "projects_by_stage": {
    "planning": 25,
-   "post-bid": 14,
-   "design": 12,
+   "post-bid": 12,
+   "design": 11,
    "final-planning": 2,
-   "bidding": 104,
+   "bidding": 95,
    "permit": 1349
   },
   "records_by_type": {
@@ -46,7 +46,7 @@
    "hail": 130,
    "siding": 70,
    "roof": 538,
-   "union": 18
+   "union": 20
   },
   "bid_link_audit": {
    "total": 217,
@@ -60,20 +60,22 @@
  },
  "new": {
   "jobs": 0,
-  "projects": 5,
-  "records": 0
+  "projects": 7,
+  "records": 2
  },
  "removed": {
   "jobs": 0,
-  "projects": 8,
-  "records": 2
+  "projects": 19,
+  "records": 0
  },
  "new_project_ids_sample": [
-  "171bd19503988bed",
-  "cf576ba3b6fe3b59",
-  "e1963e1a89506c56",
-  "f76fdc488b8c7c4c",
-  "sam-2cab99a3820a4096"
+  "3e5014df8f8dd933",
+  "51dea8e29e6a7f28",
+  "53f2dc2215d668a1",
+  "911a4b120bea13d9",
+  "e8e4666dd61cb475",
+  "sam-0e4197bce709bc0b",
+  "sam-5c0dc7a65a68c60b"
  ],
  "errors": []
 }

@@ -1,12 +1,11 @@
 {
- "generated_at": "2026-12-22T18:03:12.539426+00:00",
+ "generated_at": "2026-12-23T17:58:15.046700+00:00",
  "errors": [
   "hub_planning: HTTPError: HTTP Error 410: Gone",
   "page Minneapolis Planning Commission: HTTP Error 404: Not Found",
   "page Minneapolis Public Schools Procurement: HTTP Error 403: Forbidden",
   "page Saint Paul Public Schools Procurement: HTTP Error 403: Forbidden",
-  "page Hennepin Healthcare Suppliers: HTTP Error 403: Forbidden",
-  "union MN Building and Construction Trades - Project Labor Agreements: HTTP Error 504: Gateway Timeout"
+  "page Hennepin Healthcare Suppliers: HTTP Error 403: Forbidden"
  ],
  "note": "Public data only. Permit applicant/owner/contractor names are not indexed. DemandStar public pages redirect to login, so no DemandStar records are invented; QuestCDN postings are in existing jobs via collector groups.",
  "counts": {
