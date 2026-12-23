@@ -37,7 +37,7 @@ small{color:#9fb3c4}
 <script>
 const $=id=>document.getElementById(id);
 const params=new URLSearchParams(location.search);
-const DEFAULT_ENDPOINT=params.get('endpoint')||localStorage.getItem('ollama_endpoint')||'http://100.79.216.78:11434';
+const DEFAULT_ENDPOINT=params.get('endpoint')||localStorage.getItem('ollama_endpoint_v2')||'https://desktop-963vfm0.tail2898ff.ts.net';
 $('endpoint').value=DEFAULT_ENDPOINT;
 let history=[];
 function endpoint(){return $('endpoint').value.trim().replace(/\/+$/,'')}
@@ -46,11 +46,11 @@ function warn(){
   const ep=endpoint();const w=$('warn');
   if(location.protocol==='https:'&&ep.startsWith('http://')){
     w.style.display='block';
-    w.innerHTML='⚠️ <b>Esta página está em HTTPS e o Ollama em HTTP</b> — o navegador bloqueia essa mistura (mixed content).<br>Jeitos diretos, sem servidor no meio:<br>1) Com o <b>Tailscale ligado no celular</b>, usa o endereço HTTPS do PC (Tailscale Serve) no campo acima — ex.: <code>https://desktop-963vfm0.SEU-TAILNET.ts.net</code><br>2) Ou baixa/abre este <code>index.html</code> direto no aparelho e usa <code>http://100.79.216.78:11434</code>.';
+    w.innerHTML='⚠️ <b>Esta página está em HTTPS e o Ollama em HTTP</b> — o navegador bloqueia essa mistura (mixed content).<br>Jeitos diretos, sem servidor no meio:<br>1) Com o <b>Tailscale ligado no celular</b>, usa o endereço HTTPS do PC (Tailscale Serve) no campo acima — <code>https://desktop-963vfm0.tail2898ff.ts.net</code><br>2) Ou baixa/abre este <code>index.html</code> direto no aparelho e usa <code>http://100.79.216.78:11434</code>.';
   }else w.style.display='none';
 }
 async function test(){
-  warn();localStorage.setItem('ollama_endpoint',endpoint());
+  warn();localStorage.setItem('ollama_endpoint_v2',endpoint());
   $('dot').className='dot';$('status').textContent='testando '+endpoint()+' …';
   try{
     const r=await fetch(endpoint()+'/api/tags');
