@@ -709,7 +709,7 @@
   "login_required": false,
   "portal": "Official source",
   "search_term": "Arbor Park Playground Replacement 27-409",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 20,
@@ -744,7 +744,7 @@
   "login_required": false,
   "portal": "Official source",
   "search_term": "Day Park Playground Replacement 27-410",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 21,
@@ -779,7 +779,7 @@
   "login_required": false,
   "portal": "Official source",
   "search_term": "Vista View Park Playground Replacement 27-411",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 22,
@@ -814,7 +814,7 @@
   "login_required": false,
   "portal": "Official source",
   "search_term": "Krestwood Park Playground Replacement 27-412",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 23,
@@ -849,7 +849,7 @@
   "login_required": false,
   "portal": "Official source",
   "search_term": "Echo Park Playground Replacement 27-414",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 24,
@@ -4527,7 +4527,7 @@
   "login_required": false,
   "portal": "Official source",
   "search_term": "Minneapolis Restack Renovations - City Hall Event 4417",
-  "stage": "bidding"
+  "stage": "post-bid"
  },
  {
   "id": 126,
