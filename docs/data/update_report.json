@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T17:50:30.967993+00:00",
+ "generated_at": "2026-12-25T17:52:21.294813+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
- "sam_gov_records": 19,
+ "sam_gov_records": 18,
  "sam_open": 5,
  "storms_ok": true,
  "tests_ok": true,
@@ -18,9 +18,9 @@
  "validation": {
   "stats": {
    "jobs": 217,
-   "projects": 1494,
-   "records": 840,
-   "sam": 19,
+   "projects": 1483,
+   "records": 835,
+   "sam": 18,
    "sam_open": 5,
    "storm_areas": 67,
    "cleaning_records": 0,
@@ -31,20 +31,20 @@
  },
  "counts": {
   "jobs": 217,
-  "projects": 1494,
-  "records": 840,
+  "projects": 1483,
+  "records": 835,
   "projects_by_stage": {
-   "planning": 24,
+   "planning": 22,
    "bidding": 96,
    "post-bid": 12,
-   "design": 11,
+   "design": 2,
    "final-planning": 2,
    "permit": 1349
   },
   "records_by_type": {
    "wind": 90,
    "hail": 130,
-   "roof": 532,
+   "roof": 527,
    "siding": 68,
    "union": 20
   },
@@ -60,47 +60,25 @@
  },
  "new": {
   "jobs": 0,
-  "projects": 32,
-  "records": 16
+  "projects": 10,
+  "records": 5
  },
  "removed": {
   "jobs": 0,
-  "projects": 32,
-  "records": 24
+  "projects": 21,
+  "records": 10
  },
  "new_project_ids_sample": [
-  "087dae2c10d965fe",
-  "09db8f2a919814d6",
-  "1cd08431d44ada39",
-  "2561071bdb42b41c",
-  "2a1a2cef1309a83b",
-  "2a656fa6ae47590e",
-  "2ac88444bfe0b064",
-  "38b791872169d3c5",
-  "404eea594a8c4c54",
-  "408dbd2b485298e1",
-  "437f82ed42f6ac95",
-  "4f364dc0fea10c7a",
-  "515491dedad45980",
-  "5c6e7aaf58cb01b7",
-  "680f8b2055978ae4",
-  "71c18c1a52ff34cb",
-  "7c0134848cbe2c69",
-  "88c772fee1d990a1",
-  "948992478a3034f9",
-  "95b381d1cc1a8416",
-  "9760725f877a8735",
-  "9a7a42af8d614c23",
-  "b64ee95c76ce4e2d",
-  "ba4c257de5dde2e7",
-  "bf714faab46d6418",
-  "bf99cc59b88ed195",
-  "d3b4b80c887fccf4",
-  "d818eb886ff56d51",
-  "d8a32c3d180d0e9e",
-  "dd93658e2bc3218f",
-  "f7a7376d4ebdbca6",
-  "sam-a29d53502661d612"
+  "441455826cf90277",
+  "53182663d8bda573",
+  "8457db0798c72e8f",
+  "8dc0cd7c0cdda0ff",
+  "922849a6038fac51",
+  "c976b22ba796538d",
+  "d2213b8d845e445a",
+  "edc89437b16b201b",
+  "f119a68ac441d040",
+  "f94f20a799100593"
  ],
  "errors": []
 }
