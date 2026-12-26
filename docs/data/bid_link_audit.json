@@ -1,9 +1,8 @@
 {
- "generated_at": "2026-12-25T17:52:17.766095+00:00",
+ "generated_at": "2026-12-26T16:54:23.739334+00:00",
  "errors": [
   "hub_planning: HTTPError: HTTP Error 410: Gone",
   "page Minneapolis Planning Commission: HTTP Error 404: Not Found",
-  "page University of Minnesota Capital Projects: HTTP Error 403: Forbidden",
   "page Minneapolis Public Schools Procurement: HTTP Error 403: Forbidden",
   "page Saint Paul Public Schools Procurement: HTTP Error 403: Forbidden",
   "page Hennepin Healthcare Suppliers: HTTP Error 403: Forbidden"
