@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:54:29.331005+00:00",
+ "generated_at": "2026-12-27T17:26:54.488659+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
@@ -60,31 +60,14 @@
  },
  "new": {
   "jobs": 0,
-  "projects": 16,
-  "records": 2
+  "projects": 0,
+  "records": 0
  },
  "removed": {
   "jobs": 0,
-  "projects": 6,
-  "records": 5
+  "projects": 0,
+  "records": 0
  },
- "new_project_ids_sample": [
-  "0713587bb2ecf6c5",
-  "09514870459de2bf",
-  "2827a36802a53fa2",
-  "4982ec936a656d86",
-  "54abe1e9b5e008f1",
-  "5b2283617bc8aef9",
-  "71e47b68842d1cb7",
-  "8d1d9ea15210fcae",
-  "b0acf4704cac2e9f",
-  "b46fe6140001deba",
-  "bfa6372e3a660024",
-  "c1c52302a0774169",
-  "c3e6cdae6831e961",
-  "d285bf8f30763a7f",
-  "df7cc8b1f10444db",
-  "sam-22198229968d14fe"
- ],
+ "new_project_ids_sample": [],
  "errors": []
 }
