@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:26:54.488659+00:00",
+ "generated_at": "2026-12-28T21:35:28.535473+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
@@ -18,7 +18,7 @@
  "validation": {
   "stats": {
    "jobs": 217,
-   "projects": 1493,
+   "projects": 1490,
    "records": 832,
    "sam": 18,
    "sam_open": 5,
@@ -31,13 +31,13 @@
  },
  "counts": {
   "jobs": 217,
-  "projects": 1493,
+  "projects": 1490,
   "records": 832,
   "projects_by_stage": {
    "planning": 23,
-   "bidding": 96,
+   "bidding": 94,
    "post-bid": 12,
-   "design": 11,
+   "design": 10,
    "final-planning": 2,
    "permit": 1349
   },
@@ -60,14 +60,18 @@
  },
  "new": {
   "jobs": 0,
-  "projects": 0,
+  "projects": 3,
   "records": 0
  },
  "removed": {
   "jobs": 0,
-  "projects": 0,
+  "projects": 6,
   "records": 0
  },
- "new_project_ids_sample": [],
+ "new_project_ids_sample": [
+  "9104f14215a1732f",
+  "df6ca3ce4ad2f73c",
+  "sam-2cab99a3820a4096"
+ ],
  "errors": []
 }
