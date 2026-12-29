@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T21:35:28.535473+00:00",
+ "generated_at": "2026-12-29T18:56:21.535809+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
- "sam_gov_records": 18,
- "sam_open": 5,
+ "sam_gov_records": 19,
+ "sam_open": 6,
  "storms_ok": true,
  "tests_ok": true,
- "cleaning_removed": 9,
+ "cleaning_removed": 10,
  "prospects": {
   "counts": {
    "facebook": 13,
@@ -18,10 +18,10 @@
  "validation": {
   "stats": {
    "jobs": 217,
-   "projects": 1490,
+   "projects": 1498,
    "records": 832,
-   "sam": 18,
-   "sam_open": 5,
+   "sam": 19,
+   "sam_open": 6,
    "storm_areas": 67,
    "cleaning_records": 0,
    "prospects_facebook": 13,
@@ -31,13 +31,13 @@
  },
  "counts": {
   "jobs": 217,
-  "projects": 1490,
+  "projects": 1498,
   "records": 832,
   "projects_by_stage": {
+   "bidding": 100,
    "planning": 23,
-   "bidding": 94,
    "post-bid": 12,
-   "design": 10,
+   "design": 12,
    "final-planning": 2,
    "permit": 1349
   },
@@ -60,18 +60,24 @@
  },
  "new": {
   "jobs": 0,
-  "projects": 3,
+  "projects": 9,
   "records": 0
  },
  "removed": {
   "jobs": 0,
-  "projects": 6,
+  "projects": 1,
   "records": 0
  },
  "new_project_ids_sample": [
-  "9104f14215a1732f",
-  "df6ca3ce4ad2f73c",
-  "sam-2cab99a3820a4096"
+  "01e825bea5ab2ba5",
+  "5932613cf4376dbf",
+  "5b37234b7553a235",
+  "8c319dca56641b0b",
+  "be24fac00fff83e6",
+  "cfad099775f30a2d",
+  "d1beb81bc27128df",
+  "f515d9cc7efd933f",
+  "sam-002170ae2a02f1ac"
  ],
  "errors": []
 }
