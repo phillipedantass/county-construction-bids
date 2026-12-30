@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:56:21.535809+00:00",
+ "generated_at": "2026-12-30T23:12:32.345694+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
@@ -18,8 +18,8 @@
  "validation": {
   "stats": {
    "jobs": 217,
-   "projects": 1498,
-   "records": 832,
+   "projects": 1501,
+   "records": 833,
    "sam": 19,
    "sam_open": 6,
    "storm_areas": 67,
@@ -31,11 +31,11 @@
  },
  "counts": {
   "jobs": 217,
-  "projects": 1498,
-  "records": 832,
+  "projects": 1501,
+  "records": 833,
   "projects_by_stage": {
-   "bidding": 100,
-   "planning": 23,
+   "bidding": 102,
+   "planning": 24,
    "post-bid": 12,
    "design": 12,
    "final-planning": 2,
@@ -45,7 +45,7 @@
    "wind": 90,
    "hail": 130,
    "roof": 524,
-   "siding": 68,
+   "siding": 69,
    "union": 20
   },
   "bid_link_audit": {
@@ -61,23 +61,23 @@
  "new": {
   "jobs": 0,
   "projects": 9,
-  "records": 0
+  "records": 2
  },
  "removed": {
   "jobs": 0,
-  "projects": 1,
-  "records": 0
+  "projects": 6,
+  "records": 1
  },
  "new_project_ids_sample": [
-  "01e825bea5ab2ba5",
-  "5932613cf4376dbf",
-  "5b37234b7553a235",
-  "8c319dca56641b0b",
-  "be24fac00fff83e6",
-  "cfad099775f30a2d",
-  "d1beb81bc27128df",
-  "f515d9cc7efd933f",
-  "sam-002170ae2a02f1ac"
+  "0e2f9325381d19c3",
+  "474fdc4856de1300",
+  "61a8b33a560caff6",
+  "67fe15944156a0a5",
+  "6b26de737cf091d7",
+  "881173127f0fd53b",
+  "94a77bb6257c5741",
+  "9f4c0299d5fac554",
+  "dccb8bc80c3d26b7"
  ],
  "errors": []
 }
