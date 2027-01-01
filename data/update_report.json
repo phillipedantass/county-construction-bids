@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T18:53:51.303609+00:00",
+ "generated_at": "2027-01-01T18:55:09.334449+00:00",
  "collector_ok": true,
  "indexer_ok": true,
  "sam_ok": true,
- "sam_gov_records": 18,
- "sam_open": 6,
+ "sam_gov_records": 13,
+ "sam_open": 7,
  "storms_ok": true,
  "tests_ok": true,
  "cleaning_removed": 10,
@@ -18,10 +18,10 @@
  "validation": {
   "stats": {
    "jobs": 217,
-   "projects": 1498,
-   "records": 826,
-   "sam": 18,
-   "sam_open": 6,
+   "projects": 1436,
+   "records": 782,
+   "sam": 13,
+   "sam_open": 7,
    "storm_areas": 67,
    "cleaning_records": 0,
    "prospects_facebook": 13,
@@ -31,21 +31,21 @@
  },
  "counts": {
   "jobs": 217,
-  "projects": 1498,
-  "records": 826,
+  "projects": 1436,
+  "records": 782,
   "projects_by_stage": {
-   "bidding": 101,
    "planning": 22,
-   "post-bid": 12,
-   "design": 12,
+   "bidding": 100,
+   "post-bid": 7,
+   "design": 11,
    "final-planning": 2,
-   "permit": 1349
+   "permit": 1294
   },
   "records_by_type": {
    "wind": 90,
    "hail": 130,
-   "roof": 518,
-   "siding": 68,
+   "roof": 479,
+   "siding": 63,
    "union": 20
   },
   "bid_link_audit": {
@@ -60,34 +60,27 @@
  },
  "new": {
   "jobs": 0,
-  "projects": 19,
-  "records": 7
+  "projects": 12,
+  "records": 5
  },
  "removed": {
   "jobs": 0,
-  "projects": 22,
-  "records": 14
+  "projects": 74,
+  "records": 49
  },
  "new_project_ids_sample": [
-  "26720212ead90224",
-  "2c4d432b849629c6",
-  "31368bfc5f22268e",
-  "5edbc45a169f6b3d",
-  "688572c9578d6a4c",
-  "6bd397844569fd63",
-  "6c6f23a697309587",
-  "70065111d0cf65f6",
-  "849a5650c5e89cff",
-  "8943ff8aec69ffa6",
-  "aea71c9f63f1b865",
-  "b7850cf797c5b2a7",
-  "b82d1d358a500d74",
-  "c933ba98208e56d2",
-  "d67182922f407905",
-  "d6b8edc12ee553a1",
-  "e4cbf21d58980375",
-  "e58d4cb67805784c",
-  "f1894dfb06842b20"
+  "2016197268e90be4",
+  "2285a8931e2229e5",
+  "2f39cdf0d04d4ac4",
+  "5805065b1207900b",
+  "60509bee8e02c0a9",
+  "6cd5e1164366ebf2",
+  "942d168be3bd2308",
+  "a45252e928f1d715",
+  "a785518d1c266f35",
+  "f09c4230b3a760cb",
+  "sam-22198229968d14fe",
+  "sam-a107e19fd6b8db7b"
  ],
  "errors": []
 }
